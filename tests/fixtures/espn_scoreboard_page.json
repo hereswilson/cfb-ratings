@@ -1,0 +1,310 @@
+{
+ "note": "Trimmed from an ESPN college football scoreboard page saved 2026-09-07 (week 1).",
+ "content": {
+  "sbData": {
+   "events": [
+    {
+     "date": "2026-09-06T20:00Z",
+     "uid": "s:20~l:23~e:401858437",
+     "week": {
+      "number": 1
+     },
+     "name": "Washington State Cougars at Washington Huskies",
+     "competitions": [
+      {
+       "date": "2026-09-06T20:00Z",
+       "conferenceCompetition": false,
+       "timeValid": true,
+       "playByPlayAvailable": true,
+       "type": {
+        "id": "1",
+        "abbreviation": "STD"
+       },
+       "dateValid": true,
+       "uid": "s:20~l:23~e:401858437~c:401858437",
+       "competitors": [
+        {
+         "uid": "s:20~l:23~t:264",
+         "homeAway": "home",
+         "score": "24",
+         "winner": true,
+         "id": "264",
+         "team": {
+          "alternateColor": "e8d3a2",
+          "color": "33006f",
+          "displayName": "Washington Huskies",
+          "abbreviation": "WASH",
+          "isActive": true,
+          "shortDisplayName": "Washington",
+          "uid": "s:20~l:23~t:264",
+          "conferenceId": "5",
+          "name": "Huskies",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
+          "location": "Washington",
+          "id": "264"
+         },
+         "type": "team",
+         "order": 0,
+         "curatedRank": {
+          "current": 17
+         }
+        },
+        {
+         "uid": "s:20~l:23~t:265",
+         "homeAway": "away",
+         "score": "10",
+         "winner": false,
+         "id": "265",
+         "team": {
+          "alternateColor": "4d4d4d",
+          "color": "a60f2d",
+          "displayName": "Washington State Cougars",
+          "abbreviation": "WSU",
+          "isActive": true,
+          "shortDisplayName": "Washington St",
+          "uid": "s:20~l:23~t:265",
+          "conferenceId": "9",
+          "name": "Cougars",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/265.png",
+          "location": "Washington State",
+          "id": "265"
+         },
+         "type": "team",
+         "order": 1,
+         "curatedRank": {
+          "current": 99
+         }
+        }
+       ],
+       "id": "401858437",
+       "neutralSite": false,
+       "attendance": 71056,
+       "startDate": "2026-09-06T20:00Z",
+       "status": {
+        "period": 4,
+        "displayClock": "0:00",
+        "clock": 0,
+        "type": {
+         "name": "STATUS_FINAL",
+         "description": "Final",
+         "id": "3",
+         "state": "post",
+         "completed": true,
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       }
+      }
+     ],
+     "season": {
+      "year": 2026,
+      "type": 2,
+      "slug": "regular-season"
+     },
+     "id": "401858437",
+     "shortName": "WSU @ WASH"
+    },
+    {
+     "date": "2026-08-29T19:00Z",
+     "uid": "s:20~l:23~e:401864494",
+     "week": {
+      "number": 1
+     },
+     "name": "San Jos\u00e9 State Spartans at USC Trojans",
+     "competitions": [
+      {
+       "date": "2026-08-29T19:00Z",
+       "conferenceCompetition": false,
+       "timeValid": true,
+       "playByPlayAvailable": true,
+       "type": {
+        "id": "1",
+        "abbreviation": "STD"
+       },
+       "dateValid": true,
+       "uid": "s:20~l:23~e:401864494~c:401864494",
+       "competitors": [
+        {
+         "uid": "s:20~l:23~t:30",
+         "homeAway": "home",
+         "score": "42",
+         "winner": true,
+         "id": "30",
+         "team": {
+          "alternateColor": "ffc72c",
+          "color": "9d2235",
+          "displayName": "USC Trojans",
+          "abbreviation": "USC",
+          "isActive": true,
+          "shortDisplayName": "USC",
+          "uid": "s:20~l:23~t:30",
+          "conferenceId": "5",
+          "name": "Trojans",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+          "location": "USC",
+          "id": "30"
+         },
+         "type": "team",
+         "order": 0,
+         "curatedRank": {
+          "current": 14
+         }
+        },
+        {
+         "uid": "s:20~l:23~t:23",
+         "homeAway": "away",
+         "score": "26",
+         "winner": false,
+         "id": "23",
+         "team": {
+          "alternateColor": "ffb81a",
+          "color": "0038a8",
+          "displayName": "San Jos\u00e9 State Spartans",
+          "abbreviation": "SJSU",
+          "isActive": true,
+          "shortDisplayName": "San Jos\u00e9 St",
+          "uid": "s:20~l:23~t:23",
+          "conferenceId": "17",
+          "name": "Spartans",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/23.png",
+          "location": "San Jos\u00e9 State",
+          "id": "23"
+         },
+         "type": "team",
+         "order": 1,
+         "curatedRank": {
+          "current": 99
+         }
+        }
+       ],
+       "id": "401864494",
+       "neutralSite": false,
+       "attendance": 51144,
+       "startDate": "2026-08-29T19:00Z",
+       "status": {
+        "period": 4,
+        "displayClock": "0:00",
+        "clock": 0,
+        "type": {
+         "name": "STATUS_FINAL",
+         "description": "Final",
+         "id": "3",
+         "state": "post",
+         "completed": true,
+         "detail": "Final",
+         "shortDetail": "Final"
+        }
+       }
+      }
+     ],
+     "season": {
+      "year": 2026,
+      "type": 2,
+      "slug": "regular-season"
+     },
+     "id": "401864494",
+     "shortName": "SJSU @ USC"
+    },
+    {
+     "date": "2026-09-06T23:30Z",
+     "uid": "s:20~l:23~e:401858438",
+     "week": {
+      "number": 1
+     },
+     "name": "Wisconsin Badgers at Notre Dame Fighting Irish",
+     "competitions": [
+      {
+       "date": "2026-09-06T23:30Z",
+       "conferenceCompetition": false,
+       "timeValid": true,
+       "playByPlayAvailable": true,
+       "type": {
+        "id": "1",
+        "abbreviation": "STD"
+       },
+       "dateValid": true,
+       "uid": "s:20~l:23~e:401858438~c:401858438",
+       "competitors": [
+        {
+         "uid": "s:20~l:23~t:87",
+         "homeAway": "home",
+         "score": "13",
+         "id": "87",
+         "team": {
+          "alternateColor": "c99700",
+          "color": "062340",
+          "displayName": "Notre Dame Fighting Irish",
+          "abbreviation": "ND",
+          "isActive": true,
+          "shortDisplayName": "Notre Dame",
+          "uid": "s:20~l:23~t:87",
+          "conferenceId": "18",
+          "name": "Fighting Irish",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
+          "location": "Notre Dame",
+          "id": "87"
+         },
+         "type": "team",
+         "order": 0,
+         "curatedRank": {
+          "current": 4
+         }
+        },
+        {
+         "uid": "s:20~l:23~t:275",
+         "homeAway": "away",
+         "score": "10",
+         "id": "275",
+         "team": {
+          "alternateColor": "ffffff",
+          "color": "a00000",
+          "displayName": "Wisconsin Badgers",
+          "abbreviation": "WIS",
+          "isActive": true,
+          "shortDisplayName": "Wisconsin",
+          "uid": "s:20~l:23~t:275",
+          "conferenceId": "5",
+          "name": "Badgers",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png",
+          "location": "Wisconsin",
+          "id": "275"
+         },
+         "type": "team",
+         "order": 1,
+         "curatedRank": {
+          "current": 99
+         }
+        }
+       ],
+       "id": "401858438",
+       "neutralSite": true,
+       "attendance": 0,
+       "startDate": "2026-09-06T23:30Z",
+       "status": {
+        "period": 2,
+        "displayClock": "6:01",
+        "clock": 361,
+        "type": {
+         "name": "STATUS_IN_PROGRESS",
+         "description": "In Progress",
+         "id": "2",
+         "state": "in",
+         "completed": false,
+         "detail": "6:01 - 2nd Quarter",
+         "shortDetail": "6:01 - 2nd"
+        }
+       }
+      }
+     ],
+     "season": {
+      "year": 2026,
+      "type": 2,
+      "slug": "regular-season"
+     },
+     "id": "401858438",
+     "shortName": "WIS VS ND"
+    }
+   ]
+  }
+ }
+}

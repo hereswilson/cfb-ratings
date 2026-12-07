@@ -1,0 +1,853 @@
+game_id,season,season_type,week,date,neutral,conference_game,completed,home_id,home_name,home_score,away_id,away_name,away_score,source
+322430238,2012,2,1,2012-08-30T23:00Z,False,False,True,238,Vanderbilt Commodores,13,2579,South Carolina Gamecocks,17,sportsdataverse
+322432006,2012,2,1,2012-08-30T23:00Z,False,False,True,2006,Akron Zips,14,2116,UCF Knights,56,sportsdataverse
+322432050,2012,2,1,2012-08-30T23:00Z,False,False,True,2050,Ball State Cardinals,37,2199,Eastern Michigan Eagles,26,sportsdataverse
+322432117,2012,2,1,2012-08-30T23:00Z,False,False,True,2117,Central Michigan Chippewas,38,2546,Southeast Missouri State Redhawks,27,sportsdataverse
+322432309,2012,2,1,2012-08-30T23:00Z,False,False,True,2309,Kent State Golden Flashes,41,119,Towson Tigers,21,sportsdataverse
+322430254,2012,2,1,2012-08-30T23:15Z,False,False,True,254,Utah Utes,41,2458,Northern Colorado Bears,0,sportsdataverse
+322430041,2012,2,1,2012-08-30T23:30Z,False,False,True,41,Connecticut Huskies,37,113,Massachusetts Minutemen,0,sportsdataverse
+322430242,2012,2,1,2012-08-30T23:30Z,False,False,True,242,Rice Owls,24,26,UCLA Bruins,49,sportsdataverse
+322432348,2012,2,1,2012-08-30T23:30Z,False,False,False,2348,Louisiana Tech Bulldogs,,245,Texas A&M Aggies,,sportsdataverse
+322432393,2012,2,1,2012-08-30T23:30Z,False,False,True,2393,Middle Tennessee Blue Raiders,21,2377,McNeese State Cowboys,27,sportsdataverse
+322430166,2012,2,1,2012-08-31T00:00Z,False,False,True,166,New Mexico State Aggies,49,16,Sacramento State Hornets,19,sportsdataverse
+322430328,2012,2,1,2012-08-31T00:00Z,False,False,True,328,Utah State Aggies,34,253,Southern Utah Thunderbirds,3,sportsdataverse
+322430070,2012,2,1,2012-08-31T01:00Z,False,False,True,70,Idaho Vandals,3,331,Eastern Washington Eagles,20,sportsdataverse
+322430252,2012,2,1,2012-08-31T02:15Z,False,False,True,252,BYU Cougars,30,265,Washington State Cougars,6,sportsdataverse
+322430009,2012,2,1,2012-08-31T02:30Z,False,False,True,9,Arizona State Sun Devils,63,2464,Northern Arizona Lumberjacks,6,sportsdataverse
+322432439,2012,2,1,2012-08-31T03:00Z,False,False,True,2439,UNLV Rebels,27,135,Minnesota Golden Gophers,30,sportsdataverse
+322440218,2012,2,1,2012-08-31T23:00Z,False,False,True,218,Temple Owls,41,222,Villanova Wildcats,10,sportsdataverse
+322442633,2012,2,1,2012-08-31T23:30Z,True,False,True,2633,Tennessee Volunteers,35,152,NC State Wolfpack,21,sportsdataverse
+322440127,2012,2,1,2012-09-01T00:00Z,False,False,True,127,Michigan State Spartans,17,68,Boise State Broncos,13,sportsdataverse
+322442226,2012,2,1,2012-09-01T00:00Z,False,False,True,2226,Florida Atlantic Owls,7,2681,Wagner Seahawks,3,sportsdataverse
+322440024,2012,2,1,2012-09-01T02:00Z,False,False,True,24,Stanford Cardinal,20,23,San Jose State Spartans,17,sportsdataverse
+322452426,2012,2,1,2012-09-01T13:00Z,True,False,True,2426,Navy Midshipmen,10,87,Notre Dame Fighting Irish,50,sportsdataverse
+322450005,2012,2,1,2012-09-01T16:00Z,False,False,True,5,UAB Blazers,29,2653,Troy Trojans,39,sportsdataverse
+322450061,2012,2,1,2012-09-01T16:00Z,False,False,True,61,Georgia Bulldogs,45,2084,Buffalo Bulls,23,sportsdataverse
+322450151,2012,2,1,2012-09-01T16:00Z,False,False,True,151,East Carolina Pirates,35,2026,Appalachian State Mountaineers,13,sportsdataverse
+322450183,2012,2,1,2012-09-01T16:00Z,False,False,True,183,Syracuse Orange,41,77,Northwestern Wildcats,42,sportsdataverse
+322450194,2012,2,1,2012-09-01T16:00Z,False,False,True,194,Ohio State Buckeyes,56,193,Miami (OH) RedHawks,10,sportsdataverse
+322450213,2012,2,1,2012-09-01T16:00Z,False,False,True,213,Penn State Nittany Lions,14,195,Ohio Bobcats,24,sportsdataverse
+322450277,2012,2,1,2012-09-01T16:00Z,False,False,True,277,West Virginia Mountaineers,69,276,Marshall Thundering Herd,34,sportsdataverse
+322450356,2012,2,1,2012-09-01T16:00Z,False,False,True,356,Illinois Fighting Illini,24,2711,Western Michigan Broncos,7,sportsdataverse
+322450153,2012,2,1,2012-09-01T16:30Z,False,False,True,153,North Carolina Tar Heels,62,2210,Elon Phoenix,0,sportsdataverse
+322450006,2012,2,1,2012-09-01T18:00Z,False,False,True,6,South Alabama Jaguars,31,2636,UT San Antonio Roadrunners,33,sportsdataverse
+322452005,2012,2,1,2012-09-01T18:00Z,False,False,True,2005,Air Force Falcons,49,304,Idaho State Bengals,21,sportsdataverse
+322450025,2012,2,1,2012-09-01T19:00Z,False,False,True,25,California Golden Bears,24,2440,Nevada Wolf Pack,31,sportsdataverse
+322450120,2012,2,1,2012-09-01T19:00Z,False,False,True,120,Maryland Terrapins,7,2729,William & Mary Tribe,6,sportsdataverse
+322450204,2012,2,1,2012-09-01T19:00Z,False,False,False,204,Oregon State Beavers,,2447,Nicholls State Colonels,,sportsdataverse
+322450258,2012,2,1,2012-09-01T19:00Z,False,False,True,258,Virginia Cavaliers,43,257,Richmond Spiders,19,sportsdataverse
+322450057,2012,2,1,2012-09-01T19:30Z,False,False,True,57,Florida Gators,27,189,Bowling Green Falcons,14,sportsdataverse
+322450066,2012,2,1,2012-09-01T19:30Z,False,False,True,66,Iowa State Cyclones,38,202,Tulsa Golden Hurricane,23,sportsdataverse
+322450103,2012,2,1,2012-09-01T19:30Z,False,False,True,103,Boston College Eagles,32,2390,Miami Hurricanes,41,sportsdataverse
+322450158,2012,2,1,2012-09-01T19:30Z,False,False,True,158,Nebraska Cornhuskers,49,2572,Southern Mississippi Golden Eagles,20,sportsdataverse
+322450275,2012,2,1,2012-09-01T19:30Z,False,False,True,275,Wisconsin Badgers,26,2460,Northern Iowa Panthers,21,sportsdataverse
+322452459,2012,2,1,2012-09-01T19:30Z,True,False,True,2459,Northern Illinois Huskies,17,2294,Iowa Hawkeyes,18,sportsdataverse
+322452509,2012,2,1,2012-09-01T19:30Z,False,False,True,2509,Purdue Boilermakers,48,2198,Eastern Kentucky Colonels,6,sportsdataverse
+322450038,2012,2,1,2012-09-01T20:00Z,True,False,True,38,Colorado Buffaloes,17,36,Colorado State Rams,22,sportsdataverse
+322450167,2012,2,1,2012-09-01T21:00Z,False,False,True,167,New Mexico Lobos,66,2582,Southern Jaguars,21,sportsdataverse
+322450052,2012,2,1,2012-09-01T22:00Z,False,False,True,52,Florida State Seminoles,69,93,Murray State Racers,3,sportsdataverse
+322450154,2012,2,1,2012-09-01T22:30Z,False,False,True,154,Wake Forest Demon Deacons,20,2335,Liberty Flames,17,sportsdataverse
+322450221,2012,2,1,2012-09-01T22:30Z,False,False,True,221,Pittsburgh Panthers,17,2754,Youngstown State Penguins,31,sportsdataverse
+322450002,2012,2,1,2012-09-01T23:00Z,True,False,True,2,Auburn Tigers,19,228,Clemson Tigers,26,sportsdataverse
+322450008,2012,2,1,2012-09-01T23:00Z,False,False,True,8,Arkansas Razorbacks,49,55,Jacksonville State Gamecocks,24,sportsdataverse
+322450058,2012,2,1,2012-09-01T23:00Z,False,False,True,58,South Florida Bulls,34,236,Chattanooga Mocs,13,sportsdataverse
+322450098,2012,2,1,2012-09-01T23:00Z,False,False,True,98,Western Kentucky Hilltoppers,49,2046,Austin Peay Governors,10,sportsdataverse
+322450099,2012,2,1,2012-09-01T23:00Z,False,False,True,99,LSU Tigers,41,249,North Texas Mean Green,14,sportsdataverse
+322450142,2012,2,1,2012-09-01T23:00Z,False,False,True,142,Missouri Tigers,62,2545,Southeastern Louisiana Lions,10,sportsdataverse
+322450145,2012,2,1,2012-09-01T23:00Z,False,False,True,145,Ole Miss Rebels,49,2110,Central Arkansas Bears,27,sportsdataverse
+322450150,2012,2,1,2012-09-01T23:00Z,False,False,True,150,Duke Blue Devils,46,2229,Florida Intl Golden Panthers,26,sportsdataverse
+322450197,2012,2,1,2012-09-01T23:00Z,False,False,True,197,Oklahoma State Cowboys,84,2542,Savannah State Tigers,0,sportsdataverse
+322450235,2012,2,1,2012-09-01T23:00Z,False,False,True,235,Memphis Tigers,17,2630,Tennessee-Martin Skyhawks,20,sportsdataverse
+322450309,2012,2,1,2012-09-01T23:00Z,False,False,True,309,Louisiana Ragin' Cajuns,40,2320,Lamar Cardinals,0,sportsdataverse
+322450344,2012,2,1,2012-09-01T23:00Z,False,False,True,344,Mississippi State Bulldogs,56,2296,Jackson State Tigers,9,sportsdataverse
+322452305,2012,2,1,2012-09-01T23:00Z,False,False,True,2305,Kansas Jayhawks,31,2571,South Dakota State Jackrabbits,17,sportsdataverse
+322452641,2012,2,1,2012-09-01T23:00Z,False,False,True,2641,Texas Tech Red Raiders,44,2466,Northwestern State Demons,6,sportsdataverse
+322452306,2012,2,1,2012-09-01T23:10Z,False,False,True,2306,Kansas State Wildcats,51,2623,Missouri State Bears,9,sportsdataverse
+322450030,2012,2,1,2012-09-01T23:30Z,False,False,True,30,USC Trojans,49,62,Hawai'i Rainbow Warriors,10,sportsdataverse
+322450084,2012,2,1,2012-09-02T00:00Z,False,False,True,84,Indiana Hoosiers,24,282,Indiana State Sycamores,17,sportsdataverse
+322450248,2012,2,1,2012-09-02T00:00Z,False,False,True,248,Houston Cougars,13,326,Texas State Bobcats,30,sportsdataverse
+322450251,2012,2,1,2012-09-02T00:00Z,False,False,True,251,Texas Longhorns,37,2751,Wyoming Cowboys,17,sportsdataverse
+322450333,2012,2,1,2012-09-02T00:00Z,True,False,True,333,Alabama Crimson Tide,41,130,Michigan Wolverines,14,sportsdataverse
+322452655,2012,2,1,2012-09-02T00:00Z,False,False,True,2655,Tulane Green Wave,12,164,Rutgers Scarlet Knights,24,sportsdataverse
+322450278,2012,2,1,2012-09-02T02:00Z,False,False,True,278,Fresno State Bulldogs,37,2692,Weber State Wildcats,10,sportsdataverse
+322450012,2012,2,1,2012-09-02T02:30Z,False,False,True,12,Arizona Wildcats,24,2649,Toledo Rockets,17,sportsdataverse
+322450264,2012,2,1,2012-09-02T02:30Z,False,False,True,264,Washington Huskies,21,21,San Diego State Aztecs,12,sportsdataverse
+322452483,2012,2,1,2012-09-02T02:30Z,False,False,True,2483,Oregon Ducks,57,2032,Arkansas State Red Wolves,34,sportsdataverse
+322452638,2012,2,1,2012-09-02T02:30Z,False,False,True,2638,UTEP Miners,7,201,Oklahoma Sooners,24,sportsdataverse
+322460097,2012,2,1,2012-09-02T19:30Z,False,False,True,97,Louisville Cardinals,32,96,Kentucky Wildcats,14,sportsdataverse
+322460239,2012,2,1,2012-09-02T22:30Z,False,False,True,239,Baylor Bears,59,2567,SMU Mustangs,24,sportsdataverse
+322470259,2012,2,1,2012-09-04T00:00Z,False,False,True,259,Virginia Tech Hokies,20,59,Georgia Tech Yellow Jackets,17,sportsdataverse
+322502132,2012,2,2,2012-09-07T00:00Z,False,False,True,2132,Cincinnati Bearcats,34,221,Pittsburgh Panthers,10,sportsdataverse
+322510328,2012,2,2,2012-09-08T00:00Z,False,False,True,328,Utah State Aggies,27,254,Utah Utes,20,sportsdataverse
+322520041,2012,2,2,2012-09-08T16:00Z,False,False,True,41,Connecticut Huskies,7,152,NC State Wolfpack,10,sportsdataverse
+322520135,2012,2,2,2012-09-08T16:00Z,False,False,True,135,Minnesota Golden Gophers,44,160,New Hampshire Wildcats,7,sportsdataverse
+322520194,2012,2,2,2012-09-08T16:00Z,False,False,True,194,Ohio State Buckeyes,31,2116,UCF Knights,16,sportsdataverse
+322520202,2012,2,2,2012-09-08T16:00Z,False,False,True,202,Tulsa Golden Hurricane,45,2655,Tulane Green Wave,10,sportsdataverse
+322520218,2012,2,2,2012-09-08T16:00Z,False,False,True,218,Temple Owls,27,120,Maryland Terrapins,36,sportsdataverse
+322520258,2012,2,2,2012-09-08T16:00Z,False,False,True,258,Virginia Cavaliers,17,213,Penn State Nittany Lions,16,sportsdataverse
+322520344,2012,2,2,2012-09-08T16:00Z,False,False,True,344,Mississippi State Bulldogs,28,2,Auburn Tigers,10,sportsdataverse
+322522306,2012,2,2,2012-09-08T16:00Z,False,False,True,2306,Kansas State Wildcats,52,2390,Miami Hurricanes,13,sportsdataverse
+322522579,2012,2,2,2012-09-08T16:21Z,False,False,True,2579,South Carolina Gamecocks,48,151,East Carolina Pirates,10,sportsdataverse
+322520228,2012,2,2,2012-09-08T16:30Z,False,False,True,228,Clemson Tigers,52,2050,Ball State Cardinals,27,sportsdataverse
+322520103,2012,2,2,2012-09-08T17:00Z,False,False,True,103,Boston College Eagles,34,311,Maine Black Bears,3,sportsdataverse
+322520193,2012,2,2,2012-09-08T17:00Z,False,False,True,193,Miami (OH) RedHawks,30,79,Southern Illinois Salukis,14,sportsdataverse
+322522199,2012,2,2,2012-09-08T17:00Z,False,False,True,2199,Eastern Michigan Eagles,14,2287,Illinois State Redbirds,31,sportsdataverse
+322520259,2012,2,2,2012-09-08T17:30Z,False,False,True,259,Virginia Tech Hokies,42,2046,Austin Peay Governors,7,sportsdataverse
+322522636,2012,2,2,2012-09-08T18:00Z,False,False,True,2636,UT San Antonio Roadrunners,27,2837,Texas A&M-Commerce Lions,16,sportsdataverse
+322520025,2012,2,2,2012-09-08T19:00Z,False,False,True,25,California Golden Bears,50,253,Southern Utah Thunderbirds,31,sportsdataverse
+322520038,2012,2,2,2012-09-08T19:00Z,False,False,True,38,Colorado Buffaloes,28,16,Sacramento State Hornets,30,sportsdataverse
+322520252,2012,2,2,2012-09-08T19:00Z,False,False,True,252,BYU Cougars,45,2692,Weber State Wildcats,13,sportsdataverse
+322520265,2012,2,2,2012-09-08T19:00Z,False,False,True,265,Washington State Cougars,24,331,Eastern Washington Eagles,20,sportsdataverse
+322520087,2012,2,2,2012-09-08T19:30Z,False,False,True,87,Notre Dame Fighting Irish,20,2509,Purdue Boilermakers,17,sportsdataverse
+322520097,2012,2,2,2012-09-08T19:30Z,False,False,True,97,Louisville Cardinals,35,2623,Missouri State Bears,7,sportsdataverse
+322520113,2012,2,2,2012-09-08T19:30Z,False,False,True,113,Massachusetts Minutemen,6,84,Indiana Hoosiers,45,sportsdataverse
+322520130,2012,2,2,2012-09-08T19:30Z,False,False,True,130,Michigan Wolverines,31,2005,Air Force Falcons,25,sportsdataverse
+322520164,2012,2,2,2012-09-08T19:30Z,False,False,True,164,Rutgers Scarlet Knights,26,47,Howard Bison,0,sportsdataverse
+322520183,2012,2,2,2012-09-08T19:30Z,True,False,True,183,Syracuse Orange,29,30,USC Trojans,42,sportsdataverse
+322520245,2012,2,2,2012-09-08T19:30Z,False,False,True,245,Texas A&M Aggies,17,57,Florida Gators,20,sportsdataverse
+322520333,2012,2,2,2012-09-08T19:30Z,False,False,True,333,Alabama Crimson Tide,35,98,Western Kentucky Hilltoppers,0,sportsdataverse
+322522117,2012,2,2,2012-09-08T19:30Z,False,False,True,2117,Central Michigan Chippewas,7,127,Michigan State Spartans,41,sportsdataverse
+322522294,2012,2,2,2012-09-08T19:30Z,False,False,True,2294,Iowa Hawkeyes,6,66,Iowa State Cyclones,9,sportsdataverse
+322522305,2012,2,2,2012-09-08T19:30Z,False,False,True,2305,Kansas Jayhawks,24,242,Rice Owls,25,sportsdataverse
+322522440,2012,2,2,2012-09-08T19:35Z,False,False,True,2440,Nevada Wolf Pack,31,58,South Florida Bulls,32,sportsdataverse
+322520154,2012,2,2,2012-09-08T20:00Z,False,False,True,154,Wake Forest Demon Deacons,28,153,North Carolina Tar Heels,27,sportsdataverse
+322520204,2012,2,2,2012-09-08T20:00Z,False,False,True,204,Oregon State Beavers,10,275,Wisconsin Badgers,7,sportsdataverse
+322522633,2012,2,2,2012-09-08T20:00Z,False,False,True,2633,Tennessee Volunteers,51,2247,Georgia State Panthers,13,sportsdataverse
+322522751,2012,2,2,2012-09-08T20:00Z,False,False,True,2751,Wyoming Cowboys,31,2649,Toledo Rockets,34,sportsdataverse
+322520006,2012,2,2,2012-09-08T21:00Z,False,False,True,6,South Alabama Jaguars,9,2447,Nicholls State Colonels,3,sportsdataverse
+322520052,2012,2,2,2012-09-08T22:00Z,False,False,True,52,Florida State Seminoles,55,2542,Savannah State Tigers,0,sportsdataverse
+322522084,2012,2,2,2012-09-08T22:00Z,False,False,True,2084,Buffalo Bulls,56,2415,Morgan State Bears,34,sportsdataverse
+322522229,2012,2,2,2012-09-08T22:00Z,False,False,True,2229,Florida Intl Golden Panthers,41,2006,Akron Zips,38,sportsdataverse
+322522483,2012,2,2,2012-09-08T22:30Z,False,False,True,2483,Oregon Ducks,42,278,Fresno State Bulldogs,25,sportsdataverse
+322520008,2012,2,2,2012-09-08T23:00Z,True,False,True,8,Arkansas Razorbacks,31,2433,Louisiana Monroe Warhawks,34,sportsdataverse
+322520036,2012,2,2,2012-09-08T23:00Z,False,False,True,36,Colorado State Rams,7,2449,North Dakota State Bison,22,sportsdataverse
+322520059,2012,2,2,2012-09-08T23:00Z,False,False,True,59,Georgia Tech Yellow Jackets,59,2506,Presbyterian College Blue Hose,3,sportsdataverse
+322520099,2012,2,2,2012-09-08T23:00Z,False,False,True,99,LSU Tigers,41,264,Washington Huskies,3,sportsdataverse
+322520145,2012,2,2,2012-09-08T23:00Z,False,False,True,145,Ole Miss Rebels,28,2638,UTEP Miners,10,sportsdataverse
+322520189,2012,2,2,2012-09-08T23:00Z,False,False,True,189,Bowling Green Falcons,21,70,Idaho Vandals,13,sportsdataverse
+322520195,2012,2,2,2012-09-08T23:00Z,False,False,True,195,Ohio Bobcats,51,166,New Mexico State Aggies,24,sportsdataverse
+322520201,2012,2,2,2012-09-08T23:00Z,False,False,True,201,Oklahoma Sooners,69,50,Florida A&M Rattlers,13,sportsdataverse
+322520249,2012,2,2,2012-09-08T23:00Z,False,False,True,249,North Texas Mean Green,34,2640,Texas Southern Tigers,7,sportsdataverse
+322520276,2012,2,2,2012-09-08T23:00Z,False,False,True,276,Marshall Thundering Herd,52,2717,Western Carolina Catamounts,24,sportsdataverse
+322520326,2012,2,2,2012-09-08T23:00Z,False,False,True,326,Texas State Bobcats,10,2641,Texas Tech Red Raiders,58,sportsdataverse
+322522032,2012,2,2,2012-09-08T23:00Z,False,False,True,2032,Arkansas State Red Wolves,33,235,Memphis Tigers,28,sportsdataverse
+322522393,2012,2,2,2012-09-08T23:00Z,False,False,True,2393,Middle Tennessee Blue Raiders,31,2226,Florida Atlantic Owls,17,sportsdataverse
+322522459,2012,2,2,2012-09-08T23:00Z,False,False,True,2459,Northern Illinois Huskies,35,2630,Tennessee-Martin Skyhawks,7,sportsdataverse
+322522628,2012,2,2,2012-09-08T23:00Z,False,False,True,2628,TCU Horned Frogs,56,2755,Grambling State Tigers,0,sportsdataverse
+322522653,2012,2,2,2012-09-08T23:00Z,False,False,True,2653,Troy Trojans,24,309,Louisiana Ragin' Cajuns,37,sportsdataverse
+322522711,2012,2,2,2012-09-08T23:00Z,False,False,True,2711,Western Michigan Broncos,52,2197,Eastern Illinois Panthers,21,sportsdataverse
+322520021,2012,2,2,2012-09-08T23:30Z,False,False,True,21,San Diego State Aztecs,42,349,Army Black Knights,7,sportsdataverse
+322520096,2012,2,2,2012-09-08T23:30Z,False,False,True,96,Kentucky Wildcats,47,2309,Kent State Golden Flashes,14,sportsdataverse
+322520142,2012,2,2,2012-09-08T23:45Z,False,False,True,142,Missouri Tigers,20,61,Georgia Bulldogs,41,sportsdataverse
+322520026,2012,2,2,2012-09-08T23:50Z,False,False,True,26,UCLA Bruins,36,158,Nebraska Cornhuskers,30,sportsdataverse
+322520023,2012,2,2,2012-09-09T00:00Z,False,False,True,23,San Jose State Spartans,45,302,UC Davis Aggies,13,sportsdataverse
+322520077,2012,2,2,2012-09-09T00:00Z,False,False,True,77,Northwestern Wildcats,23,238,Vanderbilt Commodores,13,sportsdataverse
+322520248,2012,2,2,2012-09-09T00:00Z,False,False,True,248,Houston Cougars,49,2348,Louisiana Tech Bulldogs,56,sportsdataverse
+322520251,2012,2,2,2012-09-09T00:00Z,False,False,True,251,Texas Longhorns,45,167,New Mexico Lobos,0,sportsdataverse
+322522567,2012,2,2,2012-09-09T00:00Z,False,False,True,2567,SMU Mustangs,52,2617,Stephen F Austin Lumberjacks,0,sportsdataverse
+322522439,2012,2,2,2012-09-09T02:00Z,False,False,True,2439,UNLV Rebels,14,2464,Northern Arizona Lumberjacks,17,sportsdataverse
+322520009,2012,2,2,2012-09-09T02:30Z,False,False,True,9,Arizona State Sun Devils,45,356,Illinois Fighting Illini,14,sportsdataverse
+322520012,2012,2,2,2012-09-09T02:30Z,False,False,True,12,Arizona Wildcats,59,197,Oklahoma State Cowboys,38,sportsdataverse
+322520024,2012,2,2,2012-09-09T02:30Z,False,False,True,24,Stanford Cardinal,50,150,Duke Blue Devils,13,sportsdataverse
+322570058,2012,2,3,2012-09-13T23:30Z,False,False,True,58,South Florida Bulls,13,164,Rutgers Scarlet Knights,23,sportsdataverse
+322582439,2012,2,3,2012-09-15T01:00Z,False,False,True,2439,UNLV Rebels,27,265,Washington State Cougars,35,sportsdataverse
+322590052,2012,2,3,2012-09-15T16:00Z,False,False,True,52,Florida State Seminoles,52,154,Wake Forest Demon Deacons,0,sportsdataverse
+322590135,2012,2,3,2012-09-15T16:00Z,False,False,True,135,Minnesota Golden Gophers,28,2711,Western Michigan Broncos,23,sportsdataverse
+322590158,2012,2,3,2012-09-15T16:00Z,False,False,True,158,Nebraska Cornhuskers,42,2032,Arkansas State Red Wolves,13,sportsdataverse
+322590194,2012,2,3,2012-09-15T16:00Z,False,False,True,194,Ohio State Buckeyes,35,25,California Golden Bears,28,sportsdataverse
+322590197,2012,2,3,2012-09-15T16:00Z,False,False,True,197,Oklahoma State Cowboys,65,309,Louisiana Ragin' Cajuns,24,sportsdataverse
+322590221,2012,2,3,2012-09-15T16:00Z,False,False,True,221,Pittsburgh Panthers,35,259,Virginia Tech Hokies,17,sportsdataverse
+322590349,2012,2,3,2012-09-15T16:00Z,False,False,True,349,Army Black Knights,40,2459,Northern Illinois Huskies,41,sportsdataverse
+322590356,2012,2,3,2012-09-15T16:00Z,False,False,True,356,Illinois Fighting Illini,44,2127,Charleston Southern Buccaneers,0,sportsdataverse
+322592305,2012,2,3,2012-09-15T16:00Z,False,False,True,2305,Kansas Jayhawks,6,2628,TCU Horned Frogs,20,sportsdataverse
+322592390,2012,2,3,2012-09-15T16:00Z,False,False,True,2390,Miami Hurricanes,38,2065,Bethune-Cookman Wildcats,10,sportsdataverse
+322592509,2012,2,3,2012-09-15T16:00Z,False,False,True,2509,Purdue Boilermakers,54,2199,Eastern Michigan Eagles,16,sportsdataverse
+322590002,2012,2,3,2012-09-15T16:21Z,False,False,True,2,Auburn Tigers,31,2433,Louisiana Monroe Warhawks,28,sportsdataverse
+322590120,2012,2,3,2012-09-15T16:30Z,False,False,True,120,Maryland Terrapins,21,41,Connecticut Huskies,24,sportsdataverse
+322590238,2012,2,3,2012-09-15T16:30Z,False,False,True,238,Vanderbilt Commodores,58,2506,Presbyterian College Blue Hose,0,sportsdataverse
+322590228,2012,2,3,2012-09-15T19:00Z,False,False,True,228,Clemson Tigers,41,231,Furman Paladins,7,sportsdataverse
+322592483,2012,2,3,2012-09-15T19:00Z,False,False,True,2483,Oregon Ducks,63,2635,Tennessee Tech Golden Eagles,14,sportsdataverse
+322590008,2012,2,3,2012-09-15T19:30Z,False,False,True,8,Arkansas Razorbacks,0,333,Alabama Crimson Tide,52,sportsdataverse
+322590059,2012,2,3,2012-09-15T19:30Z,False,False,True,59,Georgia Tech Yellow Jackets,56,258,Virginia Cavaliers,20,sportsdataverse
+322590077,2012,2,3,2012-09-15T19:30Z,False,False,True,77,Northwestern Wildcats,22,103,Boston College Eagles,13,sportsdataverse
+322590097,2012,2,3,2012-09-15T19:30Z,False,False,True,97,Louisville Cardinals,39,153,North Carolina Tar Heels,34,sportsdataverse
+322590130,2012,2,3,2012-09-15T19:30Z,False,False,True,130,Michigan Wolverines,63,113,Massachusetts Minutemen,13,sportsdataverse
+322590213,2012,2,3,2012-09-15T19:30Z,False,False,True,213,Penn State Nittany Lions,34,2426,Navy Midshipmen,7,sportsdataverse
+322592006,2012,2,3,2012-09-15T19:30Z,False,False,True,2006,Akron Zips,66,2415,Morgan State Bears,6,sportsdataverse
+322592294,2012,2,3,2012-09-15T19:30Z,False,False,True,2294,Iowa Hawkeyes,27,2460,Northern Iowa Panthers,16,sportsdataverse
+322592567,2012,2,3,2012-09-15T19:30Z,False,False,True,2567,SMU Mustangs,3,245,Texas A&M Aggies,48,sportsdataverse
+322592572,2012,2,3,2012-09-15T19:30Z,False,False,True,2572,Southern Mississippi Golden Eagles,14,151,East Carolina Pirates,24,sportsdataverse
+322590068,2012,2,3,2012-09-15T20:00Z,False,False,True,68,Boise State Broncos,39,193,Miami (OH) RedHawks,12,sportsdataverse
+322590183,2012,2,3,2012-09-15T20:00Z,False,False,True,183,Syracuse Orange,28,2619,Stony Brook Seawolves,17,sportsdataverse
+322590264,2012,2,3,2012-09-15T20:00Z,False,False,True,264,Washington Huskies,52,2502,Portland State Vikings,13,sportsdataverse
+322592116,2012,2,3,2012-09-15T20:00Z,False,False,True,2116,UCF Knights,33,2229,Florida Intl Golden Panthers,20,sportsdataverse
+322590277,2012,2,3,2012-09-15T20:30Z,True,False,True,277,West Virginia Mountaineers,42,256,James Madison Dukes,12,sportsdataverse
+322590152,2012,2,3,2012-09-15T22:00Z,False,False,True,152,NC State Wolfpack,31,6,South Alabama Jaguars,7,sportsdataverse
+322592247,2012,2,3,2012-09-15T22:00Z,False,False,True,2247,Georgia State Panthers,14,2636,UT San Antonio Roadrunners,38,sportsdataverse
+322592633,2012,2,3,2012-09-15T22:00Z,False,False,True,2633,Tennessee Volunteers,20,57,Florida Gators,37,sportsdataverse
+322592751,2012,2,3,2012-09-15T22:00Z,False,False,True,2751,Wyoming Cowboys,22,13,Cal Poly Mustangs,24,sportsdataverse
+322590276,2012,2,3,2012-09-15T22:30Z,False,False,True,276,Marshall Thundering Herd,24,195,Ohio Bobcats,27,sportsdataverse
+322590096,2012,2,3,2012-09-15T23:00Z,False,False,True,96,Kentucky Wildcats,31,98,Western Kentucky Hilltoppers,32,sportsdataverse
+322590142,2012,2,3,2012-09-15T23:00Z,False,False,True,142,Missouri Tigers,24,9,Arizona State Sun Devils,20,sportsdataverse
+322590150,2012,2,3,2012-09-15T23:00Z,False,False,True,150,Duke Blue Devils,54,2428,North Carolina Central Eagles,17,sportsdataverse
+322590202,2012,2,3,2012-09-15T23:00Z,False,False,True,202,Tulsa Golden Hurricane,66,2447,Nicholls State Colonels,16,sportsdataverse
+322590235,2012,2,3,2012-09-15T23:00Z,False,False,True,235,Memphis Tigers,30,2393,Middle Tennessee Blue Raiders,48,sportsdataverse
+322592132,2012,2,3,2012-09-15T23:00Z,False,False,True,2132,Cincinnati Bearcats,23,2169,Delaware State Hornets,7,sportsdataverse
+322592306,2012,2,3,2012-09-15T23:00Z,False,False,True,2306,Kansas State Wildcats,35,249,North Texas Mean Green,21,sportsdataverse
+322592348,2012,2,3,2012-09-15T23:00Z,False,False,True,2348,Louisiana Tech Bulldogs,56,242,Rice Owls,37,sportsdataverse
+322592579,2012,2,3,2012-09-15T23:00Z,False,False,True,2579,South Carolina Gamecocks,49,5,UAB Blazers,6,sportsdataverse
+322592641,2012,2,3,2012-09-15T23:00Z,False,False,True,2641,Texas Tech Red Raiders,49,167,New Mexico Lobos,14,sportsdataverse
+322592649,2012,2,3,2012-09-15T23:00Z,False,False,True,2649,Toledo Rockets,27,189,Bowling Green Falcons,15,sportsdataverse
+322592653,2012,2,3,2012-09-15T23:00Z,False,False,True,2653,Troy Trojans,24,344,Mississippi State Bulldogs,30,sportsdataverse
+322590239,2012,2,3,2012-09-15T23:05Z,False,False,True,239,Baylor Bears,48,2534,Sam Houston State Bearkats,23,sportsdataverse
+322592440,2012,2,3,2012-09-15T23:05Z,False,False,True,2440,Nevada Wolf Pack,45,2466,Northwestern State Demons,34,sportsdataverse
+322590024,2012,2,3,2012-09-15T23:30Z,False,False,True,24,Stanford Cardinal,21,30,USC Trojans,14,sportsdataverse
+322590061,2012,2,3,2012-09-15T23:30Z,False,False,True,61,Georgia Bulldogs,56,2226,Florida Atlantic Owls,20,sportsdataverse
+322590021,2012,2,3,2012-09-16T00:00Z,False,False,True,21,San Diego State Aztecs,49,155,North Dakota,41,sportsdataverse
+322590023,2012,2,3,2012-09-16T00:00Z,False,False,True,23,San Jose State Spartans,40,36,Colorado State Rams,20,sportsdataverse
+322590066,2012,2,3,2012-09-16T00:00Z,False,False,True,66,Iowa State Cyclones,37,2710,Western Illinois Leathernecks,3,sportsdataverse
+322590084,2012,2,3,2012-09-16T00:00Z,False,False,True,84,Indiana Hoosiers,39,2050,Ball State Cardinals,41,sportsdataverse
+322590099,2012,2,3,2012-09-16T00:00Z,False,False,True,99,LSU Tigers,63,70,Idaho Vandals,14,sportsdataverse
+322590127,2012,2,3,2012-09-16T00:00Z,False,False,True,127,Michigan State Spartans,3,87,Notre Dame Fighting Irish,20,sportsdataverse
+322590275,2012,2,3,2012-09-16T00:00Z,False,False,True,275,Wisconsin Badgers,16,328,Utah State Aggies,14,sportsdataverse
+322590278,2012,2,3,2012-09-16T00:00Z,False,False,True,278,Fresno State Bulldogs,69,38,Colorado Buffaloes,14,sportsdataverse
+322592638,2012,2,3,2012-09-16T00:00Z,False,False,True,2638,UTEP Miners,41,166,New Mexico State Aggies,28,sportsdataverse
+322590145,2012,2,3,2012-09-16T01:26Z,False,False,True,145,Ole Miss Rebels,31,251,Texas Longhorns,66,sportsdataverse
+322590254,2012,2,3,2012-09-16T02:15Z,False,False,True,254,Utah Utes,24,252,BYU Cougars,21,sportsdataverse
+322590012,2012,2,3,2012-09-16T02:30Z,False,False,True,12,Arizona Wildcats,56,2569,South Carolina State Bulldogs,0,sportsdataverse
+322590026,2012,2,3,2012-09-16T02:30Z,False,False,True,26,UCLA Bruins,37,248,Houston Cougars,6,sportsdataverse
+322590062,2012,2,3,2012-09-16T04:00Z,False,False,True,62,Hawai'i Rainbow Warriors,54,2320,Lamar Cardinals,2,sportsdataverse
+322632084,2012,2,4,2012-09-19T23:00Z,False,False,True,2084,Buffalo Bulls,7,2309,Kent State Golden Flashes,23,sportsdataverse
+322640068,2012,2,4,2012-09-21T01:00Z,False,False,True,68,Boise State Broncos,7,252,BYU Cougars,6,sportsdataverse
+322652433,2012,2,4,2012-09-22T00:00Z,False,False,True,2433,Louisiana Monroe Warhawks,42,239,Baylor Bears,47,sportsdataverse
+322660057,2012,2,4,2012-09-22T16:00Z,False,False,True,57,Florida Gators,38,96,Kentucky Wildcats,0,sportsdataverse
+322660193,2012,2,4,2012-09-22T16:00Z,False,False,True,193,Miami (OH) RedHawks,27,113,Massachusetts Minutemen,16,sportsdataverse
+322660194,2012,2,4,2012-09-22T16:00Z,False,False,True,194,Ohio State Buckeyes,29,5,UAB Blazers,15,sportsdataverse
+322660259,2012,2,4,2012-09-22T16:00Z,False,False,True,259,Virginia Tech Hokies,37,189,Bowling Green Falcons,0,sportsdataverse
+322660275,2012,2,4,2012-09-22T16:00Z,False,False,True,275,Wisconsin Badgers,37,2638,UTEP Miners,26,sportsdataverse
+322660277,2012,2,4,2012-09-22T16:00Z,False,False,True,277,West Virginia Mountaineers,31,120,Maryland Terrapins,21,sportsdataverse
+322662294,2012,2,4,2012-09-22T16:00Z,False,False,True,2294,Iowa Hawkeyes,31,2117,Central Michigan Chippewas,32,sportsdataverse
+322662628,2012,2,4,2012-09-22T16:00Z,False,False,True,2628,TCU Horned Frogs,27,258,Virginia Cavaliers,7,sportsdataverse
+322662655,2012,2,4,2012-09-22T16:00Z,False,False,True,2655,Tulane Green Wave,0,145,Ole Miss Rebels,39,sportsdataverse
+322660154,2012,2,4,2012-09-22T16:30Z,False,False,True,154,Wake Forest Demon Deacons,49,349,Army Black Knights,37,sportsdataverse
+322660195,2012,2,4,2012-09-22T18:00Z,False,False,True,195,Ohio Bobcats,44,2450,Norfolk State Spartans,10,sportsdataverse
+322662636,2012,2,4,2012-09-22T18:00Z,False,False,True,2636,UT San Antonio Roadrunners,56,2823,Northwestern Oklahoma State Rangers,3,sportsdataverse
+322662711,2012,2,4,2012-09-22T18:34Z,False,False,True,2711,Western Michigan Broncos,30,41,Connecticut Huskies,24,sportsdataverse
+322660059,2012,2,4,2012-09-22T19:00Z,False,False,True,59,Georgia Tech Yellow Jackets,36,2390,Miami Hurricanes,42,sportsdataverse
+322660026,2012,2,4,2012-09-22T19:30Z,False,False,True,26,UCLA Bruins,20,204,Oregon State Beavers,27,sportsdataverse
+322660077,2012,2,4,2012-09-22T19:30Z,False,False,True,77,Northwestern Wildcats,38,233,South Dakota Coyotes,7,sportsdataverse
+322660127,2012,2,4,2012-09-22T19:30Z,False,False,True,127,Michigan State Spartans,23,2199,Eastern Michigan Eagles,7,sportsdataverse
+322660153,2012,2,4,2012-09-22T19:30Z,False,False,True,153,North Carolina Tar Heels,27,151,East Carolina Pirates,6,sportsdataverse
+322660158,2012,2,4,2012-09-22T19:30Z,False,False,True,158,Nebraska Cornhuskers,73,304,Idaho State Bengals,7,sportsdataverse
+322660213,2012,2,4,2012-09-22T19:30Z,False,False,True,213,Penn State Nittany Lions,24,218,Temple Owls,13,sportsdataverse
+322660221,2012,2,4,2012-09-22T19:30Z,False,False,True,221,Pittsburgh Panthers,55,2241,Gardner-Webb Bulldogs,10,sportsdataverse
+322660242,2012,2,4,2012-09-22T19:30Z,False,False,True,242,Rice Owls,51,276,Marshall Thundering Herd,54,sportsdataverse
+322662426,2012,2,4,2012-09-22T19:30Z,False,False,True,2426,Navy Midshipmen,41,2678,VMI Keydets,3,sportsdataverse
+322662459,2012,2,4,2012-09-22T19:30Z,False,False,True,2459,Northern Illinois Huskies,30,2305,Kansas Jayhawks,23,sportsdataverse
+322662579,2012,2,4,2012-09-22T19:30Z,False,False,True,2579,South Carolina Gamecocks,31,142,Missouri Tigers,10,sportsdataverse
+322660265,2012,2,4,2012-09-22T20:00Z,False,False,True,265,Washington State Cougars,34,38,Colorado Buffaloes,35,sportsdataverse
+322662050,2012,2,4,2012-09-22T20:30Z,False,False,True,2050,Ball State Cardinals,31,58,South Florida Bulls,27,sportsdataverse
+322660070,2012,2,4,2012-09-22T21:00Z,False,False,True,70,Idaho Vandals,37,2751,Wyoming Cowboys,40,sportsdataverse
+322660333,2012,2,4,2012-09-22T21:00Z,False,False,True,333,Alabama Crimson Tide,40,2226,Florida Atlantic Owls,7,sportsdataverse
+322660030,2012,2,4,2012-09-22T22:00Z,False,False,True,30,USC Trojans,27,25,California Golden Bears,9,sportsdataverse
+322660150,2012,2,4,2012-09-22T22:00Z,False,False,True,150,Duke Blue Devils,38,235,Memphis Tigers,14,sportsdataverse
+322660152,2012,2,4,2012-09-22T22:00Z,False,False,True,152,NC State Wolfpack,52,2643,The Citadel Bulldogs,14,sportsdataverse
+322660002,2012,2,4,2012-09-22T23:00Z,False,False,True,2,Auburn Tigers,10,99,LSU Tigers,12,sportsdataverse
+322660008,2012,2,4,2012-09-22T23:00Z,False,False,True,8,Arkansas Razorbacks,26,164,Rutgers Scarlet Knights,35,sportsdataverse
+322660036,2012,2,4,2012-09-22T23:00Z,False,False,True,36,Colorado State Rams,19,328,Utah State Aggies,31,sportsdataverse
+322660098,2012,2,4,2012-09-22T23:00Z,False,False,True,98,Western Kentucky Hilltoppers,42,2572,Southern Mississippi Golden Eagles,17,sportsdataverse
+322660245,2012,2,4,2012-09-22T23:00Z,False,False,True,245,Texas A&M Aggies,70,2569,South Carolina State Bulldogs,14,sportsdataverse
+322660249,2012,2,4,2012-09-22T23:00Z,False,False,True,249,North Texas Mean Green,7,2653,Troy Trojans,14,sportsdataverse
+322660326,2012,2,4,2012-09-22T23:00Z,False,False,True,326,Texas State Bobcats,41,2617,Stephen F Austin Lumberjacks,37,sportsdataverse
+322660344,2012,2,4,2012-09-22T23:00Z,False,False,True,344,Mississippi State Bulldogs,30,6,South Alabama Jaguars,10,sportsdataverse
+322662032,2012,2,4,2012-09-22T23:00Z,False,False,True,2032,Arkansas State Red Wolves,56,2016,Alcorn State Braves,0,sportsdataverse
+322662229,2012,2,4,2012-09-22T23:00Z,False,False,True,2229,Florida Intl Golden Panthers,21,97,Louisville Cardinals,28,sportsdataverse
+322662649,2012,2,4,2012-09-22T23:00Z,False,False,True,2649,Toledo Rockets,38,324,Coastal Carolina Chanticleers,28,sportsdataverse
+322660087,2012,2,4,2012-09-22T23:30Z,False,False,True,87,Notre Dame Fighting Irish,13,130,Michigan Wolverines,6,sportsdataverse
+322662633,2012,2,4,2012-09-22T23:30Z,False,False,True,2633,Tennessee Volunteers,47,2006,Akron Zips,26,sportsdataverse
+322660061,2012,2,4,2012-09-22T23:45Z,False,False,True,61,Georgia Bulldogs,48,238,Vanderbilt Commodores,3,sportsdataverse
+322660201,2012,2,4,2012-09-22T23:50Z,False,False,True,201,Oklahoma Sooners,19,2306,Kansas State Wildcats,24,sportsdataverse
+322660021,2012,2,4,2012-09-23T00:00Z,False,False,True,21,San Diego State Aztecs,34,23,San Jose State Spartans,38,sportsdataverse
+322660052,2012,2,4,2012-09-23T00:00Z,False,False,True,52,Florida State Seminoles,49,228,Clemson Tigers,37,sportsdataverse
+322660135,2012,2,4,2012-09-23T00:00Z,False,False,True,135,Minnesota Golden Gophers,17,183,Syracuse Orange,10,sportsdataverse
+322660166,2012,2,4,2012-09-23T00:00Z,False,False,True,166,New Mexico State Aggies,14,167,New Mexico Lobos,27,sportsdataverse
+322660202,2012,2,4,2012-09-23T00:00Z,False,False,True,202,Tulsa Golden Hurricane,27,278,Fresno State Bulldogs,26,sportsdataverse
+322660356,2012,2,4,2012-09-23T00:00Z,False,False,True,356,Illinois Fighting Illini,24,2348,Louisiana Tech Bulldogs,52,sportsdataverse
+322660009,2012,2,4,2012-09-23T02:00Z,False,False,True,9,Arizona State Sun Devils,37,254,Utah Utes,7,sportsdataverse
+322662439,2012,2,4,2012-09-23T02:00Z,False,False,True,2439,UNLV Rebels,38,2005,Air Force Falcons,35,sportsdataverse
+322660062,2012,2,4,2012-09-23T02:30Z,False,False,True,62,Hawai'i Rainbow Warriors,24,2440,Nevada Wolf Pack,69,sportsdataverse
+322662483,2012,2,4,2012-09-23T02:30Z,False,False,True,2483,Oregon Ducks,49,12,Arizona Wildcats,0,sportsdataverse
+322710264,2012,2,5,2012-09-28T01:00Z,False,False,True,264,Washington Huskies,17,24,Stanford Cardinal,13,sportsdataverse
+322720252,2012,2,5,2012-09-29T00:00Z,False,False,True,252,BYU Cougars,47,62,Hawai'i Rainbow Warriors,0,sportsdataverse
+322730041,2012,2,5,2012-09-29T16:00Z,False,False,True,41,Connecticut Huskies,24,2084,Buffalo Bulls,17,sportsdataverse
+322730059,2012,2,5,2012-09-29T16:00Z,False,False,True,59,Georgia Tech Yellow Jackets,28,2393,Middle Tennessee Blue Raiders,49,sportsdataverse
+322730077,2012,2,5,2012-09-29T16:00Z,False,False,True,77,Northwestern Wildcats,44,84,Indiana Hoosiers,29,sportsdataverse
+322730277,2012,2,5,2012-09-29T16:00Z,False,False,True,277,West Virginia Mountaineers,70,239,Baylor Bears,63,sportsdataverse
+322730349,2012,2,5,2012-09-29T16:00Z,False,False,True,349,Army Black Knights,3,2619,Stony Brook Seawolves,23,sportsdataverse
+322730356,2012,2,5,2012-09-29T16:00Z,False,False,True,356,Illinois Fighting Illini,7,213,Penn State Nittany Lions,35,sportsdataverse
+322732116,2012,2,5,2012-09-29T16:00Z,False,False,True,2116,UCF Knights,16,142,Missouri Tigers,21,sportsdataverse
+322732294,2012,2,5,2012-09-29T16:00Z,False,False,True,2294,Iowa Hawkeyes,31,135,Minnesota Golden Gophers,13,sportsdataverse
+322732309,2012,2,5,2012-09-29T16:00Z,False,False,True,2309,Kent State Golden Flashes,45,2050,Ball State Cardinals,43,sportsdataverse
+322732390,2012,2,5,2012-09-29T16:00Z,False,False,True,2390,Miami Hurricanes,44,152,NC State Wolfpack,37,sportsdataverse
+322730245,2012,2,5,2012-09-29T16:21Z,False,False,True,245,Texas A&M Aggies,58,8,Arkansas Razorbacks,10,sportsdataverse
+322730154,2012,2,5,2012-09-29T16:30Z,False,False,True,154,Wake Forest Demon Deacons,27,150,Duke Blue Devils,34,sportsdataverse
+322730326,2012,2,5,2012-09-29T18:00Z,False,False,True,326,Texas State Bobcats,21,2440,Nevada Wolf Pack,34,sportsdataverse
+322732005,2012,2,5,2012-09-29T18:00Z,False,False,True,2005,Air Force Falcons,42,36,Colorado State Rams,21,sportsdataverse
+322732006,2012,2,5,2012-09-29T18:00Z,False,False,True,2006,Akron Zips,49,193,Miami (OH) RedHawks,56,sportsdataverse
+322730005,2012,2,5,2012-09-29T19:00Z,False,False,True,5,UAB Blazers,42,202,Tulsa Golden Hurricane,49,sportsdataverse
+322732509,2012,2,5,2012-09-29T19:15Z,False,False,True,2509,Purdue Boilermakers,51,276,Marshall Thundering Herd,41,sportsdataverse
+322730006,2012,2,5,2012-09-29T19:30Z,False,False,True,6,South Alabama Jaguars,10,2653,Troy Trojans,31,sportsdataverse
+322730061,2012,2,5,2012-09-29T19:30Z,False,False,True,61,Georgia Bulldogs,51,2633,Tennessee Volunteers,44,sportsdataverse
+322730103,2012,2,5,2012-09-29T19:30Z,False,False,True,103,Boston College Eagles,31,228,Clemson Tigers,45,sportsdataverse
+322730113,2012,2,5,2012-09-29T19:30Z,False,False,True,113,Massachusetts Minutemen,34,195,Ohio Bobcats,37,sportsdataverse
+322730127,2012,2,5,2012-09-29T19:30Z,False,False,True,127,Michigan State Spartans,16,194,Ohio State Buckeyes,17,sportsdataverse
+322730153,2012,2,5,2012-09-29T19:30Z,False,False,True,153,North Carolina Tar Heels,66,70,Idaho Vandals,0,sportsdataverse
+322730189,2012,2,5,2012-09-29T19:30Z,False,False,True,189,Bowling Green Falcons,48,227,Rhode Island Rams,8,sportsdataverse
+322730242,2012,2,5,2012-09-29T19:30Z,True,False,True,242,Rice Owls,14,248,Houston Cougars,35,sportsdataverse
+322730258,2012,2,5,2012-09-29T19:30Z,False,False,True,258,Virginia Cavaliers,38,2348,Louisiana Tech Bulldogs,44,sportsdataverse
+322732132,2012,2,5,2012-09-29T19:30Z,True,False,True,2132,Cincinnati Bearcats,27,259,Virginia Tech Hokies,24,sportsdataverse
+322732426,2012,2,5,2012-09-29T19:30Z,False,False,True,2426,Navy Midshipmen,0,23,San Jose State Spartans,12,sportsdataverse
+322732459,2012,2,5,2012-09-29T19:30Z,False,False,True,2459,Northern Illinois Huskies,55,2117,Central Michigan Chippewas,24,sportsdataverse
+322732655,2012,2,5,2012-09-29T19:30Z,False,False,True,2655,Tulane Green Wave,10,2433,Louisiana Monroe Warhawks,63,sportsdataverse
+322730025,2012,2,5,2012-09-29T20:00Z,False,False,True,25,California Golden Bears,17,9,Arizona State Sun Devils,27,sportsdataverse
+322732226,2012,2,5,2012-09-29T21:00Z,False,False,True,2226,Florida Atlantic Owls,14,249,North Texas Mean Green,20,sportsdataverse
+322730038,2012,2,5,2012-09-29T22:00Z,False,False,True,38,Colorado Buffaloes,14,26,UCLA Bruins,42,sportsdataverse
+322730058,2012,2,5,2012-09-29T22:00Z,False,False,True,58,South Florida Bulls,17,52,Florida State Seminoles,30,sportsdataverse
+322730167,2012,2,5,2012-09-29T22:00Z,False,False,True,167,New Mexico Lobos,29,68,Boise State Broncos,32,sportsdataverse
+322730066,2012,2,5,2012-09-29T23:00Z,False,False,True,66,Iowa State Cyclones,13,2641,Texas Tech Red Raiders,24,sportsdataverse
+322730096,2012,2,5,2012-09-29T23:00Z,False,False,True,96,Kentucky Wildcats,17,2579,South Carolina Gamecocks,38,sportsdataverse
+322730099,2012,2,5,2012-09-29T23:00Z,False,False,True,99,LSU Tigers,38,119,Towson Tigers,22,sportsdataverse
+322730151,2012,2,5,2012-09-29T23:00Z,False,False,True,151,East Carolina Pirates,28,2638,UTEP Miners,18,sportsdataverse
+322730309,2012,2,5,2012-09-29T23:00Z,False,False,True,309,Louisiana Ragin' Cajuns,48,2229,Florida Intl Golden Panthers,20,sportsdataverse
+322732032,2012,2,5,2012-09-29T23:00Z,False,False,True,2032,Arkansas State Red Wolves,13,98,Western Kentucky Hilltoppers,26,sportsdataverse
+322732567,2012,2,5,2012-09-29T23:00Z,False,False,True,2567,SMU Mustangs,16,2628,TCU Horned Frogs,24,sportsdataverse
+322732711,2012,2,5,2012-09-29T23:00Z,False,False,True,2711,Western Michigan Broncos,17,2649,Toledo Rockets,37,sportsdataverse
+322730197,2012,2,5,2012-09-29T23:50Z,False,False,True,197,Oklahoma State Cowboys,36,251,Texas Longhorns,41,sportsdataverse
+322730158,2012,2,5,2012-09-30T00:00Z,False,False,True,158,Nebraska Cornhuskers,30,275,Wisconsin Badgers,27,sportsdataverse
+322730166,2012,2,5,2012-09-30T00:00Z,False,False,True,166,New Mexico State Aggies,14,2636,UT San Antonio Roadrunners,35,sportsdataverse
+322730328,2012,2,5,2012-09-30T00:00Z,False,False,True,328,Utah State Aggies,35,2439,UNLV Rebels,13,sportsdataverse
+322732572,2012,2,5,2012-09-30T00:00Z,False,False,True,2572,Southern Mississippi Golden Eagles,17,97,Louisville Cardinals,21,sportsdataverse
+322730333,2012,2,5,2012-09-30T01:15Z,False,False,True,333,Alabama Crimson Tide,33,145,Ole Miss Rebels,14,sportsdataverse
+322730012,2012,2,5,2012-09-30T02:00Z,False,False,True,12,Arizona Wildcats,35,204,Oregon State Beavers,38,sportsdataverse
+322730278,2012,2,5,2012-09-30T02:00Z,False,False,True,278,Fresno State Bulldogs,52,21,San Diego State Aztecs,40,sportsdataverse
+322730265,2012,2,5,2012-09-30T02:30Z,False,False,True,265,Washington State Cougars,26,2483,Oregon Ducks,51,sportsdataverse
+322782229,2012,2,6,2012-10-04T23:30Z,False,False,True,2229,Florida Intl Golden Panthers,20,2032,Arkansas State Red Wolves,34,sportsdataverse
+322782116,2012,2,6,2012-10-05T00:00Z,False,False,True,2116,UCF Knights,40,151,East Carolina Pirates,20,sportsdataverse
+322780254,2012,2,6,2012-10-05T01:00Z,False,False,True,254,Utah Utes,28,30,USC Trojans,38,sportsdataverse
+322790183,2012,2,6,2012-10-05T23:00Z,False,False,True,183,Syracuse Orange,14,221,Pittsburgh Panthers,13,sportsdataverse
+322790252,2012,2,6,2012-10-06T02:15Z,False,False,True,252,BYU Cougars,6,328,Utah State Aggies,3,sportsdataverse
+322802005,2012,2,6,2012-10-06T15:30Z,False,False,True,2005,Air Force Falcons,21,2426,Navy Midshipmen,28,sportsdataverse
+322800002,2012,2,6,2012-10-06T16:00Z,False,False,True,2,Auburn Tigers,7,8,Arkansas Razorbacks,24,sportsdataverse
+322800084,2012,2,6,2012-10-06T16:00Z,False,False,True,84,Indiana Hoosiers,27,127,Michigan State Spartans,31,sportsdataverse
+322800164,2012,2,6,2012-10-06T16:00Z,False,False,True,164,Rutgers Scarlet Knights,19,41,Connecticut Huskies,3,sportsdataverse
+322800195,2012,2,6,2012-10-06T16:00Z,False,False,True,195,Ohio Bobcats,38,2084,Buffalo Bulls,31,sportsdataverse
+322800213,2012,2,6,2012-10-06T16:00Z,False,False,True,213,Penn State Nittany Lions,39,77,Northwestern Wildcats,28,sportsdataverse
+322800218,2012,2,6,2012-10-06T16:00Z,False,False,True,218,Temple Owls,37,58,South Florida Bulls,28,sportsdataverse
+322800349,2012,2,6,2012-10-06T16:00Z,False,False,True,349,Army Black Knights,34,103,Boston College Eagles,31,sportsdataverse
+322802306,2012,2,6,2012-10-06T16:00Z,False,False,True,2306,Kansas State Wildcats,56,2305,Kansas Jayhawks,16,sportsdataverse
+322802572,2012,2,6,2012-10-06T16:00Z,False,False,True,2572,Southern Mississippi Golden Eagles,14,68,Boise State Broncos,40,sportsdataverse
+322800096,2012,2,6,2012-10-06T16:21Z,False,False,True,96,Kentucky Wildcats,14,344,Mississippi State Bulldogs,27,sportsdataverse
+322800153,2012,2,6,2012-10-06T16:30Z,False,False,True,153,North Carolina Tar Heels,48,259,Virginia Tech Hokies,34,sportsdataverse
+322802199,2012,2,6,2012-10-06T17:00Z,False,False,True,2199,Eastern Michigan Eagles,14,2309,Kent State Golden Flashes,41,sportsdataverse
+322802006,2012,2,6,2012-10-06T18:00Z,False,False,True,2006,Akron Zips,10,189,Bowling Green Falcons,24,sportsdataverse
+322802711,2012,2,6,2012-10-06T18:00Z,False,False,True,2711,Western Michigan Broncos,52,113,Massachusetts Minutemen,14,sportsdataverse
+322800005,2012,2,6,2012-10-06T19:00Z,False,False,True,5,UAB Blazers,52,2545,Southeastern Louisiana Lions,3,sportsdataverse
+322800024,2012,2,6,2012-10-06T19:00Z,False,False,True,24,Stanford Cardinal,54,12,Arizona Wildcats,48,sportsdataverse
+322800150,2012,2,6,2012-10-06T19:00Z,False,False,True,150,Duke Blue Devils,42,258,Virginia Cavaliers,17,sportsdataverse
+322802050,2012,2,6,2012-10-06T19:00Z,False,False,True,2050,Ball State Cardinals,23,2459,Northern Illinois Huskies,35,sportsdataverse
+322802649,2012,2,6,2012-10-06T19:00Z,False,False,True,2649,Toledo Rockets,50,2117,Central Michigan Chippewas,35,sportsdataverse
+322800057,2012,2,6,2012-10-06T19:30Z,False,False,True,57,Florida Gators,14,99,LSU Tigers,6,sportsdataverse
+322800120,2012,2,6,2012-10-06T19:30Z,False,False,True,120,Maryland Terrapins,19,154,Wake Forest Demon Deacons,14,sportsdataverse
+322800228,2012,2,6,2012-10-06T19:30Z,False,False,True,228,Clemson Tigers,47,59,Georgia Tech Yellow Jackets,31,sportsdataverse
+322800275,2012,2,6,2012-10-06T19:30Z,False,False,True,275,Wisconsin Badgers,31,356,Illinois Fighting Illini,14,sportsdataverse
+322800276,2012,2,6,2012-10-06T19:30Z,False,False,True,276,Marshall Thundering Herd,38,202,Tulsa Golden Hurricane,45,sportsdataverse
+322802393,2012,2,6,2012-10-06T19:30Z,False,False,True,2393,Middle Tennessee Blue Raiders,17,2433,Louisiana Monroe Warhawks,31,sportsdataverse
+322802628,2012,2,6,2012-10-06T19:30Z,False,False,True,2628,TCU Horned Frogs,23,66,Iowa State Cyclones,37,sportsdataverse
+322802641,2012,2,6,2012-10-06T19:30Z,False,False,True,2641,Texas Tech Red Raiders,20,201,Oklahoma Sooners,41,sportsdataverse
+322802509,2012,2,6,2012-10-06T20:00Z,False,False,True,2509,Purdue Boilermakers,13,130,Michigan Wolverines,44,sportsdataverse
+322800070,2012,2,6,2012-10-06T21:00Z,False,False,True,70,Idaho Vandals,26,166,New Mexico State Aggies,18,sportsdataverse
+322800309,2012,2,6,2012-10-06T21:00Z,False,False,True,309,Louisiana Ragin' Cajuns,41,2655,Tulane Green Wave,13,sportsdataverse
+322800167,2012,2,6,2012-10-06T22:00Z,False,False,True,167,New Mexico Lobos,35,326,Texas State Bobcats,14,sportsdataverse
+322800204,2012,2,6,2012-10-06T22:00Z,False,False,True,204,Oregon State Beavers,19,265,Washington State Cougars,6,sportsdataverse
+322800036,2012,2,6,2012-10-06T23:00Z,False,False,True,36,Colorado State Rams,7,278,Fresno State Bulldogs,28,sportsdataverse
+322800142,2012,2,6,2012-10-06T23:00Z,False,False,True,142,Missouri Tigers,15,238,Vanderbilt Commodores,19,sportsdataverse
+322800145,2012,2,6,2012-10-06T23:00Z,False,False,True,145,Ole Miss Rebels,27,245,Texas A&M Aggies,30,sportsdataverse
+322800235,2012,2,6,2012-10-06T23:00Z,False,False,True,235,Memphis Tigers,14,242,Rice Owls,10,sportsdataverse
+322800248,2012,2,6,2012-10-06T23:00Z,False,False,True,248,Houston Cougars,44,249,North Texas Mean Green,21,sportsdataverse
+322800251,2012,2,6,2012-10-06T23:00Z,False,False,True,251,Texas Longhorns,45,277,West Virginia Mountaineers,48,sportsdataverse
+322802132,2012,2,6,2012-10-06T23:00Z,False,False,True,2132,Cincinnati Bearcats,52,193,Miami (OH) RedHawks,14,sportsdataverse
+322802348,2012,2,6,2012-10-06T23:00Z,False,False,True,2348,Louisiana Tech Bulldogs,58,2439,UNLV Rebels,31,sportsdataverse
+322802440,2012,2,6,2012-10-06T23:05Z,False,False,True,2440,Nevada Wolf Pack,35,2751,Wyoming Cowboys,28,sportsdataverse
+322802579,2012,2,6,2012-10-06T23:08Z,False,False,True,2579,South Carolina Gamecocks,35,61,Georgia Bulldogs,7,sportsdataverse
+322800087,2012,2,6,2012-10-06T23:30Z,False,False,True,87,Notre Dame Fighting Irish,41,2390,Miami Hurricanes,3,sportsdataverse
+322800021,2012,2,6,2012-10-07T00:00Z,False,False,True,21,San Diego State Aztecs,52,62,Hawai'i Rainbow Warriors,14,sportsdataverse
+322800152,2012,2,6,2012-10-07T00:00Z,False,False,True,152,NC State Wolfpack,17,52,Florida State Seminoles,16,sportsdataverse
+322800194,2012,2,6,2012-10-07T00:00Z,False,False,True,194,Ohio State Buckeyes,63,158,Nebraska Cornhuskers,38,sportsdataverse
+322802638,2012,2,6,2012-10-07T00:00Z,False,False,True,2638,UTEP Miners,0,2567,SMU Mustangs,17,sportsdataverse
+322800025,2012,2,6,2012-10-07T02:00Z,False,False,True,25,California Golden Bears,43,26,UCLA Bruins,17,sportsdataverse
+322802483,2012,2,6,2012-10-07T02:30Z,False,False,True,2483,Oregon Ducks,52,264,Washington Huskies,21,sportsdataverse
+322852653,2012,2,7,2012-10-11T23:30Z,False,False,True,2653,Troy Trojans,26,98,Western Kentucky Hilltoppers,31,sportsdataverse
+322850202,2012,2,7,2012-10-12T00:00Z,False,False,True,202,Tulsa Golden Hurricane,33,2638,UTEP Miners,11,sportsdataverse
+322850038,2012,2,7,2012-10-12T01:00Z,False,False,True,38,Colorado Buffaloes,17,9,Arizona State Sun Devils,51,sportsdataverse
+322862117,2012,2,7,2012-10-13T00:00Z,False,False,True,2117,Central Michigan Chippewas,13,2426,Navy Midshipmen,31,sportsdataverse
+322870221,2012,2,7,2012-10-13T15:00Z,False,False,True,221,Pittsburgh Panthers,35,97,Louisville Cardinals,45,sportsdataverse
+322870066,2012,2,7,2012-10-13T16:00Z,False,False,True,66,Iowa State Cyclones,21,2306,Kansas State Wildcats,27,sportsdataverse
+322870127,2012,2,7,2012-10-13T16:00Z,False,False,True,127,Michigan State Spartans,16,2294,Iowa Hawkeyes,19,sportsdataverse
+322870135,2012,2,7,2012-10-13T16:00Z,False,False,True,135,Minnesota Golden Gophers,13,77,Northwestern Wildcats,21,sportsdataverse
+322870164,2012,2,7,2012-10-13T16:00Z,False,False,True,164,Rutgers Scarlet Knights,23,183,Syracuse Orange,15,sportsdataverse
+322870201,2012,2,7,2012-10-13T16:00Z,True,False,True,201,Oklahoma Sooners,63,251,Texas Longhorns,21,sportsdataverse
+322870248,2012,2,7,2012-10-13T16:00Z,False,False,True,248,Houston Cougars,39,5,UAB Blazers,17,sportsdataverse
+322870349,2012,2,7,2012-10-13T16:00Z,False,False,True,349,Army Black Knights,17,2309,Kent State Golden Flashes,31,sportsdataverse
+322872509,2012,2,7,2012-10-13T16:00Z,False,False,True,2509,Purdue Boilermakers,14,275,Wisconsin Badgers,38,sportsdataverse
+322870145,2012,2,7,2012-10-13T16:21Z,False,False,True,145,Ole Miss Rebels,41,2,Auburn Tigers,20,sportsdataverse
+322870259,2012,2,7,2012-10-13T16:30Z,False,False,True,259,Virginia Tech Hokies,41,150,Duke Blue Devils,20,sportsdataverse
+322870041,2012,2,7,2012-10-13T17:00Z,False,False,True,41,Connecticut Huskies,14,218,Temple Owls,17,sportsdataverse
+322872199,2012,2,7,2012-10-13T17:00Z,False,False,True,2199,Eastern Michigan Eagles,47,2649,Toledo Rockets,52,sportsdataverse
+322872655,2012,2,7,2012-10-13T17:00Z,False,False,True,2655,Tulane Green Wave,27,2567,SMU Mustangs,26,sportsdataverse
+322870195,2012,2,7,2012-10-13T18:00Z,False,False,True,195,Ohio Bobcats,34,2006,Akron Zips,28,sportsdataverse
+322872390,2012,2,7,2012-10-13T18:30Z,False,False,True,2390,Miami Hurricanes,14,153,North Carolina Tar Heels,18,sportsdataverse
+322870026,2012,2,7,2012-10-13T19:00Z,False,False,True,26,UCLA Bruins,21,254,Utah Utes,14,sportsdataverse
+322870258,2012,2,7,2012-10-13T19:00Z,False,False,True,258,Virginia Cavaliers,20,120,Maryland Terrapins,27,sportsdataverse
+322872050,2012,2,7,2012-10-13T19:00Z,False,False,True,2050,Ball State Cardinals,30,2711,Western Michigan Broncos,24,sportsdataverse
+322872439,2012,2,7,2012-10-13T19:00Z,False,False,True,2439,UNLV Rebels,37,2440,Nevada Wolf Pack,42,sportsdataverse
+322870068,2012,2,7,2012-10-13T19:30Z,False,False,True,68,Boise State Broncos,20,278,Fresno State Bulldogs,10,sportsdataverse
+322870087,2012,2,7,2012-10-13T19:30Z,False,False,True,87,Notre Dame Fighting Irish,20,24,Stanford Cardinal,13,sportsdataverse
+322870130,2012,2,7,2012-10-13T19:30Z,False,False,True,130,Michigan Wolverines,45,356,Illinois Fighting Illini,0,sportsdataverse
+322870142,2012,2,7,2012-10-13T19:30Z,False,False,True,142,Missouri Tigers,10,333,Alabama Crimson Tide,42,sportsdataverse
+322870189,2012,2,7,2012-10-13T19:30Z,False,False,True,189,Bowling Green Falcons,37,193,Miami (OH) RedHawks,12,sportsdataverse
+322870242,2012,2,7,2012-10-13T19:30Z,False,False,True,242,Rice Owls,34,2636,UT San Antonio Roadrunners,14,sportsdataverse
+322870252,2012,2,7,2012-10-13T19:30Z,False,False,True,252,BYU Cougars,24,204,Oregon State Beavers,42,sportsdataverse
+322872305,2012,2,7,2012-10-13T19:30Z,False,False,True,2305,Kansas Jayhawks,14,197,Oklahoma State Cowboys,20,sportsdataverse
+322872459,2012,2,7,2012-10-13T19:30Z,False,False,True,2459,Northern Illinois Huskies,45,2084,Buffalo Bulls,3,sportsdataverse
+322872641,2012,2,7,2012-10-13T19:30Z,False,False,True,2641,Texas Tech Red Raiders,49,277,West Virginia Mountaineers,14,sportsdataverse
+322870023,2012,2,7,2012-10-13T20:00Z,False,False,True,23,San Jose State Spartans,27,328,Utah State Aggies,49,sportsdataverse
+322870151,2012,2,7,2012-10-13T20:30Z,False,False,True,151,East Carolina Pirates,41,235,Memphis Tigers,7,sportsdataverse
+322870052,2012,2,7,2012-10-13T21:30Z,False,False,True,52,Florida State Seminoles,51,103,Boston College Eagles,7,sportsdataverse
+322870238,2012,2,7,2012-10-13T22:00Z,False,False,True,238,Vanderbilt Commodores,17,57,Florida Gators,31,sportsdataverse
+322872229,2012,2,7,2012-10-13T22:00Z,False,False,True,2229,Florida Intl Golden Panthers,30,2393,Middle Tennessee Blue Raiders,34,sportsdataverse
+322870021,2012,2,7,2012-10-13T22:30Z,False,False,True,21,San Diego State Aztecs,38,36,Colorado State Rams,14,sportsdataverse
+322870008,2012,2,7,2012-10-13T23:00Z,False,False,True,8,Arkansas Razorbacks,49,96,Kentucky Wildcats,7,sportsdataverse
+322870239,2012,2,7,2012-10-13T23:00Z,False,False,True,239,Baylor Bears,21,2628,TCU Horned Frogs,49,sportsdataverse
+322870264,2012,2,7,2012-10-13T23:00Z,False,False,True,264,Washington Huskies,14,30,USC Trojans,24,sportsdataverse
+322870326,2012,2,7,2012-10-13T23:00Z,False,False,True,326,Texas State Bobcats,38,70,Idaho Vandals,7,sportsdataverse
+322872032,2012,2,7,2012-10-13T23:00Z,False,False,True,2032,Arkansas State Red Wolves,36,6,South Alabama Jaguars,29,sportsdataverse
+322872132,2012,2,7,2012-10-13T23:00Z,False,False,True,2132,Cincinnati Bearcats,49,2230,Fordham Rams,17,sportsdataverse
+322872751,2012,2,7,2012-10-13T23:00Z,False,False,True,2751,Wyoming Cowboys,27,2005,Air Force Falcons,28,sportsdataverse
+322870084,2012,2,7,2012-10-14T00:00Z,False,False,True,84,Indiana Hoosiers,49,194,Ohio State Buckeyes,52,sportsdataverse
+322870099,2012,2,7,2012-10-14T00:00Z,False,False,True,99,LSU Tigers,23,2579,South Carolina Gamecocks,21,sportsdataverse
+322872116,2012,2,7,2012-10-14T00:00Z,False,False,True,2116,UCF Knights,38,2572,Southern Mississippi Golden Eagles,31,sportsdataverse
+322872433,2012,2,7,2012-10-14T00:00Z,False,False,True,2433,Louisiana Monroe Warhawks,35,2226,Florida Atlantic Owls,14,sportsdataverse
+322870344,2012,2,7,2012-10-14T01:00Z,False,False,True,344,Mississippi State Bulldogs,41,2633,Tennessee Volunteers,31,sportsdataverse
+322872348,2012,2,7,2012-10-14T01:00Z,False,False,True,2348,Louisiana Tech Bulldogs,57,245,Texas A&M Aggies,59,sportsdataverse
+322870265,2012,2,7,2012-10-14T02:30Z,False,False,True,265,Washington State Cougars,17,25,California Golden Bears,31,sportsdataverse
+322870062,2012,2,7,2012-10-14T04:00Z,False,False,True,62,Hawai'i Rainbow Warriors,23,167,New Mexico Lobos,35,sportsdataverse
+322900249,2012,2,8,2012-10-17T01:00Z,False,False,True,249,North Texas Mean Green,30,309,Louisiana Ragin' Cajuns,23,sportsdataverse
+322922567,2012,2,8,2012-10-19T00:00Z,False,False,True,2567,SMU Mustangs,72,248,Houston Cougars,42,sportsdataverse
+322920009,2012,2,8,2012-10-19T01:00Z,False,False,True,9,Arizona State Sun Devils,21,2483,Oregon Ducks,43,sportsdataverse
+322930183,2012,2,8,2012-10-20T00:00Z,False,False,True,183,Syracuse Orange,40,41,Connecticut Huskies,10,sportsdataverse
+322940113,2012,2,8,2012-10-20T16:00Z,False,False,True,113,Massachusetts Minutemen,0,189,Bowling Green Falcons,24,sportsdataverse
+322940194,2012,2,8,2012-10-20T16:00Z,False,False,True,194,Ohio State Buckeyes,29,2509,Purdue Boilermakers,22,sportsdataverse
+322940197,2012,2,8,2012-10-20T16:00Z,False,False,True,197,Oklahoma State Cowboys,31,66,Iowa State Cyclones,10,sportsdataverse
+322940218,2012,2,8,2012-10-20T16:00Z,False,False,True,218,Temple Owls,10,164,Rutgers Scarlet Knights,35,sportsdataverse
+322940228,2012,2,8,2012-10-20T16:00Z,False,False,True,228,Clemson Tigers,38,259,Virginia Tech Hokies,17,sportsdataverse
+322940245,2012,2,8,2012-10-20T16:00Z,False,False,True,245,Texas A&M Aggies,19,99,LSU Tigers,24,sportsdataverse
+322940275,2012,2,8,2012-10-20T16:00Z,False,False,True,275,Wisconsin Badgers,38,135,Minnesota Golden Gophers,13,sportsdataverse
+322942006,2012,2,8,2012-10-20T16:00Z,False,False,True,2006,Akron Zips,7,2459,Northern Illinois Huskies,37,sportsdataverse
+322940238,2012,2,8,2012-10-20T16:21Z,False,False,True,238,Vanderbilt Commodores,17,2,Auburn Tigers,13,sportsdataverse
+322940258,2012,2,8,2012-10-20T16:30Z,False,False,True,258,Virginia Cavaliers,10,154,Wake Forest Demon Deacons,16,sportsdataverse
+322942199,2012,2,8,2012-10-20T17:00Z,False,False,True,2199,Eastern Michigan Eagles,48,349,Army Black Knights,38,sportsdataverse
+322942653,2012,2,8,2012-10-20T17:00Z,False,False,True,2653,Troy Trojans,38,2229,Florida Intl Golden Panthers,37,sportsdataverse
+322942636,2012,2,8,2012-10-20T18:00Z,False,False,True,2636,UT San Antonio Roadrunners,24,23,San Jose State Spartans,52,sportsdataverse
+322940025,2012,2,8,2012-10-20T19:00Z,False,False,True,25,California Golden Bears,3,24,Stanford Cardinal,21,sportsdataverse
+322940059,2012,2,8,2012-10-20T19:00Z,False,False,True,59,Georgia Tech Yellow Jackets,37,103,Boston College Eagles,17,sportsdataverse
+322940328,2012,2,8,2012-10-20T19:00Z,False,False,True,328,Utah State Aggies,41,166,New Mexico State Aggies,7,sportsdataverse
+322940006,2012,2,8,2012-10-20T19:30Z,False,False,True,6,South Alabama Jaguars,37,2226,Florida Atlantic Owls,34,sportsdataverse
+322940057,2012,2,8,2012-10-20T19:30Z,False,False,True,57,Florida Gators,44,2579,South Carolina Gamecocks,11,sportsdataverse
+322940068,2012,2,8,2012-10-20T19:30Z,False,False,True,68,Boise State Broncos,32,2439,UNLV Rebels,7,sportsdataverse
+322940077,2012,2,8,2012-10-20T19:30Z,False,False,True,77,Northwestern Wildcats,28,158,Nebraska Cornhuskers,29,sportsdataverse
+322940087,2012,2,8,2012-10-20T19:30Z,False,False,True,87,Notre Dame Fighting Irish,17,252,BYU Cougars,14,sportsdataverse
+322940097,2012,2,8,2012-10-20T19:30Z,False,False,True,97,Louisville Cardinals,27,58,South Florida Bulls,25,sportsdataverse
+322940120,2012,2,8,2012-10-20T19:30Z,False,False,True,120,Maryland Terrapins,18,152,NC State Wolfpack,20,sportsdataverse
+322940130,2012,2,8,2012-10-20T19:30Z,False,False,True,130,Michigan Wolverines,12,127,Michigan State Spartans,10,sportsdataverse
+322940202,2012,2,8,2012-10-20T19:30Z,False,False,True,202,Tulsa Golden Hurricane,28,242,Rice Owls,24,sportsdataverse
+322942084,2012,2,8,2012-10-20T19:30Z,False,False,True,2084,Buffalo Bulls,6,221,Pittsburgh Panthers,20,sportsdataverse
+322942117,2012,2,8,2012-10-20T19:30Z,False,False,True,2117,Central Michigan Chippewas,30,2050,Ball State Cardinals,41,sportsdataverse
+322942309,2012,2,8,2012-10-20T19:30Z,False,False,True,2309,Kent State Golden Flashes,41,2711,Western Michigan Broncos,24,sportsdataverse
+322942426,2012,2,8,2012-10-20T19:30Z,False,False,True,2426,Navy Midshipmen,31,84,Indiana Hoosiers,30,sportsdataverse
+322942628,2012,2,8,2012-10-20T19:30Z,False,False,True,2628,TCU Horned Frogs,53,2641,Texas Tech Red Raiders,56,sportsdataverse
+322940098,2012,2,8,2012-10-20T20:00Z,False,False,True,98,Western Kentucky Hilltoppers,42,2433,Louisiana Monroe Warhawks,43,sportsdataverse
+322940030,2012,2,8,2012-10-20T22:00Z,False,False,True,30,USC Trojans,50,38,Colorado Buffaloes,6,sportsdataverse
+322940005,2012,2,8,2012-10-20T23:00Z,False,False,True,5,UAB Blazers,35,151,East Carolina Pirates,42,sportsdataverse
+322940096,2012,2,8,2012-10-20T23:00Z,False,False,True,96,Kentucky Wildcats,24,61,Georgia Bulldogs,29,sportsdataverse
+322940150,2012,2,8,2012-10-20T23:00Z,False,False,True,150,Duke Blue Devils,33,153,North Carolina Tar Heels,30,sportsdataverse
+322940201,2012,2,8,2012-10-20T23:00Z,False,False,True,201,Oklahoma Sooners,52,2305,Kansas Jayhawks,7,sportsdataverse
+322940277,2012,2,8,2012-10-20T23:00Z,False,False,True,277,West Virginia Mountaineers,14,2306,Kansas State Wildcats,55,sportsdataverse
+322940344,2012,2,8,2012-10-20T23:00Z,False,False,True,344,Mississippi State Bulldogs,45,2393,Middle Tennessee Blue Raiders,3,sportsdataverse
+322942005,2012,2,8,2012-10-20T23:00Z,False,False,True,2005,Air Force Falcons,28,167,New Mexico Lobos,23,sportsdataverse
+322942348,2012,2,8,2012-10-20T23:00Z,False,False,True,2348,Louisiana Tech Bulldogs,70,70,Idaho Vandals,28,sportsdataverse
+322942572,2012,2,8,2012-10-20T23:00Z,False,False,True,2572,Southern Mississippi Golden Eagles,24,276,Marshall Thundering Herd,59,sportsdataverse
+322942633,2012,2,8,2012-10-20T23:00Z,False,False,True,2633,Tennessee Volunteers,13,333,Alabama Crimson Tide,44,sportsdataverse
+322942649,2012,2,8,2012-10-20T23:00Z,False,False,True,2649,Toledo Rockets,29,2132,Cincinnati Bearcats,23,sportsdataverse
+322940235,2012,2,8,2012-10-21T00:00Z,False,False,True,235,Memphis Tigers,17,2116,UCF Knights,35,sportsdataverse
+322940251,2012,2,8,2012-10-21T00:00Z,False,False,True,251,Texas Longhorns,56,239,Baylor Bears,50,sportsdataverse
+322942294,2012,2,8,2012-10-21T00:00Z,False,False,True,2294,Iowa Hawkeyes,14,213,Penn State Nittany Lions,38,sportsdataverse
+322942390,2012,2,8,2012-10-21T00:00Z,False,False,True,2390,Miami Hurricanes,20,52,Florida State Seminoles,33,sportsdataverse
+322942638,2012,2,8,2012-10-21T00:00Z,False,False,True,2638,UTEP Miners,24,2655,Tulane Green Wave,20,sportsdataverse
+322940012,2012,2,8,2012-10-21T02:00Z,False,False,True,12,Arizona Wildcats,52,264,Washington Huskies,17,sportsdataverse
+322940204,2012,2,8,2012-10-21T02:30Z,False,False,True,204,Oregon State Beavers,21,254,Utah Utes,7,sportsdataverse
+322940278,2012,2,8,2012-10-21T02:30Z,False,False,True,278,Fresno State Bulldogs,42,2751,Wyoming Cowboys,14,sportsdataverse
+322942440,2012,2,8,2012-10-21T02:35Z,False,False,True,2440,Nevada Wolf Pack,38,21,San Diego State Aztecs,39,sportsdataverse
+322970309,2012,2,9,2012-10-24T00:00Z,False,False,True,309,Louisiana Ragin' Cajuns,27,2032,Arkansas State Red Wolves,50,sportsdataverse
+322990154,2012,2,9,2012-10-25T23:30Z,False,False,True,154,Wake Forest Demon Deacons,13,228,Clemson Tigers,42,sportsdataverse
+323000097,2012,2,9,2012-10-27T00:00Z,False,False,True,97,Louisville Cardinals,34,2132,Cincinnati Bearcats,31,sportsdataverse
+323002005,2012,2,9,2012-10-27T00:00Z,False,False,True,2005,Air Force Falcons,48,2440,Nevada Wolf Pack,31,sportsdataverse
+323010077,2012,2,9,2012-10-27T16:00Z,False,False,True,77,Northwestern Wildcats,28,2294,Iowa Hawkeyes,17,sportsdataverse
+323010142,2012,2,9,2012-10-27T16:00Z,False,False,True,142,Missouri Tigers,33,96,Kentucky Wildcats,10,sportsdataverse
+323010221,2012,2,9,2012-10-27T16:00Z,False,False,True,221,Pittsburgh Panthers,47,218,Temple Owls,17,sportsdataverse
+323010349,2012,2,9,2012-10-27T16:00Z,False,False,True,349,Army Black Knights,22,2050,Ball State Cardinals,30,sportsdataverse
+323010356,2012,2,9,2012-10-27T16:00Z,False,False,True,356,Illinois Fighting Illini,17,84,Indiana Hoosiers,31,sportsdataverse
+323012305,2012,2,9,2012-10-27T16:00Z,False,False,True,2305,Kansas Jayhawks,17,251,Texas Longhorns,21,sportsdataverse
+323012579,2012,2,9,2012-10-27T16:00Z,False,False,True,2579,South Carolina Gamecocks,38,2633,Tennessee Volunteers,35,sportsdataverse
+323012711,2012,2,9,2012-10-27T16:00Z,False,False,True,2711,Western Michigan Broncos,34,2459,Northern Illinois Huskies,48,sportsdataverse
+323010008,2012,2,9,2012-10-27T16:21Z,False,False,True,8,Arkansas Razorbacks,27,145,Ole Miss Rebels,30,sportsdataverse
+323010153,2012,2,9,2012-10-27T16:30Z,False,False,True,153,North Carolina Tar Heels,43,152,NC State Wolfpack,35,sportsdataverse
+323010103,2012,2,9,2012-10-27T17:00Z,False,False,True,103,Boston College Eagles,20,120,Maryland Terrapins,17,sportsdataverse
+323010242,2012,2,9,2012-10-27T17:00Z,False,False,True,242,Rice Owls,44,2572,Southern Mississippi Golden Eagles,17,sportsdataverse
+323012636,2012,2,9,2012-10-27T18:00Z,False,False,True,2636,UT San Antonio Roadrunners,17,328,Utah State Aggies,48,sportsdataverse
+323010009,2012,2,9,2012-10-27T19:00Z,False,False,True,9,Arizona State Sun Devils,43,26,UCLA Bruins,45,sportsdataverse
+323010059,2012,2,9,2012-10-27T19:00Z,False,False,True,59,Georgia Tech Yellow Jackets,17,252,BYU Cougars,41,sportsdataverse
+323012483,2012,2,9,2012-10-27T19:00Z,False,False,True,2483,Oregon Ducks,70,38,Colorado Buffaloes,14,sportsdataverse
+323012567,2012,2,9,2012-10-27T19:00Z,False,False,True,2567,SMU Mustangs,44,235,Memphis Tigers,13,sportsdataverse
+323010012,2012,2,9,2012-10-27T19:30Z,False,False,True,12,Arizona Wildcats,39,30,USC Trojans,36,sportsdataverse
+323010052,2012,2,9,2012-10-27T19:30Z,False,False,True,52,Florida State Seminoles,48,150,Duke Blue Devils,7,sportsdataverse
+323010061,2012,2,9,2012-10-27T19:30Z,True,False,True,61,Georgia Bulldogs,17,57,Florida Gators,9,sportsdataverse
+323010135,2012,2,9,2012-10-27T19:30Z,False,False,True,135,Minnesota Golden Gophers,44,2509,Purdue Boilermakers,28,sportsdataverse
+323010151,2012,2,9,2012-10-27T19:30Z,False,False,True,151,East Carolina Pirates,28,2426,Navy Midshipmen,56,sportsdataverse
+323010164,2012,2,9,2012-10-27T19:30Z,False,False,True,164,Rutgers Scarlet Knights,23,2309,Kent State Golden Flashes,35,sportsdataverse
+323010167,2012,2,9,2012-10-27T19:30Z,False,False,True,167,New Mexico Lobos,32,278,Fresno State Bulldogs,49,sportsdataverse
+323010189,2012,2,9,2012-10-27T19:30Z,False,False,True,189,Bowling Green Falcons,24,2199,Eastern Michigan Eagles,3,sportsdataverse
+323010193,2012,2,9,2012-10-27T19:30Z,False,False,True,193,Miami (OH) RedHawks,23,195,Ohio Bobcats,20,sportsdataverse
+323010197,2012,2,9,2012-10-27T19:30Z,False,False,True,197,Oklahoma State Cowboys,36,2628,TCU Horned Frogs,14,sportsdataverse
+323010275,2012,2,9,2012-10-27T19:30Z,False,False,True,275,Wisconsin Badgers,13,127,Michigan State Spartans,16,sportsdataverse
+323012084,2012,2,9,2012-10-27T19:30Z,False,False,True,2084,Buffalo Bulls,20,2649,Toledo Rockets,25,sportsdataverse
+323012117,2012,2,9,2012-10-27T19:30Z,False,False,True,2117,Central Michigan Chippewas,35,2006,Akron Zips,14,sportsdataverse
+323012306,2012,2,9,2012-10-27T19:30Z,False,False,True,2306,Kansas State Wildcats,55,2641,Texas Tech Red Raiders,24,sportsdataverse
+323012393,2012,2,9,2012-10-27T19:30Z,False,False,True,2393,Middle Tennessee Blue Raiders,38,249,North Texas Mean Green,21,sportsdataverse
+323012655,2012,2,9,2012-10-27T19:30Z,False,False,True,2655,Tulane Green Wave,55,5,UAB Blazers,45,sportsdataverse
+323012751,2012,2,9,2012-10-27T19:30Z,False,False,True,2751,Wyoming Cowboys,14,68,Boise State Broncos,45,sportsdataverse
+323010023,2012,2,9,2012-10-27T20:00Z,False,False,True,23,San Jose State Spartans,31,326,Texas State Bobcats,20,sportsdataverse
+323010248,2012,2,9,2012-10-27T20:30Z,False,False,True,248,Houston Cougars,45,2638,UTEP Miners,35,sportsdataverse
+323012226,2012,2,9,2012-10-27T21:00Z,False,False,True,2226,Florida Atlantic Owls,34,2653,Troy Trojans,27,sportsdataverse
+323010213,2012,2,9,2012-10-27T21:30Z,False,False,True,213,Penn State Nittany Lions,23,194,Ohio State Buckeyes,35,sportsdataverse
+323012229,2012,2,9,2012-10-27T22:00Z,False,False,True,2229,Florida Intl Golden Panthers,6,98,Western Kentucky Hilltoppers,14,sportsdataverse
+323010024,2012,2,9,2012-10-27T22:15Z,False,False,True,24,Stanford Cardinal,24,265,Washington State Cougars,17,sportsdataverse
+323010002,2012,2,9,2012-10-27T23:00Z,False,False,True,2,Auburn Tigers,21,245,Texas A&M Aggies,63,sportsdataverse
+323010036,2012,2,9,2012-10-27T23:00Z,False,False,True,36,Colorado State Rams,42,62,Hawai'i Rainbow Warriors,27,sportsdataverse
+323010058,2012,2,9,2012-10-27T23:00Z,False,False,True,58,South Florida Bulls,36,183,Syracuse Orange,37,sportsdataverse
+323010066,2012,2,9,2012-10-27T23:00Z,False,False,True,66,Iowa State Cyclones,35,239,Baylor Bears,21,sportsdataverse
+323010238,2012,2,9,2012-10-27T23:00Z,False,False,True,238,Vanderbilt Commodores,49,113,Massachusetts Minutemen,7,sportsdataverse
+323012433,2012,2,9,2012-10-27T23:00Z,False,False,True,2433,Louisiana Monroe Warhawks,38,6,South Alabama Jaguars,24,sportsdataverse
+323010021,2012,2,9,2012-10-28T00:00Z,False,False,True,21,San Diego State Aztecs,24,2439,UNLV Rebels,13,sportsdataverse
+323010158,2012,2,9,2012-10-28T00:00Z,False,False,True,158,Nebraska Cornhuskers,23,130,Michigan Wolverines,9,sportsdataverse
+323010166,2012,2,9,2012-10-28T00:00Z,False,False,True,166,New Mexico State Aggies,14,2348,Louisiana Tech Bulldogs,28,sportsdataverse
+323010201,2012,2,9,2012-10-28T00:00Z,False,False,True,201,Oklahoma Sooners,13,87,Notre Dame Fighting Irish,30,sportsdataverse
+323010276,2012,2,9,2012-10-28T00:00Z,False,False,True,276,Marshall Thundering Herd,17,2116,UCF Knights,54,sportsdataverse
+323010333,2012,2,9,2012-10-28T00:30Z,False,False,True,333,Alabama Crimson Tide,38,344,Mississippi State Bulldogs,7,sportsdataverse
+323010254,2012,2,9,2012-10-28T01:45Z,False,False,True,254,Utah Utes,49,25,California Golden Bears,27,sportsdataverse
+323010264,2012,2,9,2012-10-28T02:15Z,False,False,True,264,Washington Huskies,20,204,Oregon State Beavers,17,sportsdataverse
+323060195,2012,2,10,2012-11-01T22:00Z,False,False,True,195,Ohio Bobcats,45,2199,Eastern Michigan Eagles,14,sportsdataverse
+323062390,2012,2,10,2012-11-01T23:30Z,False,False,True,2390,Miami Hurricanes,30,259,Virginia Tech Hokies,12,sportsdataverse
+323060098,2012,2,10,2012-11-02T01:15Z,False,False,True,98,Western Kentucky Hilltoppers,29,2393,Middle Tennessee Blue Raiders,34,sportsdataverse
+323070025,2012,2,10,2012-11-03T01:00Z,False,False,True,25,California Golden Bears,13,264,Washington Huskies,21,sportsdataverse
+323080057,2012,2,10,2012-11-03T16:00Z,False,False,True,57,Florida Gators,14,142,Missouri Tigers,7,sportsdataverse
+323080066,2012,2,10,2012-11-03T16:00Z,False,False,True,66,Iowa State Cyclones,20,201,Oklahoma Sooners,35,sportsdataverse
+323080096,2012,2,10,2012-11-03T16:00Z,False,False,True,96,Kentucky Wildcats,0,238,Vanderbilt Commodores,40,sportsdataverse
+323080097,2012,2,10,2012-11-03T16:00Z,False,False,True,97,Louisville Cardinals,45,218,Temple Owls,17,sportsdataverse
+323080135,2012,2,10,2012-11-03T16:00Z,False,False,True,135,Minnesota Golden Gophers,13,130,Michigan Wolverines,35,sportsdataverse
+323080151,2012,2,10,2012-11-03T16:00Z,False,False,True,151,East Carolina Pirates,48,248,Houston Cougars,28,sportsdataverse
+323080344,2012,2,10,2012-11-03T16:00Z,False,False,True,344,Mississippi State Bulldogs,13,245,Texas A&M Aggies,38,sportsdataverse
+323080349,2012,2,10,2012-11-03T16:00Z,False,False,True,349,Army Black Knights,41,2005,Air Force Falcons,21,sportsdataverse
+323082084,2012,2,10,2012-11-03T16:00Z,False,False,True,2084,Buffalo Bulls,27,193,Miami (OH) RedHawks,24,sportsdataverse
+323082132,2012,2,10,2012-11-03T16:00Z,False,False,True,2132,Cincinnati Bearcats,35,183,Syracuse Orange,24,sportsdataverse
+323082633,2012,2,10,2012-11-03T16:00Z,False,False,True,2633,Tennessee Volunteers,55,2653,Troy Trojans,48,sportsdataverse
+323080008,2012,2,10,2012-11-03T16:21Z,False,False,True,8,Arkansas Razorbacks,19,202,Tulsa Golden Hurricane,15,sportsdataverse
+323080002,2012,2,10,2012-11-03T16:30Z,False,False,True,2,Auburn Tigers,42,166,New Mexico State Aggies,7,sportsdataverse
+323080120,2012,2,10,2012-11-03T16:30Z,False,False,True,120,Maryland Terrapins,13,59,Georgia Tech Yellow Jackets,33,sportsdataverse
+323080152,2012,2,10,2012-11-03T16:30Z,False,False,True,152,NC State Wolfpack,6,258,Virginia Cavaliers,33,sportsdataverse
+323082117,2012,2,10,2012-11-03T17:00Z,False,False,True,2117,Central Michigan Chippewas,31,2711,Western Michigan Broncos,42,sportsdataverse
+323080038,2012,2,10,2012-11-03T18:00Z,False,False,True,38,Colorado Buffaloes,0,24,Stanford Cardinal,48,sportsdataverse
+323080276,2012,2,10,2012-11-03T18:00Z,False,False,True,276,Marshall Thundering Herd,38,235,Memphis Tigers,28,sportsdataverse
+323082309,2012,2,10,2012-11-03T18:00Z,False,False,True,2309,Kent State Golden Flashes,35,2006,Akron Zips,24,sportsdataverse
+323080254,2012,2,10,2012-11-03T19:00Z,False,False,True,254,Utah Utes,49,265,Washington State Cougars,6,sportsdataverse
+323080277,2012,2,10,2012-11-03T19:00Z,False,False,True,277,West Virginia Mountaineers,38,2628,TCU Horned Frogs,39,sportsdataverse
+323080328,2012,2,10,2012-11-03T19:00Z,False,False,True,328,Utah State Aggies,38,326,Texas State Bobcats,7,sportsdataverse
+323080006,2012,2,10,2012-11-03T19:30Z,False,False,True,6,South Alabama Jaguars,20,2229,Florida Intl Golden Panthers,28,sportsdataverse
+323080061,2012,2,10,2012-11-03T19:30Z,False,False,True,61,Georgia Bulldogs,37,145,Ole Miss Rebels,10,sportsdataverse
+323080084,2012,2,10,2012-11-03T19:30Z,False,False,True,84,Indiana Hoosiers,24,2294,Iowa Hawkeyes,21,sportsdataverse
+323080087,2012,2,10,2012-11-03T19:30Z,False,False,True,87,Notre Dame Fighting Irish,29,221,Pittsburgh Panthers,26,sportsdataverse
+323080127,2012,2,10,2012-11-03T19:30Z,False,False,True,127,Michigan State Spartans,24,158,Nebraska Cornhuskers,28,sportsdataverse
+323080154,2012,2,10,2012-11-03T19:30Z,False,False,True,154,Wake Forest Demon Deacons,28,103,Boston College Eagles,14,sportsdataverse
+323080194,2012,2,10,2012-11-03T19:30Z,False,False,True,194,Ohio State Buckeyes,52,356,Illinois Fighting Illini,22,sportsdataverse
+323080239,2012,2,10,2012-11-03T19:30Z,False,False,True,239,Baylor Bears,41,2305,Kansas Jayhawks,14,sportsdataverse
+323082426,2012,2,10,2012-11-03T19:30Z,False,False,True,2426,Navy Midshipmen,24,2226,Florida Atlantic Owls,17,sportsdataverse
+323082459,2012,2,10,2012-11-03T19:30Z,False,False,True,2459,Northern Illinois Huskies,63,113,Massachusetts Minutemen,0,sportsdataverse
+323082509,2012,2,10,2012-11-03T19:30Z,False,False,True,2509,Purdue Boilermakers,9,213,Penn State Nittany Lions,34,sportsdataverse
+323082641,2012,2,10,2012-11-03T19:30Z,False,False,True,2641,Texas Tech Red Raiders,22,251,Texas Longhorns,31,sportsdataverse
+323082655,2012,2,10,2012-11-03T19:30Z,False,False,True,2655,Tulane Green Wave,47,242,Rice Owls,49,sportsdataverse
+323082348,2012,2,10,2012-11-03T20:00Z,False,False,True,2348,Louisiana Tech Bulldogs,51,2636,UT San Antonio Roadrunners,27,sportsdataverse
+323082433,2012,2,10,2012-11-03T20:00Z,False,False,True,2433,Louisiana Monroe Warhawks,24,309,Louisiana Ragin' Cajuns,40,sportsdataverse
+323082439,2012,2,10,2012-11-03T20:00Z,False,False,True,2439,UNLV Rebels,35,167,New Mexico Lobos,7,sportsdataverse
+323082751,2012,2,10,2012-11-03T20:30Z,False,False,True,2751,Wyoming Cowboys,45,36,Colorado State Rams,31,sportsdataverse
+323080070,2012,2,10,2012-11-03T21:00Z,False,False,True,70,Idaho Vandals,13,23,San Jose State Spartans,42,sportsdataverse
+323080249,2012,2,10,2012-11-03T21:00Z,False,False,True,249,North Texas Mean Green,19,2032,Arkansas State Red Wolves,37,sportsdataverse
+323080030,2012,2,10,2012-11-03T23:00Z,False,False,True,30,USC Trojans,51,2483,Oregon Ducks,62,sportsdataverse
+323080058,2012,2,10,2012-11-03T23:00Z,False,False,True,58,South Florida Bulls,13,41,Connecticut Huskies,6,sportsdataverse
+323080150,2012,2,10,2012-11-03T23:00Z,False,False,True,150,Duke Blue Devils,20,228,Clemson Tigers,56,sportsdataverse
+323080278,2012,2,10,2012-11-03T23:00Z,False,False,True,278,Fresno State Bulldogs,45,62,Hawai'i Rainbow Warriors,10,sportsdataverse
+323082116,2012,2,10,2012-11-03T23:00Z,False,False,True,2116,UCF Knights,42,2567,SMU Mustangs,17,sportsdataverse
+323082572,2012,2,10,2012-11-03T23:30Z,False,False,True,2572,Southern Mississippi Golden Eagles,19,5,UAB Blazers,27,sportsdataverse
+323080099,2012,2,10,2012-11-04T00:00Z,False,False,True,99,LSU Tigers,17,333,Alabama Crimson Tide,21,sportsdataverse
+323082306,2012,2,10,2012-11-04T00:00Z,False,False,True,2306,Kansas State Wildcats,44,197,Oklahoma State Cowboys,30,sportsdataverse
+323080026,2012,2,10,2012-11-04T02:30Z,False,False,True,26,UCLA Bruins,66,12,Arizona Wildcats,10,sportsdataverse
+323080068,2012,2,10,2012-11-04T02:30Z,False,False,True,68,Boise State Broncos,19,21,San Diego State Aztecs,21,sportsdataverse
+323080204,2012,2,10,2012-11-04T02:30Z,False,False,True,204,Oregon State Beavers,36,9,Arizona State Sun Devils,26,sportsdataverse
+323112649,2012,2,11,2012-11-07T01:00Z,False,False,True,2649,Toledo Rockets,27,2050,Ball State Cardinals,34,sportsdataverse
+323120195,2012,2,11,2012-11-08T01:00Z,False,False,True,195,Ohio Bobcats,14,189,Bowling Green Falcons,26,sportsdataverse
+323132032,2012,2,11,2012-11-09T00:00Z,False,False,True,2032,Arkansas State Red Wolves,45,2433,Louisiana Monroe Warhawks,23,sportsdataverse
+323130259,2012,2,11,2012-11-09T00:30Z,False,False,True,259,Virginia Tech Hokies,22,52,Florida State Seminoles,28,sportsdataverse
+323140041,2012,2,11,2012-11-10T01:00Z,False,False,True,41,Connecticut Huskies,24,221,Pittsburgh Panthers,17,sportsdataverse
+323150084,2012,2,11,2012-11-10T17:00Z,False,False,True,84,Indiana Hoosiers,14,275,Wisconsin Badgers,62,sportsdataverse
+323150130,2012,2,11,2012-11-10T17:00Z,False,False,True,130,Michigan Wolverines,38,77,Northwestern Wildcats,31,sportsdataverse
+323150164,2012,2,11,2012-11-10T17:00Z,False,False,True,164,Rutgers Scarlet Knights,28,349,Army Black Knights,7,sportsdataverse
+323150183,2012,2,11,2012-11-10T17:00Z,False,False,True,183,Syracuse Orange,45,97,Louisville Cardinals,26,sportsdataverse
+323150218,2012,2,11,2012-11-10T17:00Z,False,False,True,218,Temple Owls,10,2132,Cincinnati Bearcats,34,sportsdataverse
+323150251,2012,2,11,2012-11-10T17:00Z,False,False,True,251,Texas Longhorns,33,66,Iowa State Cyclones,7,sportsdataverse
+323150258,2012,2,11,2012-11-10T17:00Z,False,False,True,258,Virginia Cavaliers,41,2390,Miami Hurricanes,40,sportsdataverse
+323152294,2012,2,11,2012-11-10T17:00Z,False,False,True,2294,Iowa Hawkeyes,24,2509,Purdue Boilermakers,27,sportsdataverse
+323152579,2012,2,11,2012-11-10T17:00Z,False,False,True,2579,South Carolina Gamecocks,38,8,Arkansas Razorbacks,20,sportsdataverse
+323152641,2012,2,11,2012-11-10T17:00Z,False,False,True,2641,Texas Tech Red Raiders,41,2305,Kansas Jayhawks,34,sportsdataverse
+323150057,2012,2,11,2012-11-10T17:21Z,False,False,True,57,Florida Gators,27,309,Louisiana Ragin' Cajuns,20,sportsdataverse
+323152633,2012,2,11,2012-11-10T17:21Z,False,False,True,2633,Tennessee Volunteers,48,142,Missouri Tigers,51,sportsdataverse
+323150153,2012,2,11,2012-11-10T17:30Z,False,False,True,153,North Carolina Tar Heels,50,59,Georgia Tech Yellow Jackets,68,sportsdataverse
+323150098,2012,2,11,2012-11-10T18:00Z,False,False,True,98,Western Kentucky Hilltoppers,28,2226,Florida Atlantic Owls,37,sportsdataverse
+323150193,2012,2,11,2012-11-10T18:00Z,False,False,True,193,Miami (OH) RedHawks,32,2309,Kent State Golden Flashes,48,sportsdataverse
+323152199,2012,2,11,2012-11-10T18:00Z,False,False,True,2199,Eastern Michigan Eagles,31,2117,Central Michigan Chippewas,34,sportsdataverse
+323150012,2012,2,11,2012-11-10T18:30Z,False,False,True,12,Arizona Wildcats,56,38,Colorado Buffaloes,31,sportsdataverse
+323152006,2012,2,11,2012-11-10T19:00Z,False,False,True,2006,Akron Zips,14,113,Massachusetts Minutemen,22,sportsdataverse
+323150024,2012,2,11,2012-11-10T20:00Z,False,False,True,24,Stanford Cardinal,27,204,Oregon State Beavers,23,sportsdataverse
+323150030,2012,2,11,2012-11-10T20:00Z,False,False,True,30,USC Trojans,38,9,Arizona State Sun Devils,17,sportsdataverse
+323150152,2012,2,11,2012-11-10T20:00Z,False,False,True,152,NC State Wolfpack,37,154,Wake Forest Demon Deacons,6,sportsdataverse
+323150021,2012,2,11,2012-11-10T20:30Z,False,False,True,21,San Diego State Aztecs,28,2005,Air Force Falcons,9,sportsdataverse
+323150158,2012,2,11,2012-11-10T20:30Z,False,False,True,158,Nebraska Cornhuskers,32,213,Penn State Nittany Lions,23,sportsdataverse
+323150166,2012,2,11,2012-11-10T20:30Z,False,False,True,166,New Mexico State Aggies,7,23,San Jose State Spartans,47,sportsdataverse
+323150167,2012,2,11,2012-11-10T20:30Z,False,False,True,167,New Mexico Lobos,23,2751,Wyoming Cowboys,28,sportsdataverse
+323150197,2012,2,11,2012-11-10T20:30Z,False,False,True,197,Oklahoma State Cowboys,55,277,West Virginia Mountaineers,34,sportsdataverse
+323150201,2012,2,11,2012-11-10T20:30Z,False,False,True,201,Oklahoma Sooners,42,239,Baylor Bears,34,sportsdataverse
+323150228,2012,2,11,2012-11-10T20:30Z,False,False,True,228,Clemson Tigers,45,120,Maryland Terrapins,10,sportsdataverse
+323150333,2012,2,11,2012-11-10T20:30Z,False,False,True,333,Alabama Crimson Tide,24,245,Texas A&M Aggies,29,sportsdataverse
+323150356,2012,2,11,2012-11-10T20:30Z,False,False,True,356,Illinois Fighting Illini,3,135,Minnesota Golden Gophers,17,sportsdataverse
+323152084,2012,2,11,2012-11-10T20:30Z,False,False,True,2084,Buffalo Bulls,29,2711,Western Michigan Broncos,24,sportsdataverse
+323152653,2012,2,11,2012-11-10T20:30Z,False,False,True,2653,Troy Trojans,41,2426,Navy Midshipmen,31,sportsdataverse
+323150005,2012,2,11,2012-11-10T21:30Z,False,False,True,5,UAB Blazers,38,276,Marshall Thundering Herd,31,sportsdataverse
+323150248,2012,2,11,2012-11-10T22:00Z,False,False,True,248,Houston Cougars,7,202,Tulsa Golden Hurricane,41,sportsdataverse
+323150249,2012,2,11,2012-11-10T22:00Z,False,False,True,249,North Texas Mean Green,24,6,South Alabama Jaguars,14,sportsdataverse
+323152636,2012,2,11,2012-11-10T22:00Z,False,False,True,2636,UT San Antonio Roadrunners,31,2377,McNeese State Cowboys,24,sportsdataverse
+323150002,2012,2,11,2012-11-11T00:00Z,False,False,True,2,Auburn Tigers,0,61,Georgia Bulldogs,38,sportsdataverse
+323150036,2012,2,11,2012-11-11T00:00Z,False,False,True,36,Colorado State Rams,33,2439,UNLV Rebels,11,sportsdataverse
+323150062,2012,2,11,2012-11-11T00:00Z,False,False,True,62,Hawai'i Rainbow Warriors,14,68,Boise State Broncos,49,sportsdataverse
+323150099,2012,2,11,2012-11-11T00:00Z,False,False,True,99,LSU Tigers,37,344,Mississippi State Bulldogs,17,sportsdataverse
+323150145,2012,2,11,2012-11-11T00:00Z,False,False,True,145,Ole Miss Rebels,26,238,Vanderbilt Commodores,27,sportsdataverse
+323150235,2012,2,11,2012-11-11T00:00Z,False,False,True,235,Memphis Tigers,37,2655,Tulane Green Wave,23,sportsdataverse
+323150326,2012,2,11,2012-11-11T00:00Z,False,False,True,326,Texas State Bobcats,55,2348,Louisiana Tech Bulldogs,62,sportsdataverse
+323152567,2012,2,11,2012-11-11T00:00Z,False,False,True,2567,SMU Mustangs,34,2572,Southern Mississippi Golden Eagles,6,sportsdataverse
+323152628,2012,2,11,2012-11-11T00:00Z,False,False,True,2628,TCU Horned Frogs,10,2306,Kansas State Wildcats,23,sportsdataverse
+323152638,2012,2,11,2012-11-11T00:00Z,False,False,True,2638,UTEP Miners,24,2116,UCF Knights,31,sportsdataverse
+323150103,2012,2,11,2012-11-11T01:00Z,False,False,True,103,Boston College Eagles,6,87,Notre Dame Fighting Irish,21,sportsdataverse
+323150252,2012,2,11,2012-11-11T03:15Z,False,False,True,252,BYU Cougars,52,70,Idaho Vandals,13,sportsdataverse
+323150025,2012,2,11,2012-11-11T03:30Z,False,False,True,25,California Golden Bears,17,2483,Oregon Ducks,59,sportsdataverse
+323150264,2012,2,11,2012-11-11T03:30Z,False,False,True,264,Washington Huskies,34,254,Utah Utes,15,sportsdataverse
+323150265,2012,2,11,2012-11-11T03:30Z,False,False,True,265,Washington State Cougars,36,26,UCLA Bruins,44,sportsdataverse
+323152440,2012,2,11,2012-11-11T03:35Z,False,False,True,2440,Nevada Wolf Pack,36,278,Fresno State Bulldogs,52,sportsdataverse
+323192050,2012,2,12,2012-11-15T01:00Z,False,False,True,2050,Ball State Cardinals,52,195,Ohio Bobcats,27,sportsdataverse
+323192459,2012,2,12,2012-11-15T02:00Z,False,False,True,2459,Northern Illinois Huskies,31,2649,Toledo Rockets,24,sportsdataverse
+323200258,2012,2,12,2012-11-16T00:30Z,False,False,True,258,Virginia Cavaliers,13,153,North Carolina Tar Heels,37,sportsdataverse
+323212226,2012,2,12,2012-11-17T01:00Z,False,False,True,2226,Florida Atlantic Owls,24,2229,Florida Intl Golden Panthers,34,sportsdataverse
+323212005,2012,2,12,2012-11-17T02:30Z,False,False,True,2005,Air Force Falcons,21,62,Hawai'i Rainbow Warriors,7,sportsdataverse
+323220120,2012,2,12,2012-11-17T17:00Z,False,False,True,120,Maryland Terrapins,14,52,Florida State Seminoles,41,sportsdataverse
+323220127,2012,2,12,2012-11-17T17:00Z,False,False,True,127,Michigan State Spartans,20,77,Northwestern Wildcats,23,sportsdataverse
+323220130,2012,2,12,2012-11-17T17:00Z,False,False,True,130,Michigan Wolverines,42,2294,Iowa Hawkeyes,17,sportsdataverse
+323220189,2012,2,12,2012-11-17T17:00Z,False,False,True,189,Bowling Green Falcons,24,2309,Kent State Golden Flashes,31,sportsdataverse
+323220202,2012,2,12,2012-11-17T17:00Z,False,False,True,202,Tulsa Golden Hurricane,23,2116,UCF Knights,21,sportsdataverse
+323220213,2012,2,12,2012-11-17T17:00Z,False,False,True,213,Penn State Nittany Lions,45,84,Indiana Hoosiers,22,sportsdataverse
+323220276,2012,2,12,2012-11-17T17:00Z,False,False,True,276,Marshall Thundering Herd,44,248,Houston Cougars,41,sportsdataverse
+323220349,2012,2,12,2012-11-17T17:00Z,False,False,True,349,Army Black Knights,32,218,Temple Owls,63,sportsdataverse
+323222132,2012,2,12,2012-11-17T17:00Z,False,False,True,2132,Cincinnati Bearcats,3,164,Rutgers Scarlet Knights,10,sportsdataverse
+400368353,2012,2,12,2012-11-17T17:00Z,False,False,True,349,Army Black Knights,32,218,Temple Owls,63,sportsdataverse
+323220333,2012,2,12,2012-11-17T17:21Z,False,False,True,333,Alabama Crimson Tide,49,2717,Western Carolina Catamounts,0,sportsdataverse
+323220344,2012,2,12,2012-11-17T17:21Z,False,False,True,344,Mississippi State Bulldogs,45,8,Arkansas Razorbacks,14,sportsdataverse
+323220103,2012,2,12,2012-11-17T17:30Z,False,False,True,103,Boston College Eagles,23,259,Virginia Tech Hokies,30,sportsdataverse
+323220057,2012,2,12,2012-11-17T18:00Z,False,False,True,57,Florida Gators,23,55,Jacksonville State Gamecocks,0,sportsdataverse
+323222117,2012,2,12,2012-11-17T18:00Z,False,False,True,2117,Central Michigan Chippewas,30,193,Miami (OH) RedHawks,16,sportsdataverse
+323222579,2012,2,12,2012-11-17T18:00Z,False,False,True,2579,South Carolina Gamecocks,24,2747,Wofford Terriers,7,sportsdataverse
+323220038,2012,2,12,2012-11-17T18:30Z,False,False,True,38,Colorado Buffaloes,3,264,Washington Huskies,38,sportsdataverse
+323220061,2012,2,12,2012-11-17T18:30Z,False,False,True,61,Georgia Bulldogs,45,290,Georgia Southern Eagles,14,sportsdataverse
+323220002,2012,2,12,2012-11-17T19:00Z,False,False,True,2,Auburn Tigers,51,2010,Alabama A&M Bulldogs,7,sportsdataverse
+323220005,2012,2,12,2012-11-17T19:00Z,False,False,True,5,UAB Blazers,9,235,Memphis Tigers,46,sportsdataverse
+323222711,2012,2,12,2012-11-17T19:00Z,False,False,True,2711,Western Michigan Broncos,23,2199,Eastern Michigan Eagles,29,sportsdataverse
+323220009,2012,2,12,2012-11-17T20:00Z,False,False,True,9,Arizona State Sun Devils,46,265,Washington State Cougars,7,sportsdataverse
+323220113,2012,2,12,2012-11-17T20:00Z,False,False,True,113,Massachusetts Minutemen,19,2084,Buffalo Bulls,29,sportsdataverse
+323222390,2012,2,12,2012-11-17T20:00Z,False,False,True,2390,Miami Hurricanes,40,58,South Florida Bulls,9,sportsdataverse
+323220026,2012,2,12,2012-11-17T20:05Z,False,False,True,26,UCLA Bruins,38,30,USC Trojans,28,sportsdataverse
+323220006,2012,2,12,2012-11-17T20:30Z,False,False,True,6,South Alabama Jaguars,12,2393,Middle Tennessee Blue Raiders,20,sportsdataverse
+323220059,2012,2,12,2012-11-17T20:30Z,False,False,True,59,Georgia Tech Yellow Jackets,42,150,Duke Blue Devils,24,sportsdataverse
+323220068,2012,2,12,2012-11-17T20:30Z,False,False,True,68,Boise State Broncos,42,36,Colorado State Rams,14,sportsdataverse
+323220087,2012,2,12,2012-11-17T20:30Z,False,False,True,87,Notre Dame Fighting Irish,38,154,Wake Forest Demon Deacons,0,sportsdataverse
+323220099,2012,2,12,2012-11-17T20:30Z,False,False,True,99,LSU Tigers,41,145,Ole Miss Rebels,35,sportsdataverse
+323220158,2012,2,12,2012-11-17T20:30Z,False,False,True,158,Nebraska Cornhuskers,38,135,Minnesota Golden Gophers,14,sportsdataverse
+323220167,2012,2,12,2012-11-17T20:30Z,False,False,True,167,New Mexico Lobos,24,2440,Nevada Wolf Pack,31,sportsdataverse
+323220197,2012,2,12,2012-11-17T20:30Z,False,False,True,197,Oklahoma State Cowboys,59,2641,Texas Tech Red Raiders,21,sportsdataverse
+323220228,2012,2,12,2012-11-17T20:30Z,False,False,True,228,Clemson Tigers,62,152,NC State Wolfpack,48,sportsdataverse
+323220242,2012,2,12,2012-11-17T20:30Z,False,False,True,242,Rice Owls,36,2567,SMU Mustangs,14,sportsdataverse
+323220245,2012,2,12,2012-11-17T20:30Z,False,False,True,245,Texas A&M Aggies,47,2534,Sam Houston State Bearkats,28,sportsdataverse
+323220275,2012,2,12,2012-11-17T20:30Z,False,False,True,275,Wisconsin Badgers,14,194,Ohio State Buckeyes,21,sportsdataverse
+323220356,2012,2,12,2012-11-17T20:30Z,False,False,True,356,Illinois Fighting Illini,17,2509,Purdue Boilermakers,20,sportsdataverse
+323222426,2012,2,12,2012-11-17T20:30Z,False,False,True,2426,Navy Midshipmen,21,326,Texas State Bobcats,10,sportsdataverse
+323222653,2012,2,12,2012-11-17T20:30Z,False,False,True,2653,Troy Trojans,34,2032,Arkansas State Red Wolves,41,sportsdataverse
+323222655,2012,2,12,2012-11-17T20:30Z,False,False,True,2655,Tulane Green Wave,23,151,East Carolina Pirates,28,sportsdataverse
+323222348,2012,2,12,2012-11-17T21:00Z,False,False,True,2348,Louisiana Tech Bulldogs,41,328,Utah State Aggies,48,sportsdataverse
+323222433,2012,2,12,2012-11-17T21:00Z,False,False,True,2433,Louisiana Monroe Warhawks,42,249,North Texas Mean Green,16,sportsdataverse
+323222439,2012,2,12,2012-11-17T21:00Z,False,False,True,2439,UNLV Rebels,23,2751,Wyoming Cowboys,28,sportsdataverse
+323220070,2012,2,12,2012-11-17T22:00Z,False,False,True,70,Idaho Vandals,27,2636,UT San Antonio Roadrunners,34,sportsdataverse
+323220142,2012,2,12,2012-11-18T00:00Z,False,False,True,142,Missouri Tigers,27,183,Syracuse Orange,31,sportsdataverse
+323220238,2012,2,12,2012-11-18T00:00Z,False,False,True,238,Vanderbilt Commodores,41,2633,Tennessee Volunteers,18,sportsdataverse
+323220277,2012,2,12,2012-11-18T00:00Z,False,False,True,277,West Virginia Mountaineers,49,201,Oklahoma Sooners,50,sportsdataverse
+323220309,2012,2,12,2012-11-18T00:00Z,False,False,True,309,Louisiana Ragin' Cajuns,31,98,Western Kentucky Hilltoppers,27,sportsdataverse
+323222305,2012,2,12,2012-11-18T00:00Z,False,False,True,2305,Kansas Jayhawks,23,66,Iowa State Cyclones,51,sportsdataverse
+323220096,2012,2,12,2012-11-18T00:30Z,False,False,True,96,Kentucky Wildcats,34,2535,Samford Bulldogs,3,sportsdataverse
+323220239,2012,2,12,2012-11-18T01:00Z,False,False,True,239,Baylor Bears,52,2306,Kansas State Wildcats,24,sportsdataverse
+323222483,2012,2,12,2012-11-18T01:00Z,False,False,True,2483,Oregon Ducks,14,24,Stanford Cardinal,17,sportsdataverse
+323222572,2012,2,12,2012-11-18T01:00Z,False,False,True,2572,Southern Mississippi Golden Eagles,33,2638,UTEP Miners,34,sportsdataverse
+323220254,2012,2,12,2012-11-18T03:00Z,False,False,True,254,Utah Utes,24,12,Arizona Wildcats,34,sportsdataverse
+323220023,2012,2,12,2012-11-18T03:30Z,False,False,True,23,San Jose State Spartans,20,252,BYU Cougars,14,sportsdataverse
+323220204,2012,2,12,2012-11-18T03:30Z,False,False,True,204,Oregon State Beavers,62,25,California Golden Bears,14,sportsdataverse
+323252649,2012,2,13,2012-11-21T00:00Z,False,False,True,2649,Toledo Rockets,35,2006,Akron Zips,23,sportsdataverse
+323270251,2012,2,13,2012-11-23T00:30Z,False,False,True,251,Texas Longhorns,13,2628,TCU Horned Frogs,20,sportsdataverse
+323280218,2012,2,13,2012-11-23T16:00Z,False,False,True,218,Temple Owls,20,183,Syracuse Orange,38,sportsdataverse
+323282309,2012,2,13,2012-11-23T16:00Z,False,False,True,2309,Kent State Golden Flashes,28,195,Ohio Bobcats,6,sportsdataverse
+323282294,2012,2,13,2012-11-23T17:00Z,False,False,True,2294,Iowa Hawkeyes,7,158,Nebraska Cornhuskers,13,sportsdataverse
+323280193,2012,2,13,2012-11-23T18:00Z,False,False,True,193,Miami (OH) RedHawks,24,2050,Ball State Cardinals,31,sportsdataverse
+323282199,2012,2,13,2012-11-23T18:00Z,False,False,True,2199,Eastern Michigan Eagles,7,2459,Northern Illinois Huskies,49,sportsdataverse
+323280151,2012,2,13,2012-11-23T19:00Z,False,False,True,151,East Carolina Pirates,65,276,Marshall Thundering Herd,59,sportsdataverse
+323280189,2012,2,13,2012-11-23T19:00Z,False,False,True,189,Bowling Green Falcons,21,2084,Buffalo Bulls,7,sportsdataverse
+323280008,2012,2,13,2012-11-23T19:30Z,False,False,True,8,Arkansas Razorbacks,13,99,LSU Tigers,20,sportsdataverse
+323280038,2012,2,13,2012-11-23T20:00Z,False,False,True,38,Colorado Buffaloes,35,254,Utah Utes,42,sportsdataverse
+323280113,2012,2,13,2012-11-23T20:00Z,False,False,True,113,Massachusetts Minutemen,21,2117,Central Michigan Chippewas,42,sportsdataverse
+323280066,2012,2,13,2012-11-23T20:30Z,False,False,True,66,Iowa State Cyclones,24,277,West Virginia Mountaineers,31,sportsdataverse
+323280265,2012,2,13,2012-11-23T20:30Z,False,False,True,265,Washington State Cougars,31,264,Washington Huskies,28,sportsdataverse
+323282132,2012,2,13,2012-11-24T00:00Z,False,False,True,2132,Cincinnati Bearcats,27,58,South Florida Bulls,10,sportsdataverse
+323280012,2012,2,13,2012-11-24T03:00Z,False,False,True,12,Arizona Wildcats,34,9,Arizona State Sun Devils,41,sportsdataverse
+323290061,2012,2,13,2012-11-24T17:00Z,False,False,True,61,Georgia Bulldogs,42,59,Georgia Tech Yellow Jackets,10,sportsdataverse
+323290077,2012,2,13,2012-11-24T17:00Z,False,False,True,77,Northwestern Wildcats,50,356,Illinois Fighting Illini,14,sportsdataverse
+323290097,2012,2,13,2012-11-24T17:00Z,False,False,True,97,Louisville Cardinals,20,41,Connecticut Huskies,23,sportsdataverse
+323290194,2012,2,13,2012-11-24T17:00Z,False,False,True,194,Ohio State Buckeyes,26,130,Michigan Wolverines,21,sportsdataverse
+323290221,2012,2,13,2012-11-24T17:00Z,False,False,True,221,Pittsburgh Panthers,27,164,Rutgers Scarlet Knights,6,sportsdataverse
+323290259,2012,2,13,2012-11-24T17:00Z,False,False,True,259,Virginia Tech Hokies,17,258,Virginia Cavaliers,14,sportsdataverse
+323292116,2012,2,13,2012-11-24T17:00Z,False,False,True,2116,UCF Knights,49,5,UAB Blazers,24,sportsdataverse
+323292509,2012,2,13,2012-11-24T17:00Z,False,False,True,2509,Purdue Boilermakers,56,84,Indiana Hoosiers,35,sportsdataverse
+323292567,2012,2,13,2012-11-24T17:00Z,False,False,True,2567,SMU Mustangs,35,202,Tulsa Golden Hurricane,27,sportsdataverse
+323292633,2012,2,13,2012-11-24T17:21Z,False,False,True,2633,Tennessee Volunteers,37,96,Kentucky Wildcats,17,sportsdataverse
+323290150,2012,2,13,2012-11-24T17:30Z,False,False,True,150,Duke Blue Devils,45,2390,Miami Hurricanes,52,sportsdataverse
+323290098,2012,2,13,2012-11-24T18:00Z,False,False,True,98,Western Kentucky Hilltoppers,25,249,North Texas Mean Green,24,sportsdataverse
+323292636,2012,2,13,2012-11-24T19:00Z,False,False,True,2636,UT San Antonio Roadrunners,38,326,Texas State Bobcats,31,sportsdataverse
+323292641,2012,2,13,2012-11-24T19:30Z,True,False,True,2641,Texas Tech Red Raiders,45,239,Baylor Bears,52,sportsdataverse
+323290152,2012,2,13,2012-11-24T20:00Z,False,False,True,152,NC State Wolfpack,27,103,Boston College Eagles,10,sportsdataverse
+323290153,2012,2,13,2012-11-24T20:00Z,False,False,True,153,North Carolina Tar Heels,45,120,Maryland Terrapins,38,sportsdataverse
+323290204,2012,2,13,2012-11-24T20:00Z,False,False,True,204,Oregon State Beavers,24,2483,Oregon Ducks,48,sportsdataverse
+323290328,2012,2,13,2012-11-24T20:00Z,False,False,True,328,Utah State Aggies,45,70,Idaho Vandals,9,sportsdataverse
+323290052,2012,2,13,2012-11-24T20:30Z,False,False,True,52,Florida State Seminoles,26,57,Florida Gators,37,sportsdataverse
+323290135,2012,2,13,2012-11-24T20:30Z,False,False,True,135,Minnesota Golden Gophers,10,127,Michigan State Spartans,26,sportsdataverse
+323290154,2012,2,13,2012-11-24T20:30Z,False,False,True,154,Wake Forest Demon Deacons,21,238,Vanderbilt Commodores,55,sportsdataverse
+323290166,2012,2,13,2012-11-24T20:30Z,False,False,True,166,New Mexico State Aggies,14,252,BYU Cougars,50,sportsdataverse
+323290201,2012,2,13,2012-11-24T20:30Z,False,False,True,201,Oklahoma Sooners,51,197,Oklahoma State Cowboys,48,sportsdataverse
+323290213,2012,2,13,2012-11-24T20:30Z,False,False,True,213,Penn State Nittany Lions,24,275,Wisconsin Badgers,21,sportsdataverse
+323290248,2012,2,13,2012-11-24T20:30Z,False,False,True,248,Houston Cougars,40,2655,Tulane Green Wave,17,sportsdataverse
+323290278,2012,2,13,2012-11-24T20:30Z,False,False,True,278,Fresno State Bulldogs,48,2005,Air Force Falcons,15,sportsdataverse
+323290333,2012,2,13,2012-11-24T20:30Z,False,False,True,333,Alabama Crimson Tide,49,2,Auburn Tigers,0,sportsdataverse
+323292393,2012,2,13,2012-11-24T20:30Z,False,False,True,2393,Middle Tennessee Blue Raiders,24,2653,Troy Trojans,21,sportsdataverse
+323292751,2012,2,13,2012-11-24T20:30Z,False,False,True,2751,Wyoming Cowboys,28,21,San Diego State Aztecs,42,sportsdataverse
+323290235,2012,2,13,2012-11-24T21:30Z,False,False,True,235,Memphis Tigers,42,2572,Southern Mississippi Golden Eagles,24,sportsdataverse
+323290309,2012,2,13,2012-11-24T22:00Z,False,False,True,309,Louisiana Ragin' Cajuns,52,6,South Alabama Jaguars,30,sportsdataverse
+323292229,2012,2,13,2012-11-24T23:00Z,False,False,True,2229,Florida Intl Golden Panthers,17,2433,Louisiana Monroe Warhawks,23,sportsdataverse
+323290026,2012,2,13,2012-11-24T23:30Z,False,False,True,26,UCLA Bruins,17,24,Stanford Cardinal,35,sportsdataverse
+323290036,2012,2,13,2012-11-25T00:00Z,False,False,True,36,Colorado State Rams,24,167,New Mexico Lobos,20,sportsdataverse
+323290145,2012,2,13,2012-11-25T00:00Z,False,False,True,145,Ole Miss Rebels,41,344,Mississippi State Bulldogs,24,sportsdataverse
+323290228,2012,2,13,2012-11-25T00:00Z,False,False,True,228,Clemson Tigers,17,2579,South Carolina Gamecocks,27,sportsdataverse
+323290245,2012,2,13,2012-11-25T00:00Z,False,False,True,245,Texas A&M Aggies,59,142,Missouri Tigers,29,sportsdataverse
+323292638,2012,2,13,2012-11-25T00:00Z,False,False,True,2638,UTEP Miners,24,242,Rice Owls,33,sportsdataverse
+323290030,2012,2,13,2012-11-25T01:00Z,False,False,True,30,USC Trojans,13,87,Notre Dame Fighting Irish,22,sportsdataverse
+323290023,2012,2,13,2012-11-25T03:30Z,False,False,True,23,San Jose State Spartans,52,2348,Louisiana Tech Bulldogs,43,sportsdataverse
+323290062,2012,2,13,2012-11-25T04:00Z,False,False,True,62,Hawai'i Rainbow Warriors,48,2439,UNLV Rebels,10,sportsdataverse
+323340164,2012,2,14,2012-11-30T00:30Z,False,False,True,164,Rutgers Scarlet Knights,17,97,Louisville Cardinals,20,sportsdataverse
+323352309,2012,2,14,2012-12-01T00:00Z,True,False,True,2309,Kent State Golden Flashes,37,2459,Northern Illinois Huskies,44,sportsdataverse
+400433825,2012,2,14,2012-12-01T00:00Z,True,False,True,2309,Kent State Golden Flashes,37,2459,Northern Illinois Huskies,44,sportsdataverse
+323350024,2012,2,14,2012-12-01T01:00Z,False,False,True,24,Stanford Cardinal,27,26,UCLA Bruins,24,sportsdataverse
+400434781,2012,2,14,2012-12-01T01:00Z,False,False,True,24,Stanford Cardinal,27,26,UCLA Bruins,24,sportsdataverse
+323360202,2012,2,14,2012-12-01T17:00Z,False,False,True,202,Tulsa Golden Hurricane,33,2116,UCF Knights,27,sportsdataverse
+323360239,2012,2,14,2012-12-01T17:00Z,False,False,True,239,Baylor Bears,41,197,Oklahoma State Cowboys,34,sportsdataverse
+323362628,2012,2,14,2012-12-01T17:00Z,False,False,True,2628,TCU Horned Frogs,17,201,Oklahoma Sooners,24,sportsdataverse
+400434775,2012,2,14,2012-12-01T17:00Z,False,False,True,202,Tulsa Golden Hurricane,33,2116,UCF Knights,27,sportsdataverse
+323360204,2012,2,14,2012-12-01T19:30Z,False,False,True,204,Oregon State Beavers,77,2447,Nicholls State Colonels,3,sportsdataverse
+323360277,2012,2,14,2012-12-01T19:30Z,False,False,True,277,West Virginia Mountaineers,59,2305,Kansas Jayhawks,10,sportsdataverse
+323362032,2012,2,14,2012-12-01T20:00Z,False,False,True,2032,Arkansas State Red Wolves,45,2393,Middle Tennessee Blue Raiders,0,sportsdataverse
+323362226,2012,2,14,2012-12-01T20:00Z,False,False,True,2226,Florida Atlantic Owls,21,309,Louisiana Ragin' Cajuns,35,sportsdataverse
+323360041,2012,2,14,2012-12-01T20:30Z,False,False,True,41,Connecticut Huskies,17,2132,Cincinnati Bearcats,34,sportsdataverse
+323362440,2012,2,14,2012-12-01T20:30Z,False,False,True,2440,Nevada Wolf Pack,21,68,Boise State Broncos,27,sportsdataverse
+323360061,2012,2,14,2012-12-01T21:00Z,True,False,True,61,Georgia Bulldogs,28,333,Alabama Crimson Tide,32,sportsdataverse
+323360326,2012,2,14,2012-12-01T21:00Z,False,False,True,326,Texas State Bobcats,66,166,New Mexico State Aggies,28,sportsdataverse
+400434780,2012,2,14,2012-12-01T21:00Z,True,False,True,61,Georgia Bulldogs,28,333,Alabama Crimson Tide,32,sportsdataverse
+323360058,2012,2,14,2012-12-02T00:00Z,False,False,True,58,South Florida Bulls,3,221,Pittsburgh Panthers,27,sportsdataverse
+323360059,2012,2,14,2012-12-02T01:00Z,True,False,True,59,Georgia Tech Yellow Jackets,15,52,Florida State Seminoles,21,sportsdataverse
+323362306,2012,2,14,2012-12-02T01:00Z,False,False,True,2306,Kansas State Wildcats,42,251,Texas Longhorns,24,sportsdataverse
+400434085,2012,2,14,2012-12-02T01:00Z,True,False,True,59,Georgia Tech Yellow Jackets,15,52,Florida State Seminoles,21,sportsdataverse
+323360275,2012,2,14,2012-12-02T01:17Z,True,False,True,275,Wisconsin Badgers,70,158,Nebraska Cornhuskers,31,sportsdataverse
+400434615,2012,2,14,2012-12-02T01:17Z,True,False,True,275,Wisconsin Badgers,70,158,Nebraska Cornhuskers,31,sportsdataverse
+323360062,2012,2,14,2012-12-02T04:00Z,False,False,True,62,Hawai'i Rainbow Warriors,23,6,South Alabama Jaguars,7,sportsdataverse
+323430349,2012,2,15,2012-12-08T20:00Z,True,False,True,349,Army Black Knights,13,2426,Navy Midshipmen,17,sportsdataverse
+323500012,2012,3,1,2012-12-15T18:00Z,True,False,True,12,Arizona Wildcats,49,2440,Nevada Wolf Pack,48,sportsdataverse
+323500328,2012,3,1,2012-12-15T21:30Z,True,False,True,328,Utah State Aggies,41,2649,Toledo Rockets,15,sportsdataverse
+323550021,2012,3,1,2012-12-21T01:00Z,True,False,True,21,San Diego State Aztecs,6,252,BYU Cougars,23,sportsdataverse
+323562116,2012,3,1,2012-12-22T00:30Z,True,False,True,2116,UCF Knights,38,2050,Ball State Cardinals,17,sportsdataverse
+323570309,2012,3,1,2012-12-22T17:00Z,True,False,True,309,Louisiana Ragin' Cajuns,43,151,East Carolina Pirates,34,sportsdataverse
+323570068,2012,3,1,2012-12-22T20:30Z,True,False,True,68,Boise State Broncos,28,264,Washington Huskies,26,sportsdataverse
+323592567,2012,3,1,2012-12-25T01:00Z,True,False,True,2567,SMU Mustangs,43,278,Fresno State Bulldogs,10,sportsdataverse
+323612117,2012,3,1,2012-12-27T00:30Z,True,False,True,2117,Central Michigan Chippewas,24,98,Western Kentucky Hilltoppers,21,sportsdataverse
+323620189,2012,3,1,2012-12-27T20:00Z,True,False,True,189,Bowling Green Falcons,20,23,San Jose State Spartans,29,sportsdataverse
+323620150,2012,3,1,2012-12-27T23:30Z,True,False,True,150,Duke Blue Devils,34,2132,Cincinnati Bearcats,48,sportsdataverse
+323620026,2012,3,1,2012-12-28T02:45Z,True,False,True,26,UCLA Bruins,26,239,Baylor Bears,49,sportsdataverse
+323632433,2012,3,1,2012-12-28T19:00Z,True,False,True,2433,Louisiana Monroe Warhawks,14,195,Ohio Bobcats,45,sportsdataverse
+323630259,2012,3,1,2012-12-28T22:30Z,True,False,True,259,Virginia Tech Hokies,13,164,Rutgers Scarlet Knights,10,sportsdataverse
+323632641,2012,3,1,2012-12-29T02:00Z,True,False,True,2641,Texas Tech Red Raiders,34,135,Minnesota Golden Gophers,31,sportsdataverse
+323642005,2012,3,1,2012-12-29T16:45Z,True,False,True,2005,Air Force Falcons,14,242,Rice Owls,33,sportsdataverse
+323640183,2012,3,1,2012-12-29T20:15Z,True,False,True,183,Syracuse Orange,38,277,West Virginia Mountaineers,14,sportsdataverse
+323640009,2012,3,1,2012-12-29T21:00Z,True,False,True,9,Arizona State Sun Devils,62,2426,Navy Midshipmen,28,sportsdataverse
+323640204,2012,3,1,2012-12-29T23:55Z,True,False,True,204,Oregon State Beavers,27,251,Texas Longhorns,31,sportsdataverse
+323640127,2012,3,1,2012-12-30T03:25Z,True,False,True,127,Michigan State Spartans,17,2628,TCU Horned Frogs,16,sportsdataverse
+323660238,2012,3,1,2012-12-31T17:00Z,True,False,True,238,Vanderbilt Commodores,38,152,NC State Wolfpack,24,sportsdataverse
+323660059,2012,3,1,2012-12-31T19:00Z,True,False,True,59,Georgia Tech Yellow Jackets,21,30,USC Trojans,7,sportsdataverse
+323660202,2012,3,1,2012-12-31T20:30Z,True,False,True,202,Tulsa Golden Hurricane,31,66,Iowa State Cyclones,17,sportsdataverse
+323660228,2012,3,1,2013-01-01T00:30Z,True,False,True,228,Clemson Tigers,25,99,LSU Tigers,24,sportsdataverse
+330010077,2012,3,1,2013-01-01T17:00Z,True,False,True,77,Northwestern Wildcats,34,344,Mississippi State Bulldogs,20,sportsdataverse
+330010197,2012,3,1,2013-01-01T17:00Z,True,False,True,197,Oklahoma State Cowboys,58,2509,Purdue Boilermakers,14,sportsdataverse
+330010130,2012,3,1,2013-01-01T18:00Z,True,False,True,130,Michigan Wolverines,28,2579,South Carolina Gamecocks,33,sportsdataverse
+330010158,2012,3,1,2013-01-01T18:00Z,True,False,True,158,Nebraska Cornhuskers,31,61,Georgia Bulldogs,45,sportsdataverse
+330010024,2012,3,1,2013-01-01T22:00Z,True,False,True,24,Stanford Cardinal,20,275,Wisconsin Badgers,14,sportsdataverse
+330010052,2012,3,1,2013-01-02T01:50Z,True,False,True,52,Florida State Seminoles,31,2459,Northern Illinois Huskies,10,sportsdataverse
+330020057,2012,3,1,2013-01-03T01:30Z,True,False,True,57,Florida Gators,23,97,Louisville Cardinals,33,sportsdataverse
+330032306,2012,3,1,2013-01-04T01:30Z,True,False,True,2306,Kansas State Wildcats,17,2483,Oregon Ducks,35,sportsdataverse
+330040201,2012,3,1,2013-01-05T01:00Z,True,False,True,201,Oklahoma Sooners,13,245,Texas A&M Aggies,41,sportsdataverse
+330050145,2012,3,1,2013-01-05T18:00Z,True,False,True,145,Ole Miss Rebels,38,221,Pittsburgh Panthers,17,sportsdataverse
+330062032,2012,3,1,2013-01-07T02:00Z,True,False,True,2032,Arkansas State Red Wolves,17,2309,Kent State Golden Flashes,13,sportsdataverse
+330070333,2012,3,1,2013-01-08T01:30Z,True,False,True,333,Alabama Crimson Tide,42,87,Notre Dame Fighting Irish,14,sportsdataverse
+330193147,2012,4,1,2013-01-19T21:00Z,False,False,True,3147,West All-Stars,28,3146,East All-Stars,13,sportsdataverse
+330193193,2012,4,1,2013-01-19T23:00Z,False,False,True,3193,American,0,3194,National,34,sportsdataverse
+330263144,2012,4,1,2013-01-26T21:00Z,True,False,True,3144,SOUTH All-Stars,21,3145,NORTH All-Stars,16,sportsdataverse

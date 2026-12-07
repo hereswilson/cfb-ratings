@@ -1,0 +1,1604 @@
+game_id,season,season_type,week,date,neutral,conference_game,completed,home_id,home_name,home_score,away_id,away_name,away_score,source
+401525434,2023,2,1,2023-08-26T18:30Z,True,False,True,87,Notre Dame Fighting Irish,42,2426,Navy Midshipmen,3,espn
+401540199,2023,2,1,2023-08-26T19:30Z,True,False,True,2382,Mercer Bears,17,2453,North Alabama Lions,7,espn
+401520145,2023,2,1,2023-08-26T21:30Z,False,True,True,55,Jacksonville State Gamecocks,17,2638,UTEP Miners,14,espn
+401525450,2023,2,1,2023-08-26T23:00Z,False,False,True,166,New Mexico State Aggies,30,113,Massachusetts Minutemen,41,espn
+401532392,2023,2,1,2023-08-26T23:00Z,False,False,True,21,San Diego State Aztecs,20,195,Ohio Bobcats,13,espn
+401540628,2023,2,1,2023-08-26T23:00Z,False,False,True,399,UAlbany Great Danes,34,2230,Fordham Rams,13,espn
+401539999,2023,2,1,2023-08-26T23:30Z,True,False,True,2296,Jackson State Tigers,37,2569,South Carolina State Bulldogs,7,espn
+401523986,2023,2,1,2023-08-27T00:00Z,False,False,True,30,USC Trojans,56,23,San José State Spartans,28,espn
+401520146,2023,2,1,2023-08-27T01:00Z,False,True,True,2348,Louisiana Tech Bulldogs,22,2229,Florida International Panthers,17,espn
+401520147,2023,2,1,2023-08-27T01:10Z,False,False,True,238,Vanderbilt Commodores,35,62,Hawai'i Rainbow Warriors,28,espn
+401540299,2023,2,1,2023-08-31T22:00Z,False,False,True,282,Indiana State Sycamores,0,2197,Eastern Illinois Panthers,27,espn
+401540470,2023,2,1,2023-08-31T22:00Z,False,False,True,2127,Charleston Southern Buccaneers,13,2822,North Greenville Trailblazers,10,espn
+401540527,2023,2,1,2023-08-31T22:00Z,False,False,True,2413,Morehead State Eagles,37,2707,West Virginia State Yellow Jackets,35,espn
+401525461,2023,2,1,2023-08-31T23:00Z,False,False,True,154,Wake Forest Demon Deacons,37,2210,Elon Phoenix,17,espn
+401525816,2023,2,1,2023-08-31T23:00Z,False,False,True,2116,UCF Knights,56,2309,Kent State Golden Flashes,6,espn
+401531834,2023,2,1,2023-08-31T23:00Z,False,False,True,2247,Georgia State Panthers,42,227,Rhode Island Rams,35,espn
+401532393,2023,2,1,2023-08-31T23:00Z,False,False,True,2711,Western Michigan Broncos,35,2598,St. Francis (PA) Red Flash,17,espn
+401540285,2023,2,1,2023-08-31T23:00Z,False,False,True,2447,Nicholls Colonels,24,16,Sacramento State Hornets,38,espn
+401540311,2023,2,1,2023-08-31T23:00Z,False,True,True,2097,Campbell Fighting Camels,24,2729,William & Mary Tribe,34,espn
+401540323,2023,2,1,2023-08-31T23:00Z,False,True,True,2619,Stony Brook Seawolves,13,48,Delaware Blue Hens,37,espn
+401540534,2023,2,1,2023-08-31T23:00Z,False,False,True,231,Furman Paladins,45,2635,Tennessee Tech Golden Eagles,10,espn
+401540607,2023,2,1,2023-08-31T23:00Z,False,False,True,338,Kennesaw State Owls,38,2839,Tusculum Pioneers,7,espn
+401541855,2023,2,1,2023-08-31T23:00Z,False,False,True,2535,Samford Bulldogs,69,2560,Shorter Hawks,14,espn
+401520174,2023,2,1,2023-08-31T23:30Z,False,False,True,41,UConn Huskies,14,152,NC State Wolfpack,24,espn
+401540451,2023,2,1,2023-08-31T23:30Z,False,False,True,2754,Youngstown State Penguins,52,2674,Valparaiso Beacons,10,espn
+401520148,2023,2,1,2023-09-01T00:00Z,False,True,True,135,Minnesota Golden Gophers,13,158,Nebraska Cornhuskers,10,espn
+401520165,2023,2,1,2023-09-01T00:00Z,False,False,True,142,Missouri Tigers,35,233,South Dakota Coyotes,10,espn
+401520176,2023,2,1,2023-09-01T00:00Z,False,False,True,254,Utah Utes,24,57,Florida Gators,11,espn
+401531337,2023,2,1,2023-09-01T00:00Z,False,False,True,202,Tulsa Golden Hurricane,42,2029,Arkansas-Pine Bluff Golden Lions,7,espn
+401531377,2023,2,1,2023-09-01T00:00Z,False,False,True,5,UAB Blazers,35,2448,North Carolina A&T Aggies,6,espn
+401540244,2023,2,1,2023-09-01T00:00Z,False,False,True,2320,Lamar Cardinals,17,70,Idaho Vandals,42,espn
+401540278,2023,2,1,2023-09-01T00:00Z,False,False,True,2000,Abilene Christian Wildcats,31,2458,Northern Colorado Bears,11,espn
+401540288,2023,2,1,2023-09-01T00:00Z,False,False,True,2837,Texas A&M-Commerce Lions,10,302,UC Davis Aggies,48,espn
+401540463,2023,2,1,2023-09-01T00:00Z,False,False,True,2571,South Dakota State Jackrabbits,45,2848,Western Oregon Wolves,7,espn
+401541923,2023,2,1,2023-09-01T00:00Z,False,False,True,2692,Weber State Wildcats,35,2120,Central Washington Wildcats,10,espn
+401550428,2023,2,1,2023-09-01T00:00Z,False,False,True,2815,Lindenwood Lions,77,2743,Wisconsin-Stevens Point Pointers,9,espn
+401523987,2023,2,1,2023-09-01T02:00Z,False,False,True,9,Arizona State Sun Devils,24,253,Southern Utah Thunderbirds,21,espn
+401532394,2023,2,1,2023-09-01T22:30Z,False,False,True,2199,Eastern Michigan Eagles,33,47,Howard Bison,23,espn
+401520163,2023,2,1,2023-09-01T23:00Z,False,False,True,127,Michigan State Spartans,31,2117,Central Michigan Chippewas,7,espn
+401525463,2023,2,1,2023-09-01T23:00Z,False,False,True,2390,Miami Hurricanes,38,193,Miami (OH) RedHawks,3,espn
+401525462,2023,2,1,2023-09-01T23:30Z,True,True,True,59,Georgia Tech Yellow Jackets,34,97,Louisville Cardinals,39,espn
+401525815,2023,2,1,2023-09-02T00:00Z,False,False,True,2305,Kansas Jayhawks,48,2623,Missouri State Bears,17,espn
+401523988,2023,2,1,2023-09-02T03:00Z,False,False,True,62,Hawai'i Rainbow Warriors,24,24,Stanford Cardinal,37,espn
+401520157,2023,2,1,2023-09-02T16:00Z,False,False,True,2294,Iowa Hawkeyes,24,328,Utah State Aggies,14,espn
+401520159,2023,2,1,2023-09-02T16:00Z,False,False,True,96,Kentucky Wildcats,44,2050,Ball State Cardinals,14,espn
+401520160,2023,2,1,2023-09-02T16:00Z,False,False,True,2335,Liberty Flames,34,189,Bowling Green Falcons,24,espn
+401520162,2023,2,1,2023-09-02T16:00Z,False,False,True,130,Michigan Wolverines,30,151,East Carolina Pirates,3,espn
+401520170,2023,2,1,2023-09-02T16:00Z,False,False,True,2509,Purdue Boilermakers,35,278,Fresno State Bulldogs,39,espn
+401520172,2023,2,1,2023-09-02T16:00Z,False,False,True,2567,SMU Mustangs,38,2348,Louisiana Tech Bulldogs,14,espn
+401520179,2023,2,1,2023-09-02T16:00Z,True,False,True,2633,Tennessee Volunteers,49,258,Virginia Cavaliers,13,espn
+401523994,2023,2,1,2023-09-02T16:00Z,False,False,True,2628,TCU Horned Frogs,42,38,Colorado Buffaloes,45,espn
+401525464,2023,2,1,2023-09-02T16:00Z,False,False,True,103,Boston College Eagles,24,2459,Northern Illinois Huskies,27,espn
+401525822,2023,2,1,2023-09-02T16:00Z,False,False,True,201,Oklahoma Sooners,73,2032,Arkansas State Red Wolves,0,espn
+401532395,2023,2,1,2023-09-02T16:00Z,False,False,True,195,Ohio Bobcats,27,2341,Long Island University Sharks,10,espn
+401540012,2023,2,1,2023-09-02T16:00Z,False,False,True,2184,Duquesne Dukes,49,2205,Edinboro Fighting Scots,7,espn
+401540078,2023,2,1,2023-09-02T16:00Z,False,False,True,2329,Lehigh Mountain Hawks,10,222,Villanova Wildcats,38,espn
+401540057,2023,2,1,2023-09-02T16:30Z,False,False,True,46,Georgetown Hoyas,49,2368,Marist Red Foxes,7,espn
+401520150,2023,2,1,2023-09-02T17:00Z,False,False,True,8,Arkansas Razorbacks,56,2717,Western Carolina Catamounts,13,espn
+401532570,2023,2,1,2023-09-02T17:00Z,False,False,True,2005,Air Force Falcons,42,2523,Robert Morris Colonials,7,espn
+401539970,2023,2,1,2023-09-02T17:00Z,False,False,True,2169,Delaware State Hornets,11,2075,Bowie State Bulldogs,22,espn
+401540099,2023,2,1,2023-09-02T17:00Z,False,False,True,2287,Illinois State Redbirds,41,2168,Dayton Flyers,0,espn
+401540508,2023,2,1,2023-09-02T17:00Z,False,False,True,284,Stonehill Skyhawks,17,160,New Hampshire Wildcats,51,espn
+401540396,2023,2,1,2023-09-02T17:30Z,False,False,True,2678,VMI Keydets,12,2166,Davidson Wildcats,7,espn
+401520158,2023,2,1,2023-09-02T18:00Z,False,False,True,55,Jacksonville State Gamecocks,49,2193,East Tennessee State Buccaneers,3,espn
+401520168,2023,2,1,2023-09-02T18:00Z,False,False,True,145,Ole Miss Rebels,73,2382,Mercer Bears,7,espn
+401525820,2023,2,1,2023-09-02T18:00Z,False,False,True,66,Iowa State Cyclones,30,2460,Northern Iowa Panthers,9,espn
+401531387,2023,2,1,2023-09-02T18:00Z,False,False,True,218,Temple Owls,24,2006,Akron Zips,21,espn
+401539986,2023,2,1,2023-09-02T18:00Z,False,False,True,2450,Norfolk State Spartans,24,330,Virginia State Trojans,33,espn
+401540065,2023,2,1,2023-09-02T18:00Z,False,False,True,107,Holy Cross Crusaders,42,2771,Merrimack Warriors,20,espn
+401540258,2023,2,1,2023-09-02T18:00Z,False,False,True,149,Montana Grizzlies,35,2086,Butler Bulldogs,20,espn
+401540562,2023,2,1,2023-09-02T18:00Z,False,False,True,2900,St. Thomas-Minnesota Tommies,36,2069,Black Hills State Yellow Jackets,26,espn
+401523992,2023,2,1,2023-09-02T19:00Z,False,False,True,2483,Oregon Ducks,81,2502,Portland State Vikings,7,espn
+401540155,2023,2,1,2023-09-02T19:00Z,True,False,True,2261,Hampton Pirates,35,2755,Grambling Tigers,31,espn
+401520151,2023,2,1,2023-09-02T19:30Z,False,False,True,2,Auburn Tigers,59,113,Massachusetts Minutemen,14,espn
+401520156,2023,2,1,2023-09-02T19:30Z,False,True,True,84,Indiana Hoosiers,3,194,Ohio State Buckeyes,23,espn
+401520161,2023,2,1,2023-09-02T19:30Z,False,False,True,120,Maryland Terrapins,38,119,Towson Tigers,6,espn
+401520180,2023,2,1,2023-09-02T19:30Z,False,False,True,275,Wisconsin Badgers,38,2084,Buffalo Bulls,17,espn
+401520181,2023,2,1,2023-09-02T19:30Z,False,False,True,98,Western Kentucky Hilltoppers,41,58,South Florida Bulls,24,espn
+401523997,2023,2,1,2023-09-02T19:30Z,False,False,True,264,Washington Huskies,56,68,Boise State Broncos,19,espn
+401525435,2023,2,1,2023-09-02T19:30Z,False,False,True,87,Notre Dame Fighting Irish,56,2634,Tennessee State Tigers,3,espn
+401525465,2023,2,1,2023-09-02T19:30Z,False,False,True,221,Pittsburgh Panthers,45,2747,Wofford Terriers,7,espn
+401525818,2023,2,1,2023-09-02T19:30Z,False,False,True,2132,Cincinnati Bearcats,66,2198,Eastern Kentucky Colonels,13,espn
+401525824,2023,2,1,2023-09-02T19:30Z,False,False,True,251,Texas Longhorns,37,242,Rice Owls,10,espn
+401531835,2023,2,1,2023-09-02T19:30Z,False,False,True,2026,Appalachian State Mountaineers,45,2241,Gardner-Webb Runnin' Bulldogs,24,espn
+401540235,2023,2,1,2023-09-02T19:30Z,True,False,True,2449,North Dakota State Bison,35,331,Eastern Washington Eagles,10,espn
+401520164,2023,2,1,2023-09-02T20:00Z,False,False,True,344,Mississippi State Bulldogs,48,2545,SE Louisiana Lions,7,espn
+401523991,2023,2,1,2023-09-02T20:00Z,False,False,True,249,North Texas Mean Green,21,25,California Golden Bears,58,espn
+401525466,2023,2,1,2023-09-02T20:00Z,False,False,True,183,Syracuse Orange,65,2142,Colgate Raiders,0,espn
+401532572,2023,2,1,2023-09-02T20:00Z,False,False,True,2439,UNLV Rebels,44,2803,Bryant Bulldogs,14,espn
+401539993,2023,2,1,2023-09-02T20:00Z,False,False,True,2428,North Carolina Central Eagles,47,2736,Winston-Salem Rams,21,espn
+401540163,2023,2,1,2023-09-02T20:00Z,True,False,True,2400,Mississippi Valley State Delta Devils,21,2119,Central State (OH) Marauders,24,espn
+401540369,2023,2,1,2023-09-02T20:00Z,False,False,True,155,North Dakota Fighting Hawks,55,2181,Drake Bulldogs,7,espn
+401520154,2023,2,1,2023-09-02T22:00Z,False,False,True,61,Georgia Bulldogs,48,2630,UT Martin Skyhawks,7,espn
+401531402,2023,2,1,2023-09-02T22:00Z,False,False,True,2429,Charlotte 49ers,24,2569,South Carolina State Bulldogs,3,espn
+401531418,2023,2,1,2023-09-02T22:00Z,False,False,True,2226,Florida Atlantic Owls,42,2405,Monmouth Hawks,20,espn
+401531836,2023,2,1,2023-09-02T22:00Z,False,False,True,290,Georgia Southern Eagles,34,2643,The Citadel Bulldogs,0,espn
+401531837,2023,2,1,2023-09-02T22:00Z,False,False,True,256,James Madison Dukes,38,2083,Bucknell Bison,3,espn
+401531838,2023,2,1,2023-09-02T22:00Z,False,False,True,276,Marshall Thundering Herd,21,399,UAlbany Great Danes,17,espn
+401539978,2023,2,1,2023-09-02T22:00Z,False,False,True,257,Richmond Spiders,10,2415,Morgan State Bears,17,espn
+401540003,2023,2,1,2023-09-02T22:00Z,False,False,True,2115,Central Connecticut Blue Devils,44,2022,American International Yellow Jackets,0,espn
+401540027,2023,2,1,2023-09-02T22:00Z,False,False,True,2529,Sacred Heart Pioneers,14,322,Lafayette Leopards,19,espn
+401540043,2023,2,1,2023-09-02T22:00Z,False,False,True,2230,Fordham Rams,46,2681,Wagner Seahawks,16,espn
+401540115,2023,2,1,2023-09-02T22:00Z,False,False,True,2011,Alabama State Hornets,14,2582,Southern Jaguars,10,espn
+401540225,2023,2,1,2023-09-02T22:00Z,False,False,True,13,Cal Poly Mustangs,27,301,San Diego Toreros,10,espn
+401540565,2023,2,1,2023-09-02T22:00Z,False,False,True,56,Stetson Hatters,34,125730,St. Thomas University (Fl) Bobcats,33,espn
+401520153,2023,2,1,2023-09-02T22:30Z,False,False,True,2229,Florida International Panthers,14,311,Maine Black Bears,12,espn
+401523996,2023,2,1,2023-09-02T22:30Z,False,False,True,30,USC Trojans,66,2440,Nevada Wolf Pack,14,espn
+401520173,2023,2,1,2023-09-02T23:00Z,False,False,True,245,Texas A&M Aggies,52,167,New Mexico Lobos,10,espn
+401520175,2023,2,1,2023-09-02T23:00Z,False,False,True,2433,UL Monroe Warhawks,17,349,Army Black Knights,13,espn
+401520178,2023,2,1,2023-09-02T23:00Z,False,False,True,238,Vanderbilt Commodores,47,2010,Alabama A&M Bulldogs,13,espn
+401523990,2023,2,1,2023-09-02T23:00Z,False,False,True,36,Colorado State Rams,24,265,Washington State Cougars,50,espn
+401525817,2023,2,1,2023-09-02T23:00Z,False,False,True,239,Baylor Bears,31,326,Texas State Bobcats,42,espn
+401525819,2023,2,1,2023-09-02T23:00Z,False,False,True,248,Houston Cougars,17,2636,UTSA Roadrunners,14,espn
+401525821,2023,2,1,2023-09-02T23:00Z,False,False,True,2306,Kansas State Wildcats,45,2546,Southeast Missouri State Redhawks,0,espn
+401525823,2023,2,1,2023-09-02T23:00Z,False,False,True,197,Oklahoma State Cowboys,27,2110,Central Arkansas Bears,13,espn
+401531426,2023,2,1,2023-09-02T23:00Z,False,False,True,235,Memphis Tigers,56,2065,Bethune-Cookman Wildcats,14,espn
+401531840,2023,2,1,2023-09-02T23:00Z,False,False,True,2572,Southern Miss Golden Eagles,40,2016,Alcorn State Braves,14,espn
+401531841,2023,2,1,2023-09-02T23:00Z,False,False,True,2653,Troy Trojans,48,2617,Stephen F. Austin Lumberjacks,30,espn
+401540173,2023,2,1,2023-09-02T23:00Z,False,False,True,79,Southern Illinois Salukis,49,2046,Austin Peay Governors,23,espn
+401540200,2023,2,1,2023-09-02T23:00Z,False,False,True,2453,North Alabama Lions,41,236,Chattanooga Mocs,27,espn
+401540354,2023,2,1,2023-09-02T23:00Z,False,False,True,2277,Houston Christian Huskies,66,124386,Arkansas Baptist Buffaloes,0,espn
+401540363,2023,2,1,2023-09-02T23:00Z,False,False,True,93,Murray State Racers,41,2506,Presbyterian Blue Hose,10,espn
+401520149,2023,2,1,2023-09-02T23:30Z,False,False,True,333,Alabama Crimson Tide,56,2393,Middle Tennessee Blue Raiders,7,espn
+401520155,2023,2,1,2023-09-02T23:30Z,False,False,True,356,Illinois Fighting Illini,30,2649,Toledo Rockets,28,espn
+401520167,2023,2,1,2023-09-02T23:30Z,True,False,True,2579,South Carolina Gamecocks,17,153,North Carolina Tar Heels,31,espn
+401520169,2023,2,1,2023-09-02T23:30Z,False,False,True,213,Penn State Nittany Lions,38,277,West Virginia Mountaineers,15,espn
+401525467,2023,2,1,2023-09-03T00:00Z,False,False,True,259,Virginia Tech Hokies,36,295,Old Dominion Monarchs,17,espn
+401531347,2023,2,1,2023-09-03T00:00Z,False,False,True,2655,Tulane Green Wave,37,6,South Alabama Jaguars,17,espn
+401540166,2023,2,1,2023-09-03T00:00Z,False,True,True,2640,Texas Southern Tigers,34,2504,Prairie View A&M Panthers,37,espn
+401540219,2023,2,1,2023-09-03T00:00Z,False,False,True,147,Montana State Bobcats,63,3101,Utah Tech Trailblazers,20,espn
+401531839,2023,2,1,2023-09-03T00:30Z,False,False,True,309,Louisiana Ragin' Cajuns,38,2466,Northwestern State Demons,13,espn
+401525825,2023,2,1,2023-09-03T00:50Z,False,False,True,2751,Wyoming Cowboys,35,2641,Texas Tech Red Raiders,33,espn
+401540213,2023,2,1,2023-09-03T00:55Z,False,False,True,2377,McNeese Cowboys,34,2627,Tarleton State Texans,52,espn
+401520166,2023,2,1,2023-09-03T01:00Z,False,False,True,166,New Mexico State Aggies,58,2710,Western Illinois Leathernecks,21,espn
+401520177,2023,2,1,2023-09-03T01:00Z,False,False,True,2638,UTEP Miners,28,2916,Incarnate Word Cardinals,14,espn
+401523989,2023,2,1,2023-09-03T02:00Z,False,False,True,12,Arizona Wildcats,38,2464,Northern Arizona Lumberjacks,3,espn
+401520152,2023,2,1,2023-09-03T02:15Z,False,False,True,252,BYU Cougars,14,2534,Sam Houston Bearkats,0,espn
+401523995,2023,2,1,2023-09-03T02:30Z,False,False,True,26,UCLA Bruins,27,324,Coastal Carolina Chanticleers,13,espn
+401532571,2023,2,1,2023-09-03T02:30Z,False,False,True,21,San Diego State Aztecs,36,304,Idaho State Bengals,28,espn
+401520171,2023,2,1,2023-09-03T16:00Z,False,True,True,164,Rutgers Scarlet Knights,24,77,Northwestern Wildcats,7,espn
+401540148,2023,2,1,2023-09-03T19:00Z,True,True,True,50,Florida A&M Rattlers,28,2296,Jackson State Tigers,10,espn
+401532573,2023,2,1,2023-09-03T19:30Z,False,False,True,23,San José State Spartans,17,204,Oregon State Beavers,42,espn
+401520182,2023,2,1,2023-09-03T23:30Z,True,False,True,52,Florida State Seminoles,45,99,LSU Tigers,24,espn
+401525468,2023,2,1,2023-09-05T00:00Z,False,True,True,150,Duke Blue Devils,28,228,Clemson Tigers,7,espn
+401525469,2023,2,2,2023-09-07T23:30Z,False,False,True,97,Louisville Cardinals,56,93,Murray State Racers,0,espn
+401520193,2023,2,2,2023-09-08T23:00Z,False,False,True,84,Indiana Hoosiers,41,282,Indiana State Sycamores,7,espn
+401540397,2023,2,2,2023-09-08T23:00Z,False,False,True,2166,Davidson Wildcats,31,122666,Barton College Bulldogs,33,espn
+401540548,2023,2,2,2023-09-08T23:00Z,False,True,True,227,Rhode Island Rams,35,2619,Stony Brook Seawolves,14,espn
+401520195,2023,2,2,2023-09-08T23:30Z,False,False,True,2305,Kansas Jayhawks,34,356,Illinois Fighting Illini,23,espn
+401520216,2023,2,2,2023-09-09T15:00Z,False,False,True,154,Wake Forest Demon Deacons,36,238,Vanderbilt Commodores,20,espn
+401520185,2023,2,2,2023-09-09T16:00Z,False,False,True,349,Army Black Knights,57,2169,Delaware State Hornets,0,espn
+401520188,2023,2,2,2023-09-09T16:00Z,False,False,True,38,Colorado Buffaloes,36,158,Nebraska Cornhuskers,14,espn
+401520191,2023,2,2,2023-09-09T16:00Z,False,False,True,61,Georgia Bulldogs,45,2050,Ball State Cardinals,3,espn
+401520208,2023,2,2,2023-09-09T16:00Z,False,False,True,194,Ohio State Buckeyes,35,2754,Youngstown State Penguins,7,espn
+401520209,2023,2,2,2023-09-09T16:00Z,False,False,True,213,Penn State Nittany Lions,63,48,Delaware Blue Hens,7,espn
+401520215,2023,2,2,2023-09-09T16:00Z,False,False,True,259,Virginia Tech Hokies,17,2509,Purdue Boilermakers,24,espn
+401523999,2023,2,2,2023-09-09T16:00Z,False,False,True,239,Baylor Bears,13,254,Utah Utes,20,espn
+401525436,2023,2,2,2023-09-09T16:00Z,False,False,True,152,NC State Wolfpack,24,87,Notre Dame Fighting Irish,45,espn
+401525490,2023,2,2,2023-09-09T16:00Z,False,False,True,103,Boston College Eagles,31,107,Holy Cross Crusaders,28,espn
+401525498,2023,2,2,2023-09-09T16:00Z,False,False,True,258,Virginia Cavaliers,35,256,James Madison Dukes,36,espn
+401525829,2023,2,2,2023-09-09T16:00Z,False,False,True,2306,Kansas State Wildcats,42,2653,Troy Trojans,13,espn
+401540004,2023,2,2,2023-09-09T16:00Z,False,True,True,2115,Central Connecticut Blue Devils,30,284,Stonehill Skyhawks,33,espn
+401540028,2023,2,2,2023-09-09T16:30Z,False,False,True,46,Georgetown Hoyas,27,2529,Sacred Heart Pioneers,10,espn
+401525494,2023,2,2,2023-09-09T17:00Z,False,False,True,59,Georgia Tech Yellow Jackets,48,2569,South Carolina State Bulldogs,13,espn
+401540465,2023,2,2,2023-09-09T17:00Z,False,False,True,2168,Dayton Flyers,62,2119,Central State (OH) Marauders,24,espn
+401540553,2023,2,2,2023-09-09T17:00Z,False,False,True,2506,Presbyterian Blue Hose,48,2355,Virginia Lynchburg Dragons,17,espn
+401541636,2023,2,2,2023-09-09T17:00Z,False,False,True,2086,Butler Bulldogs,41,620,Taylor Trojans,13,espn
+401532396,2023,2,2,2023-09-09T17:30Z,False,False,True,2117,Central Michigan Chippewas,45,160,New Hampshire Wildcats,42,espn
+401532400,2023,2,2,2023-09-09T18:00Z,False,False,True,189,Bowling Green Falcons,38,2197,Eastern Illinois Panthers,15,espn
+401540441,2023,2,2,2023-09-09T18:00Z,False,False,True,233,South Dakota Coyotes,24,2900,St. Thomas-Minnesota Tommies,0,espn
+401525491,2023,2,2,2023-09-09T18:15Z,False,False,True,228,Clemson Tigers,66,2127,Charleston Southern Buccaneers,17,espn
+401540625,2023,2,2,2023-09-09T18:30Z,False,True,True,2717,Western Carolina Catamounts,30,2535,Samford Bulldogs,7,espn
+401520196,2023,2,2,2023-09-09T19:00Z,False,False,True,96,Kentucky Wildcats,28,2198,Eastern Kentucky Colonels,17,espn
+401525828,2023,2,2,2023-09-09T19:00Z,False,False,True,252,BYU Cougars,41,253,Southern Utah Thunderbirds,16,espn
+401540047,2023,2,2,2023-09-09T19:00Z,False,False,True,2083,Bucknell Bison,21,2678,VMI Keydets,13,espn
+401540312,2023,2,2,2023-09-09T19:00Z,False,False,True,2643,The Citadel Bulldogs,7,2097,Campbell Fighting Camels,56,espn
+401520194,2023,2,2,2023-09-09T19:30Z,False,False,True,66,Iowa State Cyclones,13,2294,Iowa Hawkeyes,20,espn
+401520201,2023,2,2,2023-09-09T19:30Z,False,False,True,2390,Miami Hurricanes,48,245,Texas A&M Aggies,33,espn
+401520202,2023,2,2,2023-09-09T19:30Z,False,False,True,130,Michigan Wolverines,35,2439,UNLV Rebels,7,espn
+401520203,2023,2,2,2023-09-09T19:30Z,False,False,True,127,Michigan State Spartans,45,257,Richmond Spiders,14,espn
+401520207,2023,2,2,2023-09-09T19:30Z,False,False,True,77,Northwestern Wildcats,38,2638,UTEP Miners,7,espn
+401520214,2023,2,2,2023-09-09T19:30Z,False,False,True,2655,Tulane Green Wave,20,145,Ole Miss Rebels,37,espn
+401525497,2023,2,2,2023-09-09T19:30Z,False,False,True,183,Syracuse Orange,48,2711,Western Michigan Broncos,7,espn
+401526833,2023,2,2,2023-09-09T19:30Z,False,False,True,113,Massachusetts Minutemen,28,193,Miami (OH) RedHawks,41,espn
+401531395,2023,2,2,2023-09-09T19:30Z,False,False,True,2636,UTSA Roadrunners,20,326,Texas State Bobcats,13,espn
+401531432,2023,2,2,2023-09-09T19:30Z,False,False,True,2426,Navy Midshipmen,24,2681,Wagner Seahawks,0,espn
+401532397,2023,2,2,2023-09-09T19:30Z,False,False,True,2459,Northern Illinois Huskies,11,79,Southern Illinois Salukis,14,espn
+401532398,2023,2,2,2023-09-09T19:30Z,False,False,True,2649,Toledo Rockets,71,2640,Texas Southern Tigers,3,espn
+401540383,2023,2,2,2023-09-09T19:30Z,False,False,True,2449,North Dakota State Bison,44,311,Maine Black Bears,7,espn
+401520184,2023,2,2,2023-09-09T20:00Z,False,False,True,8,Arkansas Razorbacks,28,2309,Kent State Golden Flashes,6,espn
+401531411,2023,2,2,2023-09-09T20:00Z,False,False,True,151,East Carolina Pirates,13,276,Marshall Thundering Herd,31,espn
+401532578,2023,2,2,2023-09-09T20:00Z,False,False,True,23,San José State Spartans,59,13,Cal Poly Mustangs,3,espn
+401532580,2023,2,2,2023-09-09T20:00Z,False,False,True,2751,Wyoming Cowboys,31,2502,Portland State Vikings,17,espn
+401540079,2023,2,2,2023-09-09T20:00Z,True,False,True,2771,Merrimack Warriors,12,2329,Lehigh Mountain Hawks,14,espn
+401540100,2023,2,2,2023-09-09T20:00Z,False,True,True,2710,Western Illinois Leathernecks,18,2287,Illinois State Redbirds,34,espn
+401540141,2023,2,2,2023-09-09T20:00Z,False,False,True,2065,Bethune-Cookman Wildcats,31,2542,Savannah State Tigers,6,espn
+401540272,2023,2,2,2023-09-09T20:00Z,False,False,True,155,North Dakota Fighting Hawks,37,2464,Northern Arizona Lumberjacks,22,espn
+401540279,2023,2,2,2023-09-09T20:00Z,False,False,True,2458,Northern Colorado Bears,7,2916,Incarnate Word Cardinals,42,espn
+401540558,2023,2,2,2023-09-09T20:00Z,False,False,True,301,San Diego Toreros,21,11,Colorado Mesa Mavericks,28,espn
+401520213,2023,2,2,2023-09-09T21:00Z,False,False,True,2633,Tennessee Volunteers,30,2046,Austin Peay Governors,13,espn
+401524004,2023,2,2,2023-09-09T21:00Z,False,False,True,264,Washington Huskies,43,202,Tulsa Golden Hurricane,10,espn
+401531844,2023,2,2,2023-09-09T21:00Z,False,False,True,6,South Alabama Jaguars,35,2545,SE Louisiana Lions,17,espn
+401540310,2023,2,2,2023-09-09T21:00Z,False,False,True,2460,Northern Iowa Panthers,17,2692,Weber State Wildcats,34,espn
+401525495,2023,2,2,2023-09-09T21:15Z,False,False,True,153,North Carolina Tar Heels,40,2026,Appalachian State Mountaineers,34,espn
+401540590,2023,2,2,2023-09-09T21:30Z,False,False,True,2193,East Tennessee State Buccaneers,42,2105,Carson-Newman Eagles,0,espn
+401520198,2023,2,2,2023-09-09T22:00Z,False,True,True,2335,Liberty Flames,33,166,New Mexico State Aggies,17,espn
+401525492,2023,2,2,2023-09-09T22:00Z,False,False,True,150,Duke Blue Devils,42,322,Lafayette Leopards,7,espn
+401525830,2023,2,2,2023-09-09T22:00Z,False,False,True,201,Oklahoma Sooners,28,2567,SMU Mustangs,11,espn
+401525833,2023,2,2,2023-09-09T22:00Z,False,False,True,277,West Virginia Mountaineers,56,2184,Duquesne Dukes,17,espn
+401531378,2023,2,2,2023-09-09T22:00Z,False,False,True,290,Georgia Southern Eagles,49,5,UAB Blazers,35,espn
+401531419,2023,2,2,2023-09-09T22:00Z,False,False,True,2226,Florida Atlantic Owls,10,195,Ohio Bobcats,17,espn
+401531842,2023,2,2,2023-09-09T22:00Z,False,True,True,295,Old Dominion Monarchs,38,309,Louisiana Ragin' Cajuns,31,espn
+401532399,2023,2,2,2023-09-09T22:00Z,False,False,True,2006,Akron Zips,24,2415,Morgan State Bears,21,espn
+401532401,2023,2,2,2023-09-09T22:00Z,False,False,True,2084,Buffalo Bulls,37,2230,Fordham Rams,40,espn
+401539987,2023,2,2,2023-09-09T22:00Z,False,False,True,2261,Hampton Pirates,23,2450,Norfolk State Spartans,31,espn
+401540020,2023,2,2,2023-09-09T22:00Z,False,False,True,2803,Bryant Bulldogs,21,2341,Long Island University Sharks,10,espn
+401540033,2023,2,2,2023-09-09T22:00Z,False,False,True,2523,Robert Morris Colonials,31,2598,St. Francis (PA) Red Flash,21,espn
+401540116,2023,2,2,2023-09-09T22:00Z,False,False,True,2011,Alabama State Hornets,17,2396,Miles College Golden Bears,21,espn
+401540410,2023,2,2,2023-09-09T22:00Z,False,False,True,2241,Gardner-Webb Runnin' Bulldogs,34,2210,Elon Phoenix,27,espn
+401540454,2023,2,2,2023-09-09T22:00Z,False,False,True,111756,Indiana Wesleyan Wildcats,24,2674,Valparaiso Beacons,22,espn
+401540503,2023,2,2,2023-09-09T22:00Z,False,True,True,119,Towson Tigers,23,2405,Monmouth Hawks,42,espn
+401540581,2023,2,2,2023-09-09T22:00Z,False,False,True,236,Chattanooga Mocs,27,338,Kennesaw State Owls,20,espn
+401540605,2023,2,2,2023-09-09T22:00Z,False,False,True,222,Villanova Wildcats,42,2142,Colgate Raiders,19,espn
+401540616,2023,2,2,2023-09-09T22:00Z,False,False,True,2729,William & Mary Tribe,23,2747,Wofford Terriers,6,espn
+401520189,2023,2,2,2023-09-09T22:30Z,False,False,True,2229,Florida International Panthers,46,249,North Texas Mean Green,39,espn
+401525496,2023,2,2,2023-09-09T22:30Z,False,False,True,221,Pittsburgh Panthers,21,2132,Cincinnati Bearcats,27,espn
+401520183,2023,2,2,2023-09-09T23:00Z,False,False,True,333,Alabama Crimson Tide,24,251,Texas Longhorns,34,espn
+401520187,2023,2,2,2023-09-09T23:00Z,False,False,True,324,Coastal Carolina Chanticleers,30,55,Jacksonville State Gamecocks,16,espn
+401520192,2023,2,2,2023-09-09T23:00Z,False,False,True,2247,Georgia State Panthers,35,41,UConn Huskies,14,espn
+401520197,2023,2,2,2023-09-09T23:00Z,False,False,True,2348,Louisiana Tech Bulldogs,51,2466,Northwestern State Demons,21,espn
+401520206,2023,2,2,2023-09-09T23:00Z,False,False,True,142,Missouri Tigers,23,2393,Middle Tennessee Blue Raiders,19,espn
+401520218,2023,2,2,2023-09-09T23:00Z,False,False,True,98,Western Kentucky Hilltoppers,52,2277,Houston Christian Huskies,22,espn
+401524002,2023,2,2,2023-09-09T23:00Z,False,False,True,2641,Texas Tech Red Raiders,30,2483,Oregon Ducks,38,espn
+401525827,2023,2,2,2023-09-09T23:00Z,False,False,True,68,Boise State Broncos,16,2116,UCF Knights,18,espn
+401525831,2023,2,2,2023-09-09T23:00Z,False,False,True,242,Rice Owls,43,248,Houston Cougars,41,espn
+401531422,2023,2,2,2023-09-09T23:00Z,False,False,True,58,South Florida Bulls,38,50,Florida A&M Rattlers,24,espn
+401531427,2023,2,2,2023-09-09T23:00Z,False,False,True,2032,Arkansas State Red Wolves,3,235,Memphis Tigers,37,espn
+401532576,2023,2,2,2023-09-09T23:00Z,False,False,True,2440,Nevada Wolf Pack,6,70,Idaho Vandals,33,espn
+401534850,2023,2,2,2023-09-09T23:00Z,False,False,True,47,Howard Bison,65,60,Morehouse College Maroon Tigers,19,espn
+401539994,2023,2,2,2023-09-09T23:00Z,False,False,True,2448,North Carolina A&T Aggies,16,2428,North Carolina Central Eagles,30,espn
+401540085,2023,2,2,2023-09-09T23:00Z,False,False,True,2010,Alabama A&M Bulldogs,51,2323,Lane Dragons,13,espn
+401540125,2023,2,2,2023-09-09T23:00Z,False,False,True,2617,Stephen F. Austin Lumberjacks,38,2016,Alcorn State Braves,10,espn
+401540133,2023,2,2,2023-09-09T23:00Z,True,False,True,2029,Arkansas-Pine Bluff Golden Lions,14,2634,Tennessee State Tigers,24,espn
+401540160,2023,2,2,2023-09-09T23:00Z,False,False,True,2582,Southern Jaguars,14,2296,Jackson State Tigers,27,espn
+401540167,2023,2,2,2023-09-09T23:00Z,False,False,True,2504,Prairie View A&M Panthers,16,2000,Abilene Christian Wildcats,45,espn
+401540183,2023,2,2,2023-09-09T23:00Z,False,False,True,2110,Central Arkansas Bears,70,2637,Texas College Steers,2,espn
+401540201,2023,2,2,2023-09-09T23:00Z,False,True,True,2627,Tarleton State Texans,52,2453,North Alabama Lions,31,espn
+401540266,2023,2,2,2023-09-09T23:00Z,False,False,True,2571,South Dakota State Jackrabbits,20,147,Montana State Bobcats,16,espn
+401540346,2023,2,2,2023-09-09T23:00Z,False,False,True,2630,UT Martin Skyhawks,38,2623,Missouri State Bears,31,espn
+401540494,2023,2,2,2023-09-09T23:00Z,False,True,True,2546,Southeast Missouri State Redhawks,45,2815,Lindenwood Lions,7,espn
+401540513,2023,2,2,2023-09-09T23:00Z,False,False,True,2181,Drake Bulldogs,24,2471,Northwestern (IA) Red Raiders,27,espn
+401540528,2023,2,2,2023-09-09T23:00Z,False,False,True,2382,Mercer Bears,48,2413,Morehead State Eagles,22,espn
+401540566,2023,2,2,2023-09-09T23:00Z,False,False,True,56,Stetson Hatters,38,2691,Webber International Warriors,28,espn
+401520190,2023,2,2,2023-09-09T23:30Z,False,False,True,57,Florida Gators,49,2377,McNeese Cowboys,7,espn
+401520199,2023,2,2,2023-09-09T23:30Z,False,False,True,99,LSU Tigers,72,2755,Grambling Tigers,10,espn
+401520200,2023,2,2,2023-09-09T23:30Z,False,False,True,120,Maryland Terrapins,38,2429,Charlotte 49ers,20,espn
+401520204,2023,2,2,2023-09-09T23:30Z,False,False,True,135,Minnesota Golden Gophers,25,2199,Eastern Michigan Eagles,6,espn
+401520205,2023,2,2,2023-09-09T23:30Z,False,False,True,344,Mississippi State Bulldogs,31,12,Arizona Wildcats,24,espn
+401520210,2023,2,2,2023-09-09T23:30Z,False,False,True,164,Rutgers Scarlet Knights,36,218,Temple Owls,7,espn
+401520212,2023,2,2,2023-09-09T23:30Z,False,False,True,2579,South Carolina Gamecocks,47,231,Furman Paladins,21,espn
+401520217,2023,2,2,2023-09-09T23:30Z,False,False,True,265,Washington State Cougars,31,275,Wisconsin Badgers,22,espn
+401524001,2023,2,2,2023-09-09T23:30Z,False,False,True,21,San Diego State Aztecs,10,26,UCLA Bruins,35,espn
+401520211,2023,2,2,2023-09-10T00:00Z,True,False,True,2534,Sam Houston Bearkats,3,2005,Air Force Falcons,13,espn
+401525832,2023,2,2,2023-09-10T00:00Z,False,False,True,2628,TCU Horned Frogs,41,2447,Nicholls Colonels,6,espn
+401531843,2023,2,2,2023-09-10T00:00Z,False,False,True,2433,UL Monroe Warhawks,24,2320,Lamar Cardinals,14,espn
+401532577,2023,2,2,2023-09-10T00:00Z,False,False,True,167,New Mexico Lobos,56,2635,Tennessee Tech Golden Eagles,10,espn
+401532579,2023,2,2,2023-09-10T00:00Z,False,False,True,328,Utah State Aggies,78,304,Idaho State Bengals,28,espn
+401525493,2023,2,2,2023-09-10T00:30Z,False,False,True,52,Florida State Seminoles,66,2572,Southern Miss Golden Eagles,13,espn
+401524000,2023,2,2,2023-09-10T01:00Z,False,False,True,204,Oregon State Beavers,55,302,UC Davis Aggies,7,espn
+401532574,2023,2,2,2023-09-10T01:00Z,False,False,True,278,Fresno State Bulldogs,34,331,Eastern Washington Eagles,31,espn
+401540220,2023,2,2,2023-09-10T01:00Z,False,False,True,3101,Utah Tech Trailblazers,13,149,Montana Grizzlies,43,espn
+401540286,2023,2,2,2023-09-10T02:00Z,False,False,True,16,Sacramento State Hornets,34,2837,Texas A&M-Commerce Lions,6,espn
+401520186,2023,2,2,2023-09-10T02:30Z,False,False,True,25,California Golden Bears,10,2,Auburn Tigers,14,espn
+401523998,2023,2,2,2023-09-10T02:30Z,False,False,True,9,Arizona State Sun Devils,15,197,Oklahoma State Cowboys,27,espn
+401524003,2023,2,2,2023-09-10T02:30Z,False,True,True,30,USC Trojans,56,24,Stanford Cardinal,10,espn
+401532575,2023,2,2,2023-09-10T03:59Z,False,False,True,62,Hawai'i Rainbow Warriors,31,399,UAlbany Great Danes,20,espn
+401525499,2023,2,3,2023-09-14T23:30Z,False,False,True,2390,Miami Hurricanes,48,2065,Bethune-Cookman Wildcats,7,espn
+401531428,2023,2,3,2023-09-14T23:30Z,False,True,True,235,Memphis Tigers,28,2426,Navy Midshipmen,24,espn
+401540488,2023,2,3,2023-09-15T22:30Z,False,True,True,311,Maine Black Bears,17,227,Rhode Island Rams,34,espn
+401520231,2023,2,3,2023-09-15T23:00Z,False,False,True,120,Maryland Terrapins,42,258,Virginia Cavaliers,14,espn
+401531396,2023,2,3,2023-09-15T23:00Z,False,False,True,2636,UTSA Roadrunners,29,349,Army Black Knights,37,espn
+401532581,2023,2,3,2023-09-16T00:00Z,False,True,True,2005,Air Force Falcons,39,328,Utah State Aggies,21,espn
+401520222,2023,2,3,2023-09-16T16:00Z,False,False,True,2084,Buffalo Bulls,27,2335,Liberty Flames,55,espn
+401520226,2023,2,3,2023-09-16T16:00Z,False,True,True,356,Illinois Fighting Illini,13,213,Penn State Nittany Lions,30,espn
+401520230,2023,2,3,2023-09-16T16:00Z,True,False,True,84,Indiana Hoosiers,14,97,Louisville Cardinals,21,espn
+401520235,2023,2,3,2023-09-16T16:00Z,False,True,True,344,Mississippi State Bulldogs,14,99,LSU Tigers,41,espn
+401520236,2023,2,3,2023-09-16T16:00Z,False,False,True,142,Missouri Tigers,30,2306,Kansas State Wildcats,27,espn
+401520249,2023,2,3,2023-09-16T16:00Z,False,False,True,275,Wisconsin Badgers,35,290,Georgia Southern Eagles,14,espn
+401525500,2023,2,3,2023-09-16T16:00Z,False,True,True,103,Boston College Eagles,29,52,Florida State Seminoles,31,espn
+401525504,2023,2,3,2023-09-16T16:00Z,False,False,True,295,Old Dominion Monarchs,24,154,Wake Forest Demon Deacons,27,espn
+401525834,2023,2,3,2023-09-16T16:00Z,False,False,True,239,Baylor Bears,30,2341,Long Island University Sharks,7,espn
+401525838,2023,2,3,2023-09-16T16:00Z,False,False,True,195,Ohio Bobcats,10,66,Iowa State Cyclones,7,espn
+401532404,2023,2,3,2023-09-16T16:00Z,False,False,True,2309,Kent State Golden Flashes,38,2115,Central Connecticut Blue Devils,10,espn
+401532582,2023,2,3,2023-09-16T16:00Z,False,False,True,68,Boise State Broncos,42,155,North Dakota Fighting Hawks,18,espn
+401540066,2023,2,3,2023-09-16T16:00Z,False,False,True,43,Yale Bulldogs,24,107,Holy Cross Crusaders,49,espn
+401540080,2023,2,3,2023-09-16T16:00Z,False,False,True,2329,Lehigh Mountain Hawks,20,172,Cornell Big Red,23,espn
+401540039,2023,2,3,2023-09-16T16:30Z,False,False,True,46,Georgetown Hoyas,20,284,Stonehill Skyhawks,23,espn
+401540072,2023,2,3,2023-09-16T16:30Z,False,False,True,322,Lafayette Leopards,24,171,Columbia Lions,3,espn
+401540044,2023,2,3,2023-09-16T17:00Z,False,True,True,2529,Sacred Heart Pioneers,10,2681,Wagner Seahawks,17,espn
+401540313,2023,2,3,2023-09-16T17:00Z,False,True,True,2405,Monmouth Hawks,31,2097,Campbell Fighting Camels,45,espn
+401540341,2023,2,3,2023-09-16T17:00Z,False,False,True,108,Harvard Crimson,45,2900,St. Thomas-Minnesota Tommies,13,espn
+401540398,2023,2,3,2023-09-16T17:00Z,False,True,True,2368,Marist Red Foxes,21,2166,Davidson Wildcats,49,espn
+401540466,2023,2,3,2023-09-16T17:00Z,False,False,True,2168,Dayton Flyers,52,620,Taylor Trojans,20,espn
+401549200,2023,2,3,2023-09-16T17:00Z,False,False,True,2142,Colgate Raiders,6,219,Pennsylvania Quakers,20,espn
+401524012,2023,2,3,2023-09-16T18:00Z,False,False,True,254,Utah Utes,31,2692,Weber State Wildcats,7,espn
+401525502,2023,2,3,2023-09-16T18:00Z,False,False,True,152,NC State Wolfpack,45,2678,VMI Keydets,7,espn
+401526834,2023,2,3,2023-09-16T18:00Z,False,False,True,2199,Eastern Michigan Eagles,19,113,Massachusetts Minutemen,17,espn
+401531388,2023,2,3,2023-09-16T18:00Z,False,False,True,218,Temple Owls,41,2450,Norfolk State Spartans,9,espn
+401532402,2023,2,3,2023-09-16T18:00Z,False,False,True,2050,Ball State Cardinals,45,282,Indiana State Sycamores,7,espn
+401540375,2023,2,3,2023-09-16T18:00Z,False,False,True,233,South Dakota Coyotes,35,2320,Lamar Cardinals,6,espn
+401540452,2023,2,3,2023-09-16T18:00Z,False,False,True,2754,Youngstown State Penguins,48,2523,Robert Morris Colonials,28,espn
+401525437,2023,2,3,2023-09-16T18:30Z,False,False,True,87,Notre Dame Fighting Irish,41,2117,Central Michigan Chippewas,17,espn
+401540101,2023,2,3,2023-09-16T19:00Z,False,False,True,2197,Eastern Illinois Panthers,14,2287,Illinois State Redbirds,13,espn
+401540156,2023,2,3,2023-09-16T19:00Z,False,False,True,2755,Grambling Tigers,58,125762,Florida Memorial University Lions,22,espn
+401540267,2023,2,3,2023-09-16T19:00Z,False,False,True,147,Montana State Bobcats,57,56,Stetson Hatters,20,espn
+401520223,2023,2,3,2023-09-16T19:30Z,False,False,True,150,Duke Blue Devils,38,77,Northwestern Wildcats,14,espn
+401520225,2023,2,3,2023-09-16T19:30Z,False,True,True,61,Georgia Bulldogs,24,2579,South Carolina Gamecocks,14,espn
+401520227,2023,2,3,2023-09-16T19:30Z,False,False,True,2294,Iowa Hawkeyes,41,2711,Western Michigan Broncos,10,espn
+401520239,2023,2,3,2023-09-16T19:30Z,False,False,True,153,North Carolina Tar Heels,31,135,Minnesota Golden Gophers,13,espn
+401520243,2023,2,3,2023-09-16T19:30Z,False,False,True,164,Rutgers Scarlet Knights,35,259,Virginia Tech Hokies,16,espn
+401520244,2023,2,3,2023-09-16T19:30Z,False,False,True,58,South Florida Bulls,3,333,Alabama Crimson Tide,17,espn
+401520246,2023,2,3,2023-09-16T19:30Z,False,False,True,41,UConn Huskies,17,2229,Florida International Panthers,24,espn
+401524009,2023,2,3,2023-09-16T19:30Z,False,False,True,204,Oregon State Beavers,26,21,San Diego State Aztecs,9,espn
+401525842,2023,2,3,2023-09-16T19:30Z,False,False,True,202,Tulsa Golden Hurricane,17,201,Oklahoma Sooners,66,espn
+401531412,2023,2,3,2023-09-16T19:30Z,False,False,True,2026,Appalachian State Mountaineers,43,151,East Carolina Pirates,28,espn
+401534851,2023,2,3,2023-09-16T19:30Z,True,False,True,47,Howard Bison,34,2261,Hampton Pirates,35,espn
+401539971,2023,2,3,2023-09-16T19:30Z,False,False,True,257,Richmond Spiders,38,2169,Delaware State Hornets,6,espn
+401540184,2023,2,3,2023-09-16T19:30Z,False,False,True,2449,North Dakota State Bison,49,2110,Central Arkansas Bears,31,espn
+401540464,2023,2,3,2023-09-16T19:30Z,True,False,True,2181,Drake Bulldogs,7,2571,South Dakota State Jackrabbits,70,espn
+401520240,2023,2,3,2023-09-16T20:00Z,False,False,True,194,Ohio State Buckeyes,63,98,Western Kentucky Hilltoppers,10,espn
+401520245,2023,2,3,2023-09-16T20:00Z,False,False,True,245,Texas A&M Aggies,47,2433,UL Monroe Warhawks,3,espn
+401524006,2023,2,3,2023-09-16T20:00Z,False,False,True,25,California Golden Bears,31,70,Idaho Vandals,17,espn
+401531348,2023,2,3,2023-09-16T20:00Z,False,False,True,2572,Southern Miss Golden Eagles,3,2655,Tulane Green Wave,21,espn
+401540221,2023,2,3,2023-09-16T20:00Z,False,False,True,2464,Northern Arizona Lumberjacks,36,3101,Utah Tech Trailblazers,50,espn
+401540236,2023,2,3,2023-09-16T20:00Z,False,False,True,331,Eastern Washington Eagles,40,2545,SE Louisiana Lions,29,espn
+401540283,2023,2,3,2023-09-16T20:00Z,False,False,True,2502,Portland State Vikings,91,123086,North American University Stallions,0,espn
+401540290,2023,2,3,2023-09-16T20:00Z,False,False,True,2803,Bryant Bulldogs,25,225,Brown Bears,29,espn
+401540471,2023,2,3,2023-09-16T20:00Z,False,False,True,2127,Charleston Southern Buccaneers,7,2729,William & Mary Tribe,15,espn
+401540559,2023,2,3,2023-09-16T20:00Z,False,False,True,301,San Diego Toreros,12,163,Princeton Tigers,23,espn
+401520233,2023,2,3,2023-09-16T21:00Z,False,False,True,127,Michigan State Spartans,7,264,Washington Huskies,41,espn
+401524011,2023,2,3,2023-09-16T21:00Z,False,False,True,26,UCLA Bruins,59,2428,North Carolina Central Eagles,7,espn
+401524013,2023,2,3,2023-09-16T21:00Z,False,False,True,265,Washington State Cougars,64,2458,Northern Colorado Bears,21,espn
+401540134,2023,2,3,2023-09-16T21:00Z,False,False,True,2029,Arkansas-Pine Bluff Golden Lions,21,2396,Miles College Golden Bears,20,espn
+401540598,2023,2,3,2023-09-16T21:00Z,False,False,True,338,Kennesaw State Owls,28,231,Furman Paladins,31,espn
+401531403,2023,2,3,2023-09-16T22:00Z,False,False,True,2429,Charlotte 49ers,25,2247,Georgia State Panthers,41,espn
+401539979,2023,2,3,2023-09-16T22:00Z,False,False,True,2415,Morgan State Bears,10,119,Towson Tigers,20,espn
+401540034,2023,2,3,2023-09-16T22:00Z,False,False,True,48,Delaware Blue Hens,42,2598,St. Francis (PA) Red Flash,14,espn
+401540149,2023,2,3,2023-09-16T22:00Z,False,False,True,50,Florida A&M Rattlers,31,110242,West Florida Argonauts,10,espn
+401540192,2023,2,3,2023-09-16T22:00Z,False,False,True,2198,Eastern Kentucky Colonels,24,2717,Western Carolina Catamounts,27,espn
+401540251,2023,2,3,2023-09-16T22:00Z,False,False,True,304,Idaho State Bengals,17,2460,Northern Iowa Panthers,41,espn
+401540334,2023,2,3,2023-09-16T22:00Z,False,False,True,160,New Hampshire Wildcats,24,159,Dartmouth Big Green,7,espn
+401540411,2023,2,3,2023-09-16T22:00Z,False,True,True,2210,Elon Phoenix,27,2448,North Carolina A&T Aggies,3,espn
+401540484,2023,2,3,2023-09-16T22:00Z,False,True,True,2634,Tennessee State Tigers,27,2241,Gardner-Webb Runnin' Bulldogs,25,espn
+401540554,2023,2,3,2023-09-16T22:00Z,False,False,True,2747,Wofford Terriers,20,2506,Presbyterian Blue Hose,23,espn
+401540582,2023,2,3,2023-09-16T22:00Z,False,True,True,236,Chattanooga Mocs,48,2643,The Citadel Bulldogs,3,espn
+401541637,2023,2,3,2023-09-16T22:00Z,False,False,True,2086,Butler Bulldogs,47,89,Wabash College Little Giants,21,espn
+401544199,2023,2,3,2023-09-16T22:00Z,False,False,True,2771,Merrimack Warriors,44,2355,Virginia Lynchburg Dragons,0,espn
+401525843,2023,2,3,2023-09-16T22:30Z,False,False,True,2116,UCF Knights,48,222,Villanova Wildcats,14,espn
+401520221,2023,2,3,2023-09-16T23:00Z,False,False,True,2,Auburn Tigers,45,2535,Samford Bulldogs,13,espn
+401520224,2023,2,3,2023-09-16T23:00Z,False,True,True,57,Florida Gators,29,2633,Tennessee Volunteers,16,espn
+401520229,2023,2,3,2023-09-16T23:00Z,False,False,True,2348,Louisiana Tech Bulldogs,37,249,North Texas Mean Green,40,espn
+401520234,2023,2,3,2023-09-16T23:00Z,False,False,True,2393,Middle Tennessee Blue Raiders,35,93,Murray State Racers,14,espn
+401520237,2023,2,3,2023-09-16T23:00Z,False,False,True,158,Nebraska Cornhuskers,35,2459,Northern Illinois Huskies,11,espn
+401520247,2023,2,3,2023-09-16T23:00Z,False,False,True,2439,UNLV Rebels,40,238,Vanderbilt Commodores,37,espn
+401525835,2023,2,3,2023-09-16T23:00Z,False,False,True,2132,Cincinnati Bearcats,24,193,Miami (OH) RedHawks,31,espn
+401525839,2023,2,3,2023-09-16T23:00Z,False,False,True,197,Oklahoma State Cowboys,7,6,South Alabama Jaguars,33,espn
+401525841,2023,2,3,2023-09-16T23:00Z,False,False,True,2641,Texas Tech Red Raiders,41,2627,Tarleton State Texans,3,espn
+401531379,2023,2,3,2023-09-16T23:00Z,False,False,True,5,UAB Blazers,21,309,Louisiana Ragin' Cajuns,41,espn
+401531438,2023,2,3,2023-09-16T23:00Z,False,False,True,2567,SMU Mustangs,69,2504,Prairie View A&M Panthers,0,espn
+401531441,2023,2,3,2023-09-16T23:00Z,False,False,True,242,Rice Owls,59,2640,Texas Southern Tigers,7,espn
+401531845,2023,2,3,2023-09-16T23:00Z,False,False,True,324,Coastal Carolina Chanticleers,66,2184,Duquesne Dukes,7,espn
+401531846,2023,2,3,2023-09-16T23:00Z,False,False,True,2032,Arkansas State Red Wolves,31,2619,Stony Brook Seawolves,7,espn
+401531848,2023,2,3,2023-09-16T23:00Z,False,True,True,2653,Troy Trojans,14,256,James Madison Dukes,16,espn
+401532403,2023,2,3,2023-09-16T23:00Z,False,False,True,2649,Toledo Rockets,21,23,San José State Spartans,17,espn
+401540086,2023,2,3,2023-09-16T23:00Z,False,True,True,2582,Southern Jaguars,20,2010,Alabama A&M Bulldogs,10,espn
+401540164,2023,2,3,2023-09-16T23:00Z,False,False,True,2170,Delta State Statesmen,35,2400,Mississippi Valley State Delta Devils,7,espn
+401540174,2023,2,3,2023-09-16T23:00Z,False,False,True,2046,Austin Peay Governors,63,2193,East Tennessee State Buccaneers,3,espn
+401540202,2023,2,3,2023-09-16T23:00Z,False,False,True,2635,Tennessee Tech Golden Eagles,7,2453,North Alabama Lions,20,espn
+401540355,2023,2,3,2023-09-16T23:00Z,False,False,True,2630,UT Martin Skyhawks,66,2277,Houston Christian Huskies,7,espn
+401540389,2023,2,3,2023-09-16T23:00Z,False,False,True,2016,Alcorn State Braves,17,2377,McNeese Cowboys,3,espn
+401540409,2023,2,3,2023-09-16T23:00Z,False,False,True,2466,Northwestern State Demons,7,2617,Stephen F. Austin Lumberjacks,41,espn
+401540446,2023,2,3,2023-09-16T23:00Z,False,False,True,2546,Southeast Missouri State Redhawks,25,79,Southern Illinois Salukis,26,espn
+401540450,2023,2,3,2023-09-16T23:00Z,False,False,True,2710,Western Illinois Leathernecks,40,2815,Lindenwood Lions,43,espn
+401520220,2023,2,3,2023-09-16T23:30Z,False,False,True,8,Arkansas Razorbacks,31,252,BYU Cougars,38,espn
+401520228,2023,2,3,2023-09-16T23:30Z,False,False,True,96,Kentucky Wildcats,35,2006,Akron Zips,3,espn
+401520232,2023,2,3,2023-09-16T23:30Z,False,False,True,130,Michigan Wolverines,31,189,Bowling Green Falcons,6,espn
+401520241,2023,2,3,2023-09-16T23:30Z,False,False,True,145,Ole Miss Rebels,48,59,Georgia Tech Yellow Jackets,23,espn
+401520242,2023,2,3,2023-09-16T23:30Z,False,False,True,2509,Purdue Boilermakers,20,183,Syracuse Orange,35,espn
+401525503,2023,2,3,2023-09-16T23:30Z,False,False,True,277,West Virginia Mountaineers,17,221,Pittsburgh Panthers,6,espn
+401520238,2023,2,3,2023-09-17T00:00Z,False,False,True,167,New Mexico Lobos,17,166,New Mexico State Aggies,27,espn
+401524008,2023,2,3,2023-09-17T00:00Z,False,False,True,2483,Oregon Ducks,55,62,Hawai'i Rainbow Warriors,10,espn
+401524010,2023,2,3,2023-09-17T00:00Z,False,False,True,24,Stanford Cardinal,23,16,Sacramento State Hornets,30,espn
+401525501,2023,2,3,2023-09-17T00:00Z,False,False,True,228,Clemson Tigers,48,2226,Florida Atlantic Owls,14,espn
+401525836,2023,2,3,2023-09-17T00:00Z,False,True,True,248,Houston Cougars,13,2628,TCU Horned Frogs,36,espn
+401525840,2023,2,3,2023-09-17T00:00Z,False,False,True,251,Texas Longhorns,31,2751,Wyoming Cowboys,10,espn
+401540226,2023,2,3,2023-09-17T00:00Z,False,False,True,13,Cal Poly Mustangs,41,124179,Lincoln (CA) Oaklanders,20,espn
+401540259,2023,2,3,2023-09-17T00:00Z,False,False,True,149,Montana Grizzlies,17,2222,Ferris State Bulldogs,10,espn
+401541630,2023,2,3,2023-09-17T00:00Z,False,False,True,2000,Abilene Christian Wildcats,20,2916,Incarnate Word Cardinals,27,espn
+401531847,2023,2,3,2023-09-17T00:30Z,False,False,True,326,Texas State Bobcats,77,2296,Jackson State Tigers,34,espn
+401524007,2023,2,3,2023-09-17T02:00Z,False,False,True,38,Colorado Buffaloes,43,36,Colorado State Rams,35,espn
+401540206,2023,2,3,2023-09-17T02:00Z,False,False,True,302,UC Davis Aggies,23,253,Southern Utah Thunderbirds,21,espn
+401524005,2023,2,3,2023-09-17T02:30Z,False,False,True,9,Arizona State Sun Devils,0,278,Fresno State Bulldogs,29,espn
+401525837,2023,2,3,2023-09-17T02:30Z,False,False,True,2440,Nevada Wolf Pack,24,2305,Kansas Jayhawks,31,espn
+401520219,2023,2,3,2023-09-17T03:00Z,False,False,True,12,Arizona Wildcats,31,2638,UTEP Miners,10,espn
+401531849,2023,2,4,2023-09-21T23:30Z,False,True,True,324,Coastal Carolina Chanticleers,17,2247,Georgia State Panthers,30,espn
+401540087,2023,2,4,2023-09-21T23:30Z,False,True,True,2010,Alabama A&M Bulldogs,31,2029,Arkansas-Pine Bluff Golden Lions,24,espn
+401520266,2023,2,4,2023-09-22T23:00Z,False,True,True,2509,Purdue Boilermakers,17,275,Wisconsin Badgers,38,espn
+401540291,2023,2,4,2023-09-22T23:00Z,False,True,True,108,Harvard Crimson,34,225,Brown Bears,31,espn
+401525505,2023,2,4,2023-09-22T23:30Z,False,True,True,258,Virginia Cavaliers,21,152,NC State Wolfpack,24,espn
+401532583,2023,2,4,2023-09-23T02:30Z,False,True,True,21,San Diego State Aztecs,31,68,Boise State Broncos,34,espn
+401532584,2023,2,4,2023-09-23T02:30Z,False,True,True,23,San José State Spartans,20,2005,Air Force Falcons,45,espn
+401520260,2023,2,4,2023-09-23T16:00Z,False,True,True,130,Michigan Wolverines,31,164,Rutgers Scarlet Knights,7,espn
+401520268,2023,2,4,2023-09-23T16:00Z,False,False,True,183,Syracuse Orange,29,349,Army Black Knights,16,espn
+401520270,2023,2,4,2023-09-23T16:00Z,False,True,True,245,Texas A&M Aggies,27,2,Auburn Tigers,10,espn
+401520271,2023,2,4,2023-09-23T16:00Z,False,False,True,2653,Troy Trojans,27,98,Western Kentucky Hilltoppers,24,espn
+401520274,2023,2,4,2023-09-23T16:00Z,False,True,True,238,Vanderbilt Commodores,28,96,Kentucky Wildcats,45,espn
+401525507,2023,2,4,2023-09-23T16:00Z,False,True,True,228,Clemson Tigers,24,52,Florida State Seminoles,31,espn
+401525511,2023,2,4,2023-09-23T16:00Z,False,False,True,276,Marshall Thundering Herd,24,259,Virginia Tech Hokies,17,espn
+401525845,2023,2,4,2023-09-23T16:00Z,False,True,True,2132,Cincinnati Bearcats,6,201,Oklahoma Sooners,20,espn
+401525849,2023,2,4,2023-09-23T16:00Z,False,False,True,2628,TCU Horned Frogs,34,2567,SMU Mustangs,17,espn
+401531338,2023,2,4,2023-09-23T16:00Z,False,False,True,2459,Northern Illinois Huskies,14,202,Tulsa Golden Hurricane,22,espn
+401540029,2023,2,4,2023-09-23T16:00Z,False,True,True,2598,St. Francis (PA) Red Flash,34,2529,Sacred Heart Pioneers,37,espn
+401540307,2023,2,4,2023-09-23T16:00Z,False,True,True,43,Yale Bulldogs,21,172,Cornell Big Red,23,espn
+401540422,2023,2,4,2023-09-23T16:00Z,False,False,True,163,Princeton Tigers,13,2803,Bryant Bulldogs,16,espn
+401540567,2023,2,4,2023-09-23T16:00Z,False,True,True,56,Stetson Hatters,18,2086,Butler Bulldogs,28,espn
+401540058,2023,2,4,2023-09-23T16:30Z,False,False,True,171,Columbia Lions,30,46,Georgetown Hoyas,0,espn
+401540040,2023,2,4,2023-09-23T17:00Z,False,False,True,2230,Fordham Rams,44,284,Stonehill Skyhawks,0,espn
+401540102,2023,2,4,2023-09-23T17:00Z,False,False,True,2287,Illinois State Redbirds,48,2815,Lindenwood Lions,17,espn
+401540455,2023,2,4,2023-09-23T17:00Z,False,True,True,2674,Valparaiso Beacons,30,2368,Marist Red Foxes,36,espn
+401540599,2023,2,4,2023-09-23T17:00Z,False,True,True,231,Furman Paladins,38,2382,Mercer Bears,14,espn
+401532406,2023,2,4,2023-09-23T17:30Z,False,True,True,2649,Toledo Rockets,49,2711,Western Michigan Broncos,31,espn
+401540081,2023,2,4,2023-09-23T17:30Z,False,False,True,159,Dartmouth Big Green,34,2329,Lehigh Mountain Hawks,17,espn
+401540622,2023,2,4,2023-09-23T17:30Z,False,True,True,2678,VMI Keydets,17,2747,Wofford Terriers,14,espn
+401531871,2023,2,4,2023-09-23T18:00Z,False,False,True,2050,Ball State Cardinals,3,290,Georgia Southern Eagles,40,espn
+401540067,2023,2,4,2023-09-23T18:00Z,False,True,True,107,Holy Cross Crusaders,47,2142,Colgate Raiders,7,espn
+401540529,2023,2,4,2023-09-23T18:00Z,False,True,True,2900,St. Thomas-Minnesota Tommies,35,2413,Morehead State Eagles,28,espn
+401540549,2023,2,4,2023-09-23T18:00Z,False,True,True,222,Villanova Wildcats,35,227,Rhode Island Rams,9,espn
+401540472,2023,2,4,2023-09-23T18:30Z,False,False,True,2717,Western Carolina Catamounts,77,2127,Charleston Southern Buccaneers,21,espn
+401539995,2023,2,4,2023-09-23T19:00Z,True,False,True,2428,North Carolina Central Eagles,45,2400,Mississippi Valley State Delta Devils,3,espn
+401540157,2023,2,4,2023-09-23T19:00Z,False,True,True,2755,Grambling Tigers,35,2640,Texas Southern Tigers,23,espn
+401540222,2023,2,4,2023-09-23T19:00Z,False,False,True,2623,Missouri State Bears,59,3101,Utah Tech Trailblazers,14,espn
+401540390,2023,2,4,2023-09-23T19:00Z,False,False,True,2197,Eastern Illinois Panthers,31,2377,McNeese Cowboys,28,espn
+401540499,2023,2,4,2023-09-23T19:00Z,False,False,True,2523,Robert Morris Colonials,46,2355,Virginia Lynchburg Dragons,0,espn
+401540583,2023,2,4,2023-09-23T19:00Z,False,True,True,2535,Samford Bulldogs,24,236,Chattanooga Mocs,47,espn
+401520250,2023,2,4,2023-09-23T19:30Z,False,True,True,333,Alabama Crimson Tide,24,145,Ole Miss Rebels,10,espn
+401520255,2023,2,4,2023-09-23T19:30Z,False,False,True,356,Illinois Fighting Illini,23,2226,Florida Atlantic Owls,17,espn
+401520261,2023,2,4,2023-09-23T19:30Z,False,True,True,127,Michigan State Spartans,9,120,Maryland Terrapins,31,espn
+401520263,2023,2,4,2023-09-23T19:30Z,False,False,True,158,Nebraska Cornhuskers,28,2348,Louisiana Tech Bulldogs,14,espn
+401520272,2023,2,4,2023-09-23T19:30Z,False,False,True,41,UConn Huskies,7,150,Duke Blue Devils,41,espn
+401524015,2023,2,4,2023-09-23T19:30Z,False,True,True,2483,Oregon Ducks,42,38,Colorado Buffaloes,6,espn
+401524017,2023,2,4,2023-09-23T19:30Z,False,True,True,254,Utah Utes,14,26,UCLA Bruins,7,espn
+401525506,2023,2,4,2023-09-23T19:30Z,False,True,True,97,Louisville Cardinals,56,103,Boston College Eagles,28,espn
+401525509,2023,2,4,2023-09-23T19:30Z,False,False,True,218,Temple Owls,7,2390,Miami Hurricanes,41,espn
+401525847,2023,2,4,2023-09-23T19:30Z,False,True,True,2305,Kansas Jayhawks,38,252,BYU Cougars,27,espn
+401525850,2023,2,4,2023-09-23T19:30Z,False,True,True,277,West Virginia Mountaineers,20,2641,Texas Tech Red Raiders,13,espn
+401526835,2023,2,4,2023-09-23T19:30Z,False,False,True,113,Massachusetts Minutemen,31,167,New Mexico Lobos,34,espn
+401531873,2023,2,4,2023-09-23T19:30Z,False,False,True,295,Old Dominion Monarchs,10,2837,Texas A&M-Commerce Lions,9,espn
+401532405,2023,2,4,2023-09-23T19:30Z,False,True,True,189,Bowling Green Falcons,7,195,Ohio Bobcats,38,espn
+401532408,2023,2,4,2023-09-23T19:30Z,False,False,True,193,Miami (OH) RedHawks,62,2169,Delaware State Hornets,20,espn
+401540048,2023,2,4,2023-09-23T19:30Z,False,False,True,2083,Bucknell Bison,21,219,Pennsylvania Quakers,37,espn
+401540073,2023,2,4,2023-09-23T19:30Z,False,False,True,322,Lafayette Leopards,28,2405,Monmouth Hawks,20,espn
+401540489,2023,2,4,2023-09-23T19:30Z,False,True,True,2729,William & Mary Tribe,28,311,Maine Black Bears,3,espn
+401540573,2023,2,4,2023-09-23T19:30Z,False,True,True,2619,Stony Brook Seawolves,19,257,Richmond Spiders,20,espn
+401520269,2023,2,4,2023-09-23T20:00Z,False,False,True,2633,Tennessee Volunteers,45,2636,UTSA Roadrunners,14,espn
+401525846,2023,2,4,2023-09-23T20:00Z,False,True,True,66,Iowa State Cyclones,34,197,Oklahoma State Cowboys,27,espn
+401531423,2023,2,4,2023-09-23T20:00Z,False,True,True,58,South Florida Bulls,42,242,Rice Owls,29,espn
+401539988,2023,2,4,2023-09-23T20:00Z,False,False,True,119,Towson Tigers,14,2450,Norfolk State Spartans,21,espn
+401540045,2023,2,4,2023-09-23T20:00Z,False,True,True,2681,Wagner Seahawks,30,2771,Merrimack Warriors,27,espn
+401540227,2023,2,4,2023-09-23T20:00Z,False,True,True,2502,Portland State Vikings,59,13,Cal Poly Mustangs,21,espn
+401540245,2023,2,4,2023-09-23T20:00Z,False,True,True,70,Idaho Vandals,36,16,Sacramento State Hornets,27,espn
+401540260,2023,2,4,2023-09-23T20:00Z,False,True,True,2464,Northern Arizona Lumberjacks,28,149,Montana Grizzlies,14,espn
+401520257,2023,2,4,2023-09-23T21:00Z,False,False,True,55,Jacksonville State Gamecocks,21,2199,Eastern Michigan Eagles,0,espn
+401531876,2023,2,4,2023-09-23T21:00Z,False,False,True,6,South Alabama Jaguars,30,2117,Central Michigan Chippewas,34,espn
+401540467,2023,2,4,2023-09-23T21:00Z,False,True,True,301,San Diego Toreros,40,2168,Dayton Flyers,25,espn
+401531413,2023,2,4,2023-09-23T22:00Z,False,False,True,151,East Carolina Pirates,44,2241,Gardner-Webb Runnin' Bulldogs,0,espn
+401539980,2023,2,4,2023-09-23T22:00Z,False,False,True,2415,Morgan State Bears,17,399,UAlbany Great Danes,23,espn
+401540000,2023,2,4,2023-09-23T22:00Z,False,False,True,2569,South Carolina State Bulldogs,31,2643,The Citadel Bulldogs,10,espn
+401540117,2023,2,4,2023-09-23T22:00Z,False,True,True,50,Florida A&M Rattlers,23,2011,Alabama State Hornets,10,espn
+401540193,2023,2,4,2023-09-23T22:00Z,False,False,True,2198,Eastern Kentucky Colonels,41,2546,Southeast Missouri State Redhawks,38,espn
+401540252,2023,2,4,2023-09-23T22:00Z,False,True,True,304,Idaho State Bengals,35,2458,Northern Colorado Bears,21,espn
+401540314,2023,2,4,2023-09-23T22:00Z,False,True,True,2097,Campbell Fighting Camels,24,2210,Elon Phoenix,28,espn
+401540324,2023,2,4,2023-09-23T22:00Z,False,True,True,48,Delaware Blue Hens,29,160,New Hampshire Wildcats,25,espn
+401520275,2023,2,4,2023-09-23T22:30Z,False,True,True,2229,Florida International Panthers,6,2335,Liberty Flames,38,espn
+401525508,2023,2,4,2023-09-23T22:30Z,False,True,True,154,Wake Forest Demon Deacons,16,59,Georgia Tech Yellow Jackets,30,espn
+401520251,2023,2,4,2023-09-23T23:00Z,False,False,True,57,Florida Gators,22,2429,Charlotte 49ers,7,espn
+401520254,2023,2,4,2023-09-23T23:00Z,False,False,True,248,Houston Cougars,38,2534,Sam Houston Bearkats,7,espn
+401520258,2023,2,4,2023-09-23T23:00Z,False,True,True,99,LSU Tigers,34,8,Arkansas Razorbacks,31,espn
+401520262,2023,2,4,2023-09-23T23:00Z,False,False,True,2393,Middle Tennessee Blue Raiders,23,36,Colorado State Rams,31,espn
+401524016,2023,2,4,2023-09-23T23:00Z,False,True,True,24,Stanford Cardinal,20,12,Arizona Wildcats,21,espn
+401524019,2023,2,4,2023-09-23T23:00Z,False,True,True,265,Washington State Cougars,38,204,Oregon State Beavers,35,espn
+401531349,2023,2,4,2023-09-23T23:00Z,False,False,True,2655,Tulane Green Wave,36,2447,Nicholls Colonels,7,espn
+401531870,2023,2,4,2023-09-23T23:00Z,False,False,True,2751,Wyoming Cowboys,22,2026,Appalachian State Mountaineers,19,espn
+401531874,2023,2,4,2023-09-23T23:00Z,False,True,True,2032,Arkansas State Red Wolves,44,2572,Southern Miss Golden Eagles,37,espn
+401531877,2023,2,4,2023-09-23T23:00Z,False,False,True,326,Texas State Bobcats,35,2440,Nevada Wolf Pack,24,espn
+401540126,2023,2,4,2023-09-23T23:00Z,False,True,True,2016,Alcorn State Braves,20,2504,Prairie View A&M Panthers,23,espn
+401540142,2023,2,4,2023-09-23T23:00Z,False,True,True,2296,Jackson State Tigers,22,2065,Bethune-Cookman Wildcats,16,espn
+401540175,2023,2,4,2023-09-23T23:00Z,False,True,True,2617,Stephen F. Austin Lumberjacks,20,2046,Austin Peay Governors,22,espn
+401540185,2023,2,4,2023-09-23T23:00Z,False,True,True,2110,Central Arkansas Bears,52,2000,Abilene Christian Wildcats,17,espn
+401540203,2023,2,4,2023-09-23T23:00Z,False,False,True,2453,North Alabama Lions,21,2630,UT Martin Skyhawks,37,espn
+401540214,2023,2,4,2023-09-23T23:00Z,False,False,True,2627,Tarleton State Texans,27,2586,Southwest Baptist Bearcats,13,espn
+401540356,2023,2,4,2023-09-23T23:00Z,False,True,True,2545,SE Louisiana Lions,19,2277,Houston Christian Huskies,34,espn
+401540376,2023,2,4,2023-09-23T23:00Z,False,False,True,2320,Lamar Cardinals,38,124179,Lincoln (CA) Oaklanders,0,espn
+401540399,2023,2,4,2023-09-23T23:00Z,False,False,True,2166,Davidson Wildcats,84,111610,St. Andrews Knights,6,espn
+401540535,2023,2,4,2023-09-23T23:00Z,False,False,True,2635,Tennessee Tech Golden Eagles,17,338,Kennesaw State Owls,7,espn
+401544201,2023,2,4,2023-09-23T23:00Z,False,False,True,2916,Incarnate Word Cardinals,63,123086,North American University Stallions,3,espn
+401520252,2023,2,4,2023-09-23T23:30Z,False,False,True,61,Georgia Bulldogs,49,5,UAB Blazers,21,espn
+401520256,2023,2,4,2023-09-23T23:30Z,False,False,True,84,Indiana Hoosiers,29,2006,Akron Zips,27,espn
+401520259,2023,2,4,2023-09-23T23:30Z,True,False,True,142,Missouri Tigers,34,235,Memphis Tigers,27,espn
+401520264,2023,2,4,2023-09-23T23:30Z,False,True,True,77,Northwestern Wildcats,37,135,Minnesota Golden Gophers,34,espn
+401520265,2023,2,4,2023-09-23T23:30Z,False,True,True,213,Penn State Nittany Lions,31,2294,Iowa Hawkeyes,0,espn
+401520267,2023,2,4,2023-09-23T23:30Z,False,True,True,2579,South Carolina Gamecocks,37,344,Mississippi State Bulldogs,30,espn
+401521330,2023,2,4,2023-09-23T23:30Z,False,False,True,87,Notre Dame Fighting Irish,14,194,Ohio State Buckeyes,17,espn
+401525844,2023,2,4,2023-09-23T23:30Z,False,True,True,239,Baylor Bears,6,251,Texas Longhorns,38,espn
+401531875,2023,2,4,2023-09-23T23:30Z,False,False,True,309,Louisiana Ragin' Cajuns,45,2084,Buffalo Bulls,38,espn
+401525510,2023,2,4,2023-09-24T00:00Z,False,True,True,221,Pittsburgh Panthers,24,153,North Carolina Tar Heels,41,espn
+401525848,2023,2,4,2023-09-24T00:00Z,False,True,True,2306,Kansas State Wildcats,44,2116,UCF Knights,31,espn
+401531872,2023,2,4,2023-09-24T00:00Z,False,False,True,328,Utah State Aggies,38,256,James Madison Dukes,45,espn
+401540207,2023,2,4,2023-09-24T00:00Z,False,False,True,253,Southern Utah Thunderbirds,37,2710,Western Illinois Leathernecks,17,espn
+401540268,2023,2,4,2023-09-24T00:00Z,False,True,True,2692,Weber State Wildcats,0,147,Montana State Bobcats,40,espn
+401520273,2023,2,4,2023-09-24T01:00Z,False,False,True,2638,UTEP Miners,28,2439,UNLV Rebels,45,espn
+401540237,2023,2,4,2023-09-24T02:00Z,False,True,True,302,UC Davis Aggies,24,331,Eastern Washington Eagles,27,espn
+401524018,2023,2,4,2023-09-24T02:30Z,False,True,True,264,Washington Huskies,59,25,California Golden Bears,32,espn
+401532407,2023,2,4,2023-09-24T02:30Z,False,False,True,278,Fresno State Bulldogs,53,2309,Kent State Golden Flashes,10,espn
+401524014,2023,2,4,2023-09-24T02:45Z,False,True,True,9,Arizona State Sun Devils,28,30,USC Trojans,42,espn
+401520253,2023,2,4,2023-09-24T03:59Z,False,False,True,62,Hawai'i Rainbow Warriors,20,166,New Mexico State Aggies,17,espn
+401520277,2023,2,5,2023-09-28T23:30Z,False,True,True,98,Western Kentucky Hilltoppers,31,2393,Middle Tennessee Blue Raiders,10,espn
+401531339,2023,2,5,2023-09-28T23:30Z,False,True,True,202,Tulsa Golden Hurricane,48,218,Temple Owls,26,espn
+401520276,2023,2,5,2023-09-29T00:00Z,False,True,True,2534,Sam Houston Bearkats,28,55,Jacksonville State Gamecocks,35,espn
+401525512,2023,2,5,2023-09-29T23:00Z,False,True,True,152,NC State Wolfpack,10,97,Louisville Cardinals,13,espn
+401541632,2023,2,5,2023-09-29T23:00Z,False,True,True,163,Princeton Tigers,10,171,Columbia Lions,7,espn
+401520278,2023,2,5,2023-09-30T01:00Z,False,True,True,2638,UTEP Miners,10,2348,Louisiana Tech Bulldogs,24,espn
+401524020,2023,2,5,2023-09-30T01:00Z,False,True,True,204,Oregon State Beavers,21,254,Utah Utes,7,espn
+401525851,2023,2,5,2023-09-30T02:15Z,False,True,True,252,BYU Cougars,35,2132,Cincinnati Bearcats,27,espn
+401520279,2023,2,5,2023-09-30T16:00Z,True,True,True,8,Arkansas Razorbacks,22,245,Texas A&M Aggies,34,espn
+401520282,2023,2,5,2023-09-30T16:00Z,False,True,True,96,Kentucky Wildcats,33,57,Florida Gators,14,espn
+401520284,2023,2,5,2023-09-30T16:00Z,False,False,True,135,Minnesota Golden Gophers,35,309,Louisiana Ragin' Cajuns,24,espn
+401520287,2023,2,5,2023-09-30T16:00Z,False,True,True,77,Northwestern Wildcats,13,213,Penn State Nittany Lions,41,espn
+401520292,2023,2,5,2023-09-30T16:00Z,False,False,True,41,UConn Huskies,33,328,Utah State Aggies,34,espn
+401524023,2023,2,5,2023-09-30T16:00Z,False,True,True,38,Colorado Buffaloes,41,30,USC Trojans,48,espn
+401525514,2023,2,5,2023-09-30T16:00Z,False,True,True,183,Syracuse Orange,14,228,Clemson Tigers,31,espn
+401531370,2023,2,5,2023-09-30T16:00Z,False,True,True,2655,Tulane Green Wave,35,5,UAB Blazers,23,espn
+401531880,2023,2,5,2023-09-30T16:00Z,False,True,True,256,James Madison Dukes,31,6,South Alabama Jaguars,23,espn
+401532412,2023,2,5,2023-09-30T16:00Z,False,True,True,2006,Akron Zips,10,2084,Buffalo Bulls,13,espn
+401534852,2023,2,5,2023-09-30T16:00Z,False,False,True,2523,Robert Morris Colonials,10,47,Howard Bison,35,espn
+401539981,2023,2,5,2023-09-30T16:00Z,False,False,True,43,Yale Bulldogs,45,2415,Morgan State Bears,3,espn
+401540005,2023,2,5,2023-09-30T16:00Z,False,False,True,225,Brown Bears,42,2115,Central Connecticut Blue Devils,20,espn
+401540013,2023,2,5,2023-09-30T16:00Z,False,True,True,2341,Long Island University Sharks,28,2184,Duquesne Dukes,31,espn
+401540400,2023,2,5,2023-09-30T16:00Z,False,True,True,2166,Davidson Wildcats,55,301,San Diego Toreros,33,espn
+401539972,2023,2,5,2023-09-30T17:00Z,False,False,True,2169,Delaware State Hornets,48,2355,Virginia Lynchburg Dragons,10,espn
+401540030,2023,2,5,2023-09-30T17:00Z,False,True,True,2529,Sacred Heart Pioneers,7,2771,Merrimack Warriors,17,espn
+401540035,2023,2,5,2023-09-30T17:00Z,False,True,True,284,Stonehill Skyhawks,10,2598,St. Francis (PA) Red Flash,15,espn
+401540082,2023,2,5,2023-09-30T17:00Z,False,False,True,2405,Monmouth Hawks,49,2329,Lehigh Mountain Hawks,7,espn
+401540335,2023,2,5,2023-09-30T17:00Z,False,True,True,219,Pennsylvania Quakers,20,159,Dartmouth Big Green,23,espn
+401540423,2023,2,5,2023-09-30T17:00Z,False,False,True,227,Rhode Island Rams,49,2803,Bryant Bulldogs,26,espn
+401540468,2023,2,5,2023-09-30T17:00Z,False,True,True,2168,Dayton Flyers,14,2900,St. Thomas-Minnesota Tommies,20,espn
+401540522,2023,2,5,2023-09-30T17:00Z,False,True,True,2368,Marist Red Foxes,34,56,Stetson Hatters,24,espn
+401540555,2023,2,5,2023-09-30T17:00Z,False,True,True,2086,Butler Bulldogs,27,2506,Presbyterian Blue Hose,17,espn
+401540591,2023,2,5,2023-09-30T17:00Z,False,True,True,2535,Samford Bulldogs,42,2193,East Tennessee State Buccaneers,28,espn
+401532410,2023,2,5,2023-09-30T17:30Z,False,True,True,2117,Central Michigan Chippewas,26,2199,Eastern Michigan Eagles,23,espn
+401525513,2023,2,5,2023-09-30T18:00Z,False,True,True,103,Boston College Eagles,27,258,Virginia Cavaliers,24,espn
+401539989,2023,2,5,2023-09-30T18:00Z,False,False,True,2450,Norfolk State Spartans,26,2448,North Carolina A&T Aggies,28,espn
+401540059,2023,2,5,2023-09-30T18:00Z,False,True,True,46,Georgetown Hoyas,28,2230,Fordham Rams,24,espn
+401540176,2023,2,5,2023-09-30T18:00Z,False,False,True,2815,Lindenwood Lions,10,2046,Austin Peay Governors,52,espn
+401540308,2023,2,5,2023-09-30T18:00Z,False,False,True,172,Cornell Big Red,25,2142,Colgate Raiders,35,espn
+401540384,2023,2,5,2023-09-30T18:00Z,False,True,True,2449,North Dakota State Bison,19,233,South Dakota Coyotes,24,espn
+401540407,2023,2,5,2023-09-30T18:00Z,False,True,True,2460,Northern Iowa Panthers,44,2754,Youngstown State Penguins,41,espn
+401540412,2023,2,5,2023-09-30T18:00Z,False,True,True,2210,Elon Phoenix,14,2729,William & Mary Tribe,6,espn
+401540417,2023,2,5,2023-09-30T18:00Z,False,True,True,257,Richmond Spiders,14,2261,Hampton Pirates,31,espn
+401540456,2023,2,5,2023-09-30T18:00Z,False,False,True,2674,Valparaiso Beacons,16,2587,Southwest Minnesota State Mustangs,15,espn
+401540514,2023,2,5,2023-09-30T18:00Z,False,True,True,2413,Morehead State Eagles,9,2181,Drake Bulldogs,16,espn
+401540618,2023,2,5,2023-09-30T18:00Z,False,True,True,2643,The Citadel Bulldogs,14,2717,Western Carolina Catamounts,49,espn
+401532413,2023,2,5,2023-09-30T18:30Z,False,True,True,2309,Kent State Golden Flashes,3,193,Miami (OH) RedHawks,23,espn
+401524022,2023,2,5,2023-09-30T19:00Z,False,True,True,25,California Golden Bears,24,9,Arizona State Sun Devils,21,espn
+401540088,2023,2,5,2023-09-30T19:00Z,False,False,True,2010,Alabama A&M Bulldogs,58,2657,Tuskegee Golden Tigers,3,espn
+401540172,2023,2,5,2023-09-30T19:00Z,False,False,True,2640,Texas Southern Tigers,52,124179,Lincoln (CA) Oaklanders,7,espn
+401540280,2023,2,5,2023-09-30T19:00Z,False,True,True,2458,Northern Colorado Bears,21,2692,Weber State Wildcats,28,espn
+401540370,2023,2,5,2023-09-30T19:00Z,False,True,True,2571,South Dakota State Jackrabbits,42,155,North Dakota Fighting Hawks,21,espn
+401540509,2023,2,5,2023-09-30T19:00Z,False,True,True,160,New Hampshire Wildcats,51,119,Towson Tigers,54,espn
+401520280,2023,2,5,2023-09-30T19:30Z,False,True,True,2,Auburn Tigers,20,61,Georgia Bulldogs,27,espn
+401520283,2023,2,5,2023-09-30T19:30Z,False,True,True,120,Maryland Terrapins,44,84,Indiana Hoosiers,17,espn
+401520286,2023,2,5,2023-09-30T19:30Z,False,True,True,158,Nebraska Cornhuskers,7,130,Michigan Wolverines,45,espn
+401520289,2023,2,5,2023-09-30T19:30Z,False,True,True,2509,Purdue Boilermakers,44,356,Illinois Fighting Illini,19,espn
+401520290,2023,2,5,2023-09-30T19:30Z,False,False,True,164,Rutgers Scarlet Knights,52,2681,Wagner Seahawks,3,espn
+401525515,2023,2,5,2023-09-30T19:30Z,False,False,True,59,Georgia Tech Yellow Jackets,27,189,Bowling Green Falcons,38,espn
+401525854,2023,2,5,2023-09-30T19:30Z,False,True,True,251,Texas Longhorns,40,2305,Kansas Jayhawks,14,espn
+401525855,2023,2,5,2023-09-30T19:30Z,False,True,True,2641,Texas Tech Red Raiders,49,248,Houston Cougars,28,espn
+401525856,2023,2,5,2023-09-30T19:30Z,False,True,True,2116,UCF Knights,35,239,Baylor Bears,36,espn
+401526836,2023,2,5,2023-09-30T19:30Z,False,False,True,113,Massachusetts Minutemen,28,2032,Arkansas State Red Wolves,52,espn
+401531424,2023,2,5,2023-09-30T19:30Z,False,True,True,2426,Navy Midshipmen,30,58,South Florida Bulls,44,espn
+401531881,2023,2,5,2023-09-30T19:30Z,False,True,True,276,Marshall Thundering Herd,41,295,Old Dominion Monarchs,35,espn
+401532409,2023,2,5,2023-09-30T19:30Z,False,True,True,2711,Western Michigan Broncos,42,2050,Ball State Cardinals,24,espn
+401532411,2023,2,5,2023-09-30T19:30Z,False,True,True,2649,Toledo Rockets,35,2459,Northern Illinois Huskies,33,espn
+401540049,2023,2,5,2023-09-30T19:30Z,False,True,True,322,Lafayette Leopards,56,2083,Bucknell Bison,22,espn
+401540490,2023,2,5,2023-09-30T19:30Z,False,True,True,311,Maine Black Bears,56,2619,Stony Brook Seawolves,28,espn
+401540606,2023,2,5,2023-09-30T19:30Z,False,True,True,399,UAlbany Great Danes,31,222,Villanova Wildcats,10,espn
+401520293,2023,2,5,2023-09-30T20:00Z,False,True,True,238,Vanderbilt Commodores,21,142,Missouri Tigers,38,espn
+401531429,2023,2,5,2023-09-30T20:00Z,False,False,True,235,Memphis Tigers,35,68,Boise State Broncos,32,espn
+401532586,2023,2,5,2023-09-30T20:00Z,False,True,True,2439,UNLV Rebels,44,62,Hawai'i Rainbow Warriors,20,espn
+401532588,2023,2,5,2023-09-30T20:00Z,False,True,True,2751,Wyoming Cowboys,35,167,New Mexico Lobos,26,espn
+401539996,2023,2,5,2023-09-30T20:00Z,False,False,True,2428,North Carolina Central Eagles,49,2097,Campbell Fighting Camels,48,espn
+401540215,2023,2,5,2023-09-30T20:00Z,False,False,True,2545,SE Louisiana Lions,13,2627,Tarleton State Texans,14,espn
+401540238,2023,2,5,2023-09-30T20:00Z,False,True,True,331,Eastern Washington Eagles,36,70,Idaho Vandals,44,espn
+401540253,2023,2,5,2023-09-30T20:00Z,False,True,True,149,Montana Grizzlies,28,304,Idaho State Bengals,20,espn
+401540269,2023,2,5,2023-09-30T20:00Z,False,True,True,147,Montana State Bobcats,38,2502,Portland State Vikings,22,espn
+401540611,2023,2,5,2023-09-30T20:00Z,False,True,True,2382,Mercer Bears,38,2678,VMI Keydets,3,espn
+401540068,2023,2,5,2023-09-30T21:00Z,True,False,True,107,Holy Cross Crusaders,28,108,Harvard Crimson,38,espn
+401540135,2023,2,5,2023-09-30T21:00Z,False,True,True,2029,Arkansas-Pine Bluff Golden Lions,0,2582,Southern Jaguars,27,espn
+401540347,2023,2,5,2023-09-30T21:00Z,False,True,True,79,Southern Illinois Salukis,33,2623,Missouri State Bears,20,espn
+401520288,2023,2,5,2023-09-30T22:00Z,False,True,True,145,Ole Miss Rebels,55,99,LSU Tigers,49,espn
+401540118,2023,2,5,2023-09-30T22:00Z,False,True,True,2011,Alabama State Hornets,20,2016,Alcorn State Braves,23,espn
+401540473,2023,2,5,2023-09-30T22:00Z,False,False,True,2127,Charleston Southern Buccaneers,13,338,Kennesaw State Owls,10,espn
+401540584,2023,2,5,2023-09-30T22:00Z,False,True,True,2747,Wofford Terriers,13,236,Chattanooga Mocs,23,espn
+401524024,2023,2,5,2023-09-30T22:30Z,False,True,True,24,Stanford Cardinal,6,2483,Oregon Ducks,42,espn
+401525852,2023,2,5,2023-09-30T23:00Z,False,True,True,201,Oklahoma Sooners,50,66,Iowa State Cyclones,20,espn
+401531414,2023,2,5,2023-09-30T23:00Z,False,True,True,242,Rice Owls,24,151,East Carolina Pirates,17,espn
+401531436,2023,2,5,2023-09-30T23:00Z,False,False,True,249,North Texas Mean Green,45,2000,Abilene Christian Wildcats,31,espn
+401531878,2023,2,5,2023-09-30T23:00Z,False,True,True,290,Georgia Southern Eagles,38,324,Coastal Carolina Chanticleers,28,espn
+401531879,2023,2,5,2023-09-30T23:00Z,False,True,True,2247,Georgia State Panthers,7,2653,Troy Trojans,28,espn
+401531883,2023,2,5,2023-09-30T23:00Z,False,True,True,2572,Southern Miss Golden Eagles,36,326,Texas State Bobcats,50,espn
+401532585,2023,2,5,2023-09-30T23:00Z,False,False,True,36,Colorado State Rams,41,3101,Utah Tech Trailblazers,20,espn
+401540150,2023,2,5,2023-09-30T23:00Z,False,True,True,2400,Mississippi Valley State Delta Devils,7,50,Florida A&M Rattlers,31,espn
+401540158,2023,2,5,2023-09-30T23:00Z,True,True,True,2755,Grambling Tigers,35,2504,Prairie View A&M Panthers,20,espn
+401540194,2023,2,5,2023-09-30T23:00Z,False,True,True,2453,North Alabama Lions,22,2198,Eastern Kentucky Colonels,32,espn
+401540300,2023,2,5,2023-09-30T23:00Z,False,True,True,93,Murray State Racers,30,282,Indiana State Sycamores,28,espn
+401540357,2023,2,5,2023-09-30T23:00Z,False,True,True,2277,Houston Christian Huskies,19,2320,Lamar Cardinals,21,espn
+401540430,2023,2,5,2023-09-30T23:00Z,False,False,True,2466,Northwestern State Demons,10,2197,Eastern Illinois Panthers,19,espn
+401540438,2023,2,5,2023-09-30T23:00Z,False,False,True,2617,Stephen F. Austin Lumberjacks,56,2837,Texas A&M-Commerce Lions,27,espn
+401540542,2023,2,5,2023-09-30T23:00Z,False,True,True,2630,UT Martin Skyhawks,20,2634,Tennessee State Tigers,10,espn
+401520281,2023,2,5,2023-09-30T23:30Z,False,True,True,2294,Iowa Hawkeyes,26,127,Michigan State Spartans,16,espn
+401520291,2023,2,5,2023-09-30T23:30Z,False,True,True,2633,Tennessee Volunteers,41,2579,South Carolina Gamecocks,20,espn
+401525438,2023,2,5,2023-09-30T23:30Z,False,False,True,150,Duke Blue Devils,14,87,Notre Dame Fighting Irish,21,espn
+401531404,2023,2,5,2023-09-30T23:30Z,False,True,True,2567,SMU Mustangs,34,2429,Charlotte 49ers,16,espn
+401525516,2023,2,5,2023-10-01T00:00Z,False,True,True,259,Virginia Tech Hokies,38,221,Pittsburgh Panthers,21,espn
+401525853,2023,2,5,2023-10-01T00:00Z,False,True,True,2628,TCU Horned Frogs,21,277,West Virginia Mountaineers,24,espn
+401531882,2023,2,5,2023-10-01T00:00Z,False,True,True,2433,UL Monroe Warhawks,40,2026,Appalachian State Mountaineers,41,espn
+401532589,2023,2,5,2023-10-01T00:00Z,False,True,True,2005,Air Force Falcons,49,21,San Diego State Aztecs,10,espn
+401540186,2023,2,5,2023-10-01T00:00Z,False,True,True,253,Southern Utah Thunderbirds,27,2110,Central Arkansas Bears,29,espn
+401540228,2023,2,5,2023-10-01T00:00Z,False,True,True,13,Cal Poly Mustangs,13,302,UC Davis Aggies,31,espn
+401540391,2023,2,5,2023-10-01T00:00Z,False,True,True,2377,McNeese Cowboys,10,2447,Nicholls Colonels,31,espn
+401520285,2023,2,5,2023-10-01T01:00Z,False,True,True,344,Mississippi State Bulldogs,17,333,Alabama Crimson Tide,40,espn
+401540273,2023,2,5,2023-10-01T01:00Z,False,True,True,16,Sacramento State Hornets,31,2464,Northern Arizona Lumberjacks,30,espn
+401524021,2023,2,5,2023-10-01T02:00Z,False,True,True,12,Arizona Wildcats,24,264,Washington Huskies,31,espn
+401532587,2023,2,5,2023-10-01T02:30Z,False,True,True,278,Fresno State Bulldogs,27,2440,Nevada Wolf Pack,9,espn
+401520294,2023,2,6,2023-10-05T00:00Z,False,True,True,2393,Middle Tennessee Blue Raiders,30,55,Jacksonville State Gamecocks,45,espn
+401520297,2023,2,6,2023-10-05T01:00Z,False,True,True,166,New Mexico State Aggies,34,2229,Florida International Panthers,17,espn
+401520296,2023,2,6,2023-10-05T23:00Z,False,True,True,2335,Liberty Flames,21,2534,Sam Houston Bearkats,16,espn
+401520295,2023,2,6,2023-10-06T00:00Z,False,True,True,2348,Louisiana Tech Bulldogs,28,98,Western Kentucky Hilltoppers,35,espn
+401540309,2023,2,6,2023-10-06T23:00Z,False,True,True,108,Harvard Crimson,41,172,Cornell Big Red,23,espn
+401525857,2023,2,6,2023-10-06T23:30Z,False,True,True,197,Oklahoma State Cowboys,29,2306,Kansas State Wildcats,21,espn
+401520301,2023,2,6,2023-10-07T00:00Z,False,True,True,356,Illinois Fighting Illini,7,158,Nebraska Cornhuskers,20,espn
+401520298,2023,2,6,2023-10-07T16:00Z,False,False,True,349,Army Black Knights,24,103,Boston College Eagles,27,espn
+401520304,2023,2,6,2023-10-07T16:00Z,False,False,True,344,Mississippi State Bulldogs,41,2711,Western Michigan Broncos,28,espn
+401520305,2023,2,6,2023-10-07T16:00Z,False,True,True,142,Missouri Tigers,39,99,LSU Tigers,49,espn
+401520307,2023,2,6,2023-10-07T16:00Z,False,True,True,194,Ohio State Buckeyes,37,120,Maryland Terrapins,17,espn
+401520311,2023,2,6,2023-10-07T16:00Z,False,True,True,275,Wisconsin Badgers,24,164,Rutgers Scarlet Knights,13,espn
+401525522,2023,2,6,2023-10-07T16:00Z,False,False,True,258,Virginia Cavaliers,27,2729,William & Mary Tribe,13,espn
+401525861,2023,2,6,2023-10-07T16:00Z,True,True,True,251,Texas Longhorns,30,201,Oklahoma Sooners,34,espn
+401526837,2023,2,6,2023-10-07T16:00Z,False,False,True,113,Massachusetts Minutemen,24,2649,Toledo Rockets,41,espn
+401540021,2023,2,6,2023-10-07T16:00Z,False,True,True,2341,Long Island University Sharks,23,2529,Sacred Heart Pioneers,13,espn
+401540292,2023,2,6,2023-10-07T16:00Z,False,False,True,225,Brown Bears,30,227,Rhode Island Rams,34,espn
+401540523,2023,2,6,2023-10-07T16:30Z,False,False,True,171,Columbia Lions,16,2368,Marist Red Foxes,0,espn
+401539973,2023,2,6,2023-10-07T17:00Z,False,False,True,2115,Central Connecticut Blue Devils,51,2169,Delaware State Hornets,44,espn
+401539982,2023,2,6,2023-10-07T17:00Z,False,False,False,2415,Morgan State Bears,,2619,Stony Brook Seawolves,,espn
+401540041,2023,2,6,2023-10-07T17:00Z,False,True,True,2771,Merrimack Warriors,45,284,Stonehill Skyhawks,34,espn
+401540050,2023,2,6,2023-10-07T17:00Z,False,True,True,2083,Bucknell Bison,27,107,Holy Cross Crusaders,55,espn
+401540060,2023,2,6,2023-10-07T17:00Z,False,False,True,219,Pennsylvania Quakers,42,46,Georgetown Hoyas,39,espn
+401540074,2023,2,6,2023-10-07T17:00Z,False,False,True,163,Princeton Tigers,9,322,Lafayette Leopards,12,espn
+401540083,2023,2,6,2023-10-07T17:00Z,False,True,True,2230,Fordham Rams,38,2329,Lehigh Mountain Hawks,35,espn
+401540469,2023,2,6,2023-10-07T17:00Z,False,True,True,2413,Morehead State Eagles,31,2168,Dayton Flyers,7,espn
+401540556,2023,2,6,2023-10-07T17:00Z,False,True,True,2506,Presbyterian Blue Hose,24,56,Stetson Hatters,28,espn
+401540563,2023,2,6,2023-10-07T17:00Z,False,True,True,2900,St. Thomas-Minnesota Tommies,17,2086,Butler Bulldogs,10,espn
+401540336,2023,2,6,2023-10-07T17:30Z,False,True,True,159,Dartmouth Big Green,24,43,Yale Bulldogs,31,espn
+401540627,2023,2,6,2023-10-07T17:30Z,False,True,True,2747,Wofford Terriers,10,2535,Samford Bulldogs,31,espn
+401525521,2023,2,6,2023-10-07T18:00Z,False,False,True,152,NC State Wolfpack,48,276,Marshall Thundering Herd,41,espn
+401531389,2023,2,6,2023-10-07T18:00Z,False,True,True,218,Temple Owls,34,2636,UTSA Roadrunners,49,espn
+401532415,2023,2,6,2023-10-07T18:00Z,False,True,True,2084,Buffalo Bulls,37,2117,Central Michigan Chippewas,13,espn
+401539997,2023,2,6,2023-10-07T18:00Z,False,False,True,2210,Elon Phoenix,23,2428,North Carolina Central Eagles,34,espn
+401540001,2023,2,6,2023-10-07T18:00Z,False,False,True,2569,South Carolina State Bulldogs,56,2355,Virginia Lynchburg Dragons,6,espn
+401540315,2023,2,6,2023-10-07T18:00Z,False,True,True,2261,Hampton Pirates,27,2097,Campbell Fighting Camels,30,espn
+401540371,2023,2,6,2023-10-07T18:00Z,False,True,True,155,North Dakota Fighting Hawks,49,2710,Western Illinois Leathernecks,10,espn
+401540457,2023,2,6,2023-10-07T18:00Z,False,True,True,2181,Drake Bulldogs,20,2674,Valparaiso Beacons,14,espn
+401540495,2023,2,6,2023-10-07T18:00Z,False,True,True,2815,Lindenwood Lions,23,2635,Tennessee Tech Golden Eagles,0,espn
+401540600,2023,2,6,2023-10-07T18:00Z,False,True,True,231,Furman Paladins,28,2643,The Citadel Bulldogs,14,espn
+401520306,2023,2,6,2023-10-07T19:00Z,False,False,True,77,Northwestern Wildcats,23,47,Howard Bison,20,espn
+401524028,2023,2,6,2023-10-07T19:00Z,False,True,True,26,UCLA Bruins,25,265,Washington State Cougars,17,espn
+401540014,2023,2,6,2023-10-07T19:00Z,False,False,True,48,Delaware Blue Hens,43,2184,Duquesne Dukes,17,espn
+401540348,2023,2,6,2023-10-07T19:00Z,False,True,True,2623,Missouri State Bears,10,2449,North Dakota State Bison,38,espn
+401540364,2023,2,6,2023-10-07T19:00Z,False,True,True,233,South Dakota Coyotes,38,93,Murray State Racers,7,espn
+401540479,2023,2,6,2023-10-07T19:00Z,False,True,True,2197,Eastern Illinois Panthers,27,2630,UT Martin Skyhawks,28,espn
+401540608,2023,2,6,2023-10-07T19:00Z,False,False,True,338,Kennesaw State Owls,20,2634,Tennessee State Tigers,27,espn
+401540119,2023,2,6,2023-10-07T19:05Z,False,True,True,2011,Alabama State Hornets,19,2065,Bethune-Cookman Wildcats,14,espn
+401520302,2023,2,6,2023-10-07T19:30Z,False,True,True,2294,Iowa Hawkeyes,20,2509,Purdue Boilermakers,14,espn
+401520310,2023,2,6,2023-10-07T19:30Z,False,True,True,245,Texas A&M Aggies,20,333,Alabama Crimson Tide,26,espn
+401525517,2023,2,6,2023-10-07T19:30Z,False,True,True,228,Clemson Tigers,17,154,Wake Forest Demon Deacons,12,espn
+401525518,2023,2,6,2023-10-07T19:30Z,False,True,True,52,Florida State Seminoles,39,259,Virginia Tech Hokies,17,espn
+401525520,2023,2,6,2023-10-07T19:30Z,False,True,True,153,North Carolina Tar Heels,40,183,Syracuse Orange,7,espn
+401531433,2023,2,6,2023-10-07T19:30Z,False,True,True,2426,Navy Midshipmen,27,249,North Texas Mean Green,24,espn
+401531884,2023,2,6,2023-10-07T19:30Z,False,True,True,309,Louisiana Ragin' Cajuns,34,326,Texas State Bobcats,30,espn
+401532414,2023,2,6,2023-10-07T19:30Z,False,True,True,2199,Eastern Michigan Eagles,24,2050,Ball State Cardinals,10,espn
+401532416,2023,2,6,2023-10-07T19:30Z,False,True,True,193,Miami (OH) RedHawks,27,189,Bowling Green Falcons,0,espn
+401532417,2023,2,6,2023-10-07T19:30Z,False,True,True,195,Ohio Bobcats,42,2309,Kent State Golden Flashes,17,espn
+401532418,2023,2,6,2023-10-07T19:30Z,False,True,True,2006,Akron Zips,14,2459,Northern Illinois Huskies,55,espn
+401540127,2023,2,6,2023-10-07T19:30Z,False,True,True,2016,Alcorn State Braves,25,2755,Grambling Tigers,24,espn
+401540491,2023,2,6,2023-10-07T19:30Z,False,True,True,257,Richmond Spiders,42,311,Maine Black Bears,31,espn
+401540592,2023,2,6,2023-10-07T19:30Z,False,True,True,2193,East Tennessee State Buccaneers,6,2382,Mercer Bears,24,espn
+401520299,2023,2,6,2023-10-07T20:00Z,False,True,True,57,Florida Gators,38,238,Vanderbilt Commodores,14,espn
+401525860,2023,2,6,2023-10-07T20:00Z,False,True,True,2305,Kansas Jayhawks,51,2116,UCF Knights,22,espn
+401531380,2023,2,6,2023-10-07T20:00Z,False,True,True,5,UAB Blazers,56,58,South Florida Bulls,35,espn
+401531887,2023,2,6,2023-10-07T20:00Z,False,True,True,2653,Troy Trojans,37,2032,Arkansas State Red Wolves,3,espn
+401540089,2023,2,6,2023-10-07T20:00Z,True,True,True,2010,Alabama A&M Bulldogs,30,2296,Jackson State Tigers,45,espn
+401540358,2023,2,6,2023-10-07T20:00Z,False,True,True,2447,Nicholls Colonels,38,2277,Houston Christian Huskies,7,espn
+401540377,2023,2,6,2023-10-07T20:00Z,False,True,True,2320,Lamar Cardinals,27,2466,Northwestern State Demons,13,espn
+401540485,2023,2,6,2023-10-07T20:00Z,False,True,True,2241,Gardner-Webb Runnin' Bulldogs,31,2523,Robert Morris Colonials,16,espn
+401540544,2023,2,6,2023-10-07T20:00Z,False,True,True,2448,North Carolina A&T Aggies,14,222,Villanova Wildcats,37,espn
+401540578,2023,2,6,2023-10-07T20:00Z,False,True,True,119,Towson Tigers,17,399,UAlbany Great Danes,24,espn
+401540585,2023,2,6,2023-10-07T20:00Z,False,True,True,236,Chattanooga Mocs,50,2717,Western Carolina Catamounts,52,espn
+401520309,2023,2,6,2023-10-07T21:00Z,False,False,True,242,Rice Owls,31,41,UConn Huskies,38,espn
+401540187,2023,2,6,2023-10-07T21:00Z,False,False,True,2110,Central Arkansas Bears,38,2546,Southeast Missouri State Redhawks,33,espn
+401540435,2023,2,6,2023-10-07T21:00Z,False,True,True,2916,Incarnate Word Cardinals,33,2545,SE Louisiana Lions,26,espn
+401531340,2023,2,6,2023-10-07T22:00Z,False,True,True,2226,Florida Atlantic Owls,20,202,Tulsa Golden Hurricane,17,espn
+401540447,2023,2,6,2023-10-07T22:00Z,False,True,True,2754,Youngstown State Penguins,31,79,Southern Illinois Salukis,3,espn
+401524026,2023,2,6,2023-10-07T22:30Z,False,True,True,9,Arizona State Sun Devils,24,38,Colorado Buffaloes,27,espn
+401520300,2023,2,6,2023-10-07T23:00Z,False,True,True,61,Georgia Bulldogs,51,96,Kentucky Wildcats,13,espn
+401531885,2023,2,6,2023-10-07T23:00Z,False,True,True,2433,UL Monroe Warhawks,7,6,South Alabama Jaguars,55,espn
+401531886,2023,2,6,2023-10-07T23:00Z,False,True,True,2572,Southern Miss Golden Eagles,13,295,Old Dominion Monarchs,17,espn
+401540103,2023,2,6,2023-10-07T23:00Z,False,True,True,2287,Illinois State Redbirds,21,2571,South Dakota State Jackrabbits,40,espn
+401540151,2023,2,6,2023-10-07T23:00Z,False,True,True,2582,Southern Jaguars,19,50,Florida A&M Rattlers,26,espn
+401540165,2023,2,6,2023-10-07T23:00Z,False,True,True,2504,Prairie View A&M Panthers,31,2400,Mississippi Valley State Delta Devils,12,espn
+401540208,2023,2,6,2023-10-07T23:00Z,False,True,True,2627,Tarleton State Texans,26,253,Southern Utah Thunderbirds,27,espn
+401540261,2023,2,6,2023-10-07T23:00Z,False,True,True,302,UC Davis Aggies,23,149,Montana Grizzlies,31,espn
+401540301,2023,2,6,2023-10-07T23:00Z,False,True,True,282,Indiana State Sycamores,20,2460,Northern Iowa Panthers,27,espn
+401520303,2023,2,6,2023-10-07T23:30Z,False,True,True,135,Minnesota Golden Gophers,10,130,Michigan Wolverines,52,espn
+401520308,2023,2,6,2023-10-07T23:30Z,False,True,True,145,Ole Miss Rebels,27,8,Arkansas Razorbacks,20,espn
+401525439,2023,2,6,2023-10-07T23:37Z,False,False,True,97,Louisville Cardinals,33,87,Notre Dame Fighting Irish,20,espn
+401525519,2023,2,6,2023-10-08T00:00Z,False,True,True,2390,Miami Hurricanes,20,59,Georgia Tech Yellow Jackets,23,espn
+401525858,2023,2,6,2023-10-08T00:00Z,False,True,True,239,Baylor Bears,14,2641,Texas Tech Red Raiders,39,espn
+401525859,2023,2,6,2023-10-08T00:00Z,False,True,True,66,Iowa State Cyclones,27,2628,TCU Horned Frogs,14,espn
+401532590,2023,2,6,2023-10-08T00:00Z,False,True,True,328,Utah State Aggies,44,36,Colorado State Rams,24,espn
+401532591,2023,2,6,2023-10-08T00:00Z,False,True,True,2751,Wyoming Cowboys,24,278,Fresno State Bulldogs,19,espn
+401532592,2023,2,6,2023-10-08T00:00Z,False,True,True,68,Boise State Broncos,35,23,San José State Spartans,27,espn
+401540229,2023,2,6,2023-10-08T00:00Z,False,True,True,13,Cal Poly Mustangs,14,70,Idaho Vandals,42,espn
+401540274,2023,2,6,2023-10-08T00:00Z,False,True,True,2692,Weber State Wildcats,10,2464,Northern Arizona Lumberjacks,27,espn
+401540392,2023,2,6,2023-10-08T00:00Z,False,True,True,2837,Texas A&M-Commerce Lions,41,2377,McNeese Cowboys,10,espn
+401540223,2023,2,6,2023-10-08T01:00Z,False,True,True,3101,Utah Tech Trailblazers,37,2617,Stephen F. Austin Lumberjacks,31,espn
+401524027,2023,2,6,2023-10-08T02:00Z,False,True,True,25,California Golden Bears,40,204,Oregon State Beavers,52,espn
+401524025,2023,2,6,2023-10-08T02:30Z,False,True,True,30,USC Trojans,43,12,Arizona Wildcats,41,espn
+401520313,2023,2,7,2023-10-10T23:00Z,False,True,True,2393,Middle Tennessee Blue Raiders,31,2348,Louisiana Tech Bulldogs,23,espn
+401520312,2023,2,7,2023-10-10T23:30Z,False,True,True,55,Jacksonville State Gamecocks,13,2335,Liberty Flames,31,espn
+401531888,2023,2,7,2023-10-10T23:30Z,False,True,True,2026,Appalachian State Mountaineers,24,324,Coastal Carolina Chanticleers,27,espn
+401520314,2023,2,7,2023-10-11T23:30Z,False,True,True,2229,Florida International Panthers,14,2638,UTEP Miners,27,espn
+401520315,2023,2,7,2023-10-12T01:00Z,False,True,True,166,New Mexico State Aggies,27,2534,Sam Houston Bearkats,13,espn
+401525862,2023,2,7,2023-10-12T23:00Z,False,True,True,248,Houston Cougars,41,277,West Virginia Mountaineers,39,espn
+401540036,2023,2,7,2023-10-12T23:00Z,False,True,True,2598,St. Francis (PA) Red Flash,31,2681,Wagner Seahawks,7,espn
+401531415,2023,2,7,2023-10-12T23:30Z,False,True,True,151,East Carolina Pirates,10,2567,SMU Mustangs,31,espn
+401531371,2023,2,7,2023-10-13T23:00Z,False,True,True,235,Memphis Tigers,21,2655,Tulane Green Wave,31,espn
+401532594,2023,2,7,2023-10-14T00:00Z,False,True,True,328,Utah State Aggies,32,278,Fresno State Bulldogs,37,espn
+401524029,2023,2,7,2023-10-14T02:00Z,False,True,True,38,Colorado Buffaloes,43,24,Stanford Cardinal,46,espn
+401520316,2023,2,7,2023-10-14T16:00Z,False,True,True,333,Alabama Crimson Tide,24,8,Arkansas Razorbacks,21,espn
+401520321,2023,2,7,2023-10-14T16:00Z,False,True,True,130,Michigan Wolverines,52,84,Indiana Hoosiers,7,espn
+401520323,2023,2,7,2023-10-14T16:00Z,False,True,True,2509,Purdue Boilermakers,7,194,Ohio State Buckeyes,41,espn
+401520324,2023,2,7,2023-10-14T16:00Z,False,True,True,164,Rutgers Scarlet Knights,27,127,Michigan State Spartans,24,espn
+401520327,2023,2,7,2023-10-14T16:00Z,False,True,True,238,Vanderbilt Commodores,20,61,Georgia Bulldogs,37,espn
+401525524,2023,2,7,2023-10-14T16:00Z,False,True,True,52,Florida State Seminoles,41,183,Syracuse Orange,3,espn
+401525863,2023,2,7,2023-10-14T16:00Z,False,True,True,2132,Cincinnati Bearcats,10,66,Iowa State Cyclones,30,espn
+401531390,2023,2,7,2023-10-14T16:00Z,False,True,True,249,North Texas Mean Green,45,218,Temple Owls,14,espn
+401531890,2023,2,7,2023-10-14T16:00Z,False,True,True,256,James Madison Dukes,41,290,Georgia Southern Eagles,13,espn
+401532422,2023,2,7,2023-10-14T16:00Z,False,True,True,2199,Eastern Michigan Eagles,28,2309,Kent State Golden Flashes,14,espn
+401540006,2023,2,7,2023-10-14T16:00Z,False,True,True,2184,Duquesne Dukes,44,2115,Central Connecticut Blue Devils,20,espn
+401540031,2023,2,7,2023-10-14T16:00Z,False,False,True,43,Yale Bulldogs,31,2529,Sacred Heart Pioneers,3,espn
+401540061,2023,2,7,2023-10-14T16:00Z,False,True,True,2329,Lehigh Mountain Hawks,7,46,Georgetown Hoyas,17,espn
+401540293,2023,2,7,2023-10-14T16:00Z,False,True,True,225,Brown Bears,28,163,Princeton Tigers,27,espn
+401540524,2023,2,7,2023-10-14T16:00Z,False,True,True,2368,Marist Red Foxes,30,301,San Diego Toreros,16,espn
+401534853,2023,2,7,2023-10-14T17:00Z,False,False,True,108,Harvard Crimson,48,47,Howard Bison,7,espn
+401540022,2023,2,7,2023-10-14T17:00Z,False,False,True,311,Maine Black Bears,24,2341,Long Island University Sharks,13,espn
+401540051,2023,2,7,2023-10-14T17:00Z,False,False,True,172,Cornell Big Red,13,2083,Bucknell Bison,21,espn
+401540337,2023,2,7,2023-10-14T17:00Z,False,False,True,2142,Colgate Raiders,27,159,Dartmouth Big Green,24,espn
+401540401,2023,2,7,2023-10-14T17:00Z,False,True,True,2086,Butler Bulldogs,33,2166,Davidson Wildcats,35,espn
+401540413,2023,2,7,2023-10-14T17:00Z,False,True,True,222,Villanova Wildcats,21,2210,Elon Phoenix,0,espn
+401540418,2023,2,7,2023-10-14T17:00Z,False,True,True,2405,Monmouth Hawks,61,2261,Hampton Pirates,10,espn
+401540510,2023,2,7,2023-10-14T17:00Z,False,True,True,2168,Dayton Flyers,17,2506,Presbyterian Blue Hose,20,espn
+401540515,2023,2,7,2023-10-14T17:00Z,False,True,True,2181,Drake Bulldogs,52,2900,St. Thomas-Minnesota Tommies,21,espn
+401540530,2023,2,7,2023-10-14T17:00Z,False,True,True,160,New Hampshire Wildcats,38,399,UAlbany Great Danes,31,espn
+401540570,2023,2,7,2023-10-14T17:00Z,False,True,True,227,Rhode Island Rams,17,257,Richmond Spiders,24,espn
+401540601,2023,2,7,2023-10-14T17:00Z,False,True,True,2535,Samford Bulldogs,21,231,Furman Paladins,27,espn
+401540619,2023,2,7,2023-10-14T17:00Z,False,True,True,2643,The Citadel Bulldogs,13,2678,VMI Keydets,17,espn
+401540002,2023,2,7,2023-10-14T17:30Z,False,False,True,2569,South Carolina State Bulldogs,7,2635,Tennessee Tech Golden Eagles,28,espn
+401541633,2023,2,7,2023-10-14T17:30Z,False,True,True,171,Columbia Lions,17,219,Pennsylvania Quakers,20,espn
+401531405,2023,2,7,2023-10-14T18:00Z,False,True,True,2429,Charlotte 49ers,0,2426,Navy Midshipmen,14,espn
+401532419,2023,2,7,2023-10-14T18:00Z,False,True,True,2050,Ball State Cardinals,6,2649,Toledo Rockets,13,espn
+401540177,2023,2,7,2023-10-14T18:00Z,False,False,True,2046,Austin Peay Governors,41,2241,Gardner-Webb Runnin' Bulldogs,14,espn
+401540372,2023,2,7,2023-10-14T18:00Z,False,True,True,155,North Dakota Fighting Hawks,49,2449,North Dakota State Bison,24,espn
+401540442,2023,2,7,2023-10-14T18:00Z,False,True,True,233,South Dakota Coyotes,34,2754,Youngstown State Penguins,31,espn
+401540458,2023,2,7,2023-10-14T18:00Z,False,True,True,2674,Valparaiso Beacons,21,2413,Morehead State Eagles,24,espn
+401524033,2023,2,7,2023-10-14T19:00Z,False,True,True,254,Utah Utes,34,25,California Golden Bears,14,espn
+401540104,2023,2,7,2023-10-14T19:00Z,False,True,True,2287,Illinois State Redbirds,44,282,Indiana State Sycamores,7,espn
+401540110,2023,2,7,2023-10-14T19:00Z,False,True,True,2755,Grambling Tigers,24,2010,Alabama A&M Bulldogs,45,espn
+401540120,2023,2,7,2023-10-14T19:00Z,False,True,True,2296,Jackson State Tigers,19,2011,Alabama State Hornets,24,espn
+401540136,2023,2,7,2023-10-14T19:00Z,False,True,True,2400,Mississippi Valley State Delta Devils,42,2029,Arkansas-Pine Bluff Golden Lions,17,espn
+401540143,2023,2,7,2023-10-14T19:00Z,False,True,True,2065,Bethune-Cookman Wildcats,31,2640,Texas Southern Tigers,34,espn
+401540195,2023,2,7,2023-10-14T19:00Z,False,True,True,2198,Eastern Kentucky Colonels,41,2627,Tarleton State Texans,35,espn
+401540281,2023,2,7,2023-10-14T19:00Z,False,True,True,2458,Northern Colorado Bears,13,16,Sacramento State Hornets,21,espn
+401540325,2023,2,7,2023-10-14T19:00Z,False,True,True,48,Delaware Blue Hens,21,2448,North Carolina A&T Aggies,6,espn
+401540365,2023,2,7,2023-10-14T19:00Z,False,True,True,93,Murray State Racers,6,79,Southern Illinois Salukis,27,espn
+401540408,2023,2,7,2023-10-14T19:00Z,False,True,True,2571,South Dakota State Jackrabbits,41,2460,Northern Iowa Panthers,6,espn
+401540480,2023,2,7,2023-10-14T19:00Z,False,True,True,2546,Southeast Missouri State Redhawks,35,2197,Eastern Illinois Panthers,28,espn
+401520317,2023,2,7,2023-10-14T19:30Z,False,False,True,349,Army Black Knights,0,2653,Troy Trojans,19,espn
+401520320,2023,2,7,2023-10-14T19:30Z,False,True,True,120,Maryland Terrapins,24,356,Illinois Fighting Illini,27,espn
+401520322,2023,2,7,2023-10-14T19:30Z,False,False,True,213,Penn State Nittany Lions,63,113,Massachusetts Minutemen,0,espn
+401520325,2023,2,7,2023-10-14T19:30Z,False,True,True,2579,South Carolina Gamecocks,39,57,Florida Gators,41,espn
+401520326,2023,2,7,2023-10-14T19:30Z,False,True,True,2633,Tennessee Volunteers,20,245,Texas A&M Aggies,13,espn
+401524034,2023,2,7,2023-10-14T19:30Z,False,True,True,264,Washington Huskies,36,2483,Oregon Ducks,33,espn
+401525527,2023,2,7,2023-10-14T19:30Z,False,True,True,259,Virginia Tech Hokies,30,154,Wake Forest Demon Deacons,13,espn
+401525864,2023,2,7,2023-10-14T19:30Z,False,True,True,197,Oklahoma State Cowboys,39,2305,Kansas Jayhawks,32,espn
+401525865,2023,2,7,2023-10-14T19:30Z,False,True,True,2628,TCU Horned Frogs,44,252,BYU Cougars,11,espn
+401531420,2023,2,7,2023-10-14T19:30Z,False,True,True,58,South Florida Bulls,14,2226,Florida Atlantic Owls,56,espn
+401532420,2023,2,7,2023-10-14T19:30Z,False,True,True,2117,Central Michigan Chippewas,17,2006,Akron Zips,10,espn
+401532421,2023,2,7,2023-10-14T19:30Z,False,True,True,2084,Buffalo Bulls,14,189,Bowling Green Falcons,24,espn
+401532423,2023,2,7,2023-10-14T19:30Z,False,True,True,2711,Western Michigan Broncos,21,193,Miami (OH) RedHawks,34,espn
+401540575,2023,2,7,2023-10-14T19:30Z,False,False,True,2619,Stony Brook Seawolves,7,2230,Fordham Rams,26,espn
+401540593,2023,2,7,2023-10-14T19:30Z,False,True,True,2193,East Tennessee State Buccaneers,41,2747,Wofford Terriers,10,espn
+401520328,2023,2,7,2023-10-14T20:00Z,False,True,True,275,Wisconsin Badgers,6,2294,Iowa Hawkeyes,15,espn
+401532424,2023,2,7,2023-10-14T20:00Z,False,True,True,2459,Northern Illinois Huskies,23,195,Ohio Bobcats,13,espn
+401540204,2023,2,7,2023-10-14T20:00Z,False,True,True,2000,Abilene Christian Wildcats,30,2453,North Alabama Lions,13,espn
+401540275,2023,2,7,2023-10-14T20:00Z,False,True,True,2464,Northern Arizona Lumberjacks,21,2502,Portland State Vikings,45,espn
+401540349,2023,2,7,2023-10-14T20:00Z,False,True,True,2710,Western Illinois Leathernecks,7,2623,Missouri State Bears,48,espn
+401540378,2023,2,7,2023-10-14T20:00Z,False,True,True,2545,SE Louisiana Lions,24,2320,Lamar Cardinals,30,espn
+401540424,2023,2,7,2023-10-14T20:00Z,False,True,True,2803,Bryant Bulldogs,43,2523,Robert Morris Colonials,24,espn
+401540431,2023,2,7,2023-10-14T20:00Z,False,True,True,2447,Nicholls Colonels,1,2466,Northwestern State Demons,0,espn
+401540474,2023,2,7,2023-10-14T20:00Z,False,True,True,2127,Charleston Southern Buccaneers,24,2815,Lindenwood Lions,10,espn
+401540586,2023,2,7,2023-10-14T20:00Z,False,True,True,2382,Mercer Bears,10,236,Chattanooga Mocs,22,espn
+401532597,2023,2,7,2023-10-14T21:00Z,False,True,True,2440,Nevada Wolf Pack,27,2439,UNLV Rebels,45,espn
+401540170,2023,2,7,2023-10-14T21:00Z,False,False,True,2582,Southern Jaguars,45,124179,Lincoln (CA) Oaklanders,18,espn
+401540188,2023,2,7,2023-10-14T21:00Z,False,False,True,2110,Central Arkansas Bears,24,2617,Stephen F. Austin Lumberjacks,21,espn
+401540439,2023,2,7,2023-10-14T21:00Z,False,True,True,2916,Incarnate Word Cardinals,28,2837,Texas A&M-Commerce Lions,11,espn
+401532596,2023,2,7,2023-10-14T22:00Z,False,True,True,167,New Mexico Lobos,24,23,San José State Spartans,52,espn
+401539990,2023,2,7,2023-10-14T22:00Z,False,False,True,2634,Tennessee State Tigers,24,2450,Norfolk State Spartans,17,espn
+401540239,2023,2,7,2023-10-14T22:00Z,False,True,True,304,Idaho State Bengals,42,331,Eastern Washington Eagles,41,espn
+401525525,2023,2,7,2023-10-14T22:30Z,False,True,True,221,Pittsburgh Panthers,38,97,Louisville Cardinals,21,espn
+401520319,2023,2,7,2023-10-14T23:00Z,False,True,True,99,LSU Tigers,48,2,Auburn Tigers,18,espn
+401524030,2023,2,7,2023-10-14T23:00Z,False,True,True,265,Washington State Cougars,6,12,Arizona Wildcats,44,espn
+401525866,2023,2,7,2023-10-14T23:00Z,False,True,True,2641,Texas Tech Red Raiders,21,2306,Kansas State Wildcats,38,espn
+401531889,2023,2,7,2023-10-14T23:00Z,False,True,True,2247,Georgia State Panthers,41,276,Marshall Thundering Herd,24,espn
+401531891,2023,2,7,2023-10-14T23:00Z,False,True,True,326,Texas State Bobcats,21,2433,UL Monroe Warhawks,20,espn
+401532598,2023,2,7,2023-10-14T23:00Z,False,True,True,2005,Air Force Falcons,34,2751,Wyoming Cowboys,27,espn
+401540168,2023,2,7,2023-10-14T23:00Z,False,False,True,2277,Houston Christian Huskies,30,2504,Prairie View A&M Panthers,0,espn
+401520318,2023,2,7,2023-10-14T23:30Z,False,True,True,96,Kentucky Wildcats,21,142,Missouri Tigers,38,espn
+401524031,2023,2,7,2023-10-14T23:30Z,False,False,True,87,Notre Dame Fighting Irish,48,30,USC Trojans,20,espn
+401525526,2023,2,7,2023-10-14T23:30Z,False,True,True,153,North Carolina Tar Heels,41,2390,Miami Hurricanes,31,espn
+401524032,2023,2,7,2023-10-15T00:00Z,False,True,True,204,Oregon State Beavers,36,26,UCLA Bruins,24,espn
+401525523,2023,2,7,2023-10-15T00:00Z,False,True,True,150,Duke Blue Devils,24,152,NC State Wolfpack,3,espn
+401531381,2023,2,7,2023-10-15T00:00Z,False,True,True,2636,UTSA Roadrunners,41,5,UAB Blazers,20,espn
+401540230,2023,2,7,2023-10-15T00:00Z,False,True,True,147,Montana State Bobcats,59,13,Cal Poly Mustangs,19,espn
+401540289,2023,2,7,2023-10-15T00:00Z,False,True,True,2692,Weber State Wildcats,16,302,UC Davis Aggies,17,espn
+401532593,2023,2,7,2023-10-15T02:00Z,False,True,True,36,Colorado State Rams,31,68,Boise State Broncos,30,espn
+401540246,2023,2,7,2023-10-15T02:30Z,False,True,True,70,Idaho Vandals,21,149,Montana Grizzlies,23,espn
+401532595,2023,2,7,2023-10-15T03:00Z,False,True,True,62,Hawai'i Rainbow Warriors,34,21,San Diego State Aztecs,41,espn
+401520330,2023,2,8,2023-10-17T23:00Z,False,True,True,2335,Liberty Flames,42,2393,Middle Tennessee Blue Raiders,35,espn
+401520329,2023,2,8,2023-10-17T23:30Z,False,True,True,55,Jacksonville State Gamecocks,20,98,Western Kentucky Hilltoppers,17,espn
+401531892,2023,2,8,2023-10-17T23:30Z,False,True,True,6,South Alabama Jaguars,55,2572,Southern Miss Golden Eagles,3,espn
+401520331,2023,2,8,2023-10-18T23:00Z,False,True,True,2534,Sam Houston Bearkats,27,2229,Florida International Panthers,33,espn
+401520332,2023,2,8,2023-10-19T01:00Z,False,True,True,2638,UTEP Miners,7,166,New Mexico State Aggies,28,espn
+401531341,2023,2,8,2023-10-19T23:00Z,False,True,True,202,Tulsa Golden Hurricane,10,242,Rice Owls,42,espn
+401531893,2023,2,8,2023-10-19T23:00Z,False,True,True,276,Marshall Thundering Herd,9,256,James Madison Dukes,20,espn
+401539983,2023,2,8,2023-10-19T23:30Z,False,True,True,2415,Morgan State Bears,10,2428,North Carolina Central Eagles,16,espn
+401540432,2023,2,8,2023-10-20T00:00Z,False,True,True,2466,Northwestern State Demons,20,2545,SE Louisiana Lions,37,espn
+401531391,2023,2,8,2023-10-20T23:00Z,False,True,True,218,Temple Owls,0,2567,SMU Mustangs,55,espn
+401520334,2023,2,8,2023-10-21T16:00Z,False,True,True,8,Arkansas Razorbacks,3,344,Mississippi State Bulldogs,7,espn
+401520337,2023,2,8,2023-10-21T16:00Z,False,True,True,84,Indiana Hoosiers,14,164,Rutgers Scarlet Knights,31,espn
+401520343,2023,2,8,2023-10-21T16:00Z,False,True,True,194,Ohio State Buckeyes,20,213,Penn State Nittany Lions,12,espn
+401525528,2023,2,8,2023-10-21T16:00Z,False,True,True,59,Georgia Tech Yellow Jackets,23,103,Boston College Eagles,38,espn
+401525868,2023,2,8,2023-10-21T16:00Z,False,True,True,2132,Cincinnati Bearcats,29,239,Baylor Bears,32,espn
+401525871,2023,2,8,2023-10-21T16:00Z,False,True,True,201,Oklahoma Sooners,31,2116,UCF Knights,29,espn
+401531382,2023,2,8,2023-10-21T16:00Z,False,True,True,5,UAB Blazers,21,235,Memphis Tigers,45,espn
+401531434,2023,2,8,2023-10-21T16:00Z,False,False,True,2426,Navy Midshipmen,6,2005,Air Force Falcons,17,espn
+401532428,2023,2,8,2023-10-21T16:00Z,False,True,True,195,Ohio Bobcats,20,2711,Western Michigan Broncos,17,espn
+401534854,2023,2,8,2023-10-21T16:00Z,False,True,True,47,Howard Bison,27,2450,Norfolk State Spartans,23,espn
+401539974,2023,2,8,2023-10-21T16:00Z,False,True,True,2169,Delaware State Hornets,7,2569,South Carolina State Bulldogs,35,espn
+401540007,2023,2,8,2023-10-21T16:00Z,False,True,True,2681,Wagner Seahawks,3,2115,Central Connecticut Blue Devils,17,espn
+401540023,2023,2,8,2023-10-21T16:00Z,False,True,True,2341,Long Island University Sharks,0,2771,Merrimack Warriors,39,espn
+401544197,2023,2,8,2023-10-21T16:00Z,False,True,True,43,Yale Bulldogs,17,219,Pennsylvania Quakers,27,espn
+401540015,2023,2,8,2023-10-21T17:00Z,False,True,True,2184,Duquesne Dukes,38,2598,St. Francis (PA) Red Flash,35,espn
+401540032,2023,2,8,2023-10-21T17:00Z,False,True,True,284,Stonehill Skyhawks,22,2529,Sacred Heart Pioneers,19,espn
+401540052,2023,2,8,2023-10-21T17:00Z,False,True,True,2083,Bucknell Bison,18,2329,Lehigh Mountain Hawks,27,espn
+401540069,2023,2,8,2023-10-21T17:00Z,False,True,True,107,Holy Cross Crusaders,35,322,Lafayette Leopards,38,espn
+401540294,2023,2,8,2023-10-21T17:00Z,False,True,True,172,Cornell Big Red,36,225,Brown Bears,14,espn
+401540302,2023,2,8,2023-10-21T17:00Z,False,True,True,282,Indiana State Sycamores,3,233,South Dakota Coyotes,17,espn
+401540342,2023,2,8,2023-10-21T17:00Z,False,True,True,163,Princeton Tigers,21,108,Harvard Crimson,14,espn
+401540402,2023,2,8,2023-10-21T17:00Z,False,True,True,2166,Davidson Wildcats,42,2674,Valparaiso Beacons,21,espn
+401540511,2023,2,8,2023-10-21T17:00Z,False,True,True,2168,Dayton Flyers,10,2086,Butler Bulldogs,37,espn
+401540525,2023,2,8,2023-10-21T17:00Z,False,True,True,2506,Presbyterian Blue Hose,10,2368,Marist Red Foxes,19,espn
+401540545,2023,2,8,2023-10-21T17:00Z,False,True,True,2448,North Carolina A&T Aggies,10,257,Richmond Spiders,33,espn
+401540564,2023,2,8,2023-10-21T17:00Z,False,True,True,56,Stetson Hatters,6,2900,St. Thomas-Minnesota Tommies,38,espn
+401540587,2023,2,8,2023-10-21T17:00Z,False,True,True,236,Chattanooga Mocs,34,2193,East Tennessee State Buccaneers,3,espn
+401540338,2023,2,8,2023-10-21T17:30Z,False,True,True,159,Dartmouth Big Green,20,171,Columbia Lions,9,espn
+401540623,2023,2,8,2023-10-21T17:30Z,False,True,True,2678,VMI Keydets,14,2535,Samford Bulldogs,27,espn
+401531406,2023,2,8,2023-10-21T18:00Z,False,True,True,151,East Carolina Pirates,7,2429,Charlotte 49ers,10,espn
+401531894,2023,2,8,2023-10-21T18:00Z,False,True,True,290,Georgia Southern Eagles,38,2433,UL Monroe Warhawks,28,espn
+401532429,2023,2,8,2023-10-21T18:00Z,False,True,True,189,Bowling Green Falcons,41,2006,Akron Zips,14,espn
+401540105,2023,2,8,2023-10-21T18:00Z,False,True,True,2754,Youngstown State Penguins,41,2287,Illinois State Redbirds,38,espn
+401540326,2023,2,8,2023-10-21T18:00Z,False,True,True,2261,Hampton Pirates,3,48,Delaware Blue Hens,47,espn
+401540414,2023,2,8,2023-10-21T18:00Z,False,True,True,2210,Elon Phoenix,28,2405,Monmouth Hawks,26,espn
+401540500,2023,2,8,2023-10-21T18:30Z,False,True,True,2635,Tennessee Tech Golden Eagles,3,2546,Southeast Missouri State Redhawks,28,espn
+401540602,2023,2,8,2023-10-21T18:30Z,False,True,True,2717,Western Carolina Catamounts,17,231,Furman Paladins,29,espn
+401540062,2023,2,8,2023-10-21T19:00Z,False,True,True,46,Georgetown Hoyas,18,2142,Colgate Raiders,28,espn
+401540128,2023,2,8,2023-10-21T19:00Z,False,True,True,2029,Arkansas-Pine Bluff Golden Lions,7,2016,Alcorn State Braves,31,espn
+401540161,2023,2,8,2023-10-21T19:00Z,False,True,True,2400,Mississippi Valley State Delta Devils,6,2296,Jackson State Tigers,21,espn
+401540350,2023,2,8,2023-10-21T19:00Z,False,True,True,2623,Missouri State Bears,28,93,Murray State Racers,24,espn
+401540425,2023,2,8,2023-10-21T19:00Z,False,True,True,2197,Eastern Illinois Panthers,25,2803,Bryant Bulldogs,24,espn
+401540448,2023,2,8,2023-10-21T19:00Z,False,True,True,79,Southern Illinois Salukis,10,2571,South Dakota State Jackrabbits,17,espn
+401540475,2023,2,8,2023-10-21T19:00Z,False,True,True,2630,UT Martin Skyhawks,17,2127,Charleston Southern Buccaneers,0,espn
+401540630,2023,2,8,2023-10-21T19:00Z,False,False,True,2634,Tennessee State Tigers,54,124179,Lincoln (CA) Oaklanders,0,espn
+401520333,2023,2,8,2023-10-21T19:30Z,False,True,True,333,Alabama Crimson Tide,34,2633,Tennessee Volunteers,20,espn
+401520336,2023,2,8,2023-10-21T19:30Z,False,True,True,356,Illinois Fighting Illini,21,275,Wisconsin Badgers,25,espn
+401520338,2023,2,8,2023-10-21T19:30Z,False,True,True,2294,Iowa Hawkeyes,10,135,Minnesota Golden Gophers,12,espn
+401520341,2023,2,8,2023-10-21T19:30Z,False,True,True,142,Missouri Tigers,34,2579,South Carolina Gamecocks,12,espn
+401520342,2023,2,8,2023-10-21T19:30Z,False,True,True,158,Nebraska Cornhuskers,17,77,Northwestern Wildcats,9,espn
+401520344,2023,2,8,2023-10-21T19:30Z,False,False,True,41,UConn Huskies,21,58,South Florida Bulls,24,espn
+401524035,2023,2,8,2023-10-21T19:30Z,False,True,True,2483,Oregon Ducks,38,265,Washington State Cougars,24,espn
+401525532,2023,2,8,2023-10-21T19:30Z,False,True,True,154,Wake Forest Demon Deacons,21,221,Pittsburgh Panthers,17,espn
+401525872,2023,2,8,2023-10-21T19:30Z,False,True,True,277,West Virginia Mountaineers,34,197,Oklahoma State Cowboys,48,espn
+401531372,2023,2,8,2023-10-21T19:30Z,False,True,True,2655,Tulane Green Wave,35,249,North Texas Mean Green,28,espn
+401532425,2023,2,8,2023-10-21T19:30Z,False,True,True,2050,Ball State Cardinals,24,2117,Central Michigan Chippewas,17,espn
+401532426,2023,2,8,2023-10-21T19:30Z,False,True,True,2459,Northern Illinois Huskies,20,2199,Eastern Michigan Eagles,13,espn
+401532430,2023,2,8,2023-10-21T19:30Z,False,True,True,2309,Kent State Golden Flashes,6,2084,Buffalo Bulls,24,espn
+401540385,2023,2,8,2023-10-21T19:30Z,False,True,True,2449,North Dakota State Bison,52,2710,Western Illinois Leathernecks,7,espn
+401540531,2023,2,8,2023-10-21T19:30Z,False,True,True,2619,Stony Brook Seawolves,14,160,New Hampshire Wildcats,45,espn
+401540571,2023,2,8,2023-10-21T19:30Z,False,True,True,399,UAlbany Great Danes,35,227,Rhode Island Rams,10,espn
+401540579,2023,2,8,2023-10-21T19:30Z,False,True,True,2729,William & Mary Tribe,24,119,Towson Tigers,34,espn
+401525869,2023,2,8,2023-10-21T20:00Z,False,True,True,248,Houston Cougars,24,251,Texas Longhorns,31,espn
+401532427,2023,2,8,2023-10-21T20:00Z,False,True,True,193,Miami (OH) RedHawks,17,2649,Toledo Rockets,21,espn
+401540144,2023,2,8,2023-10-21T20:00Z,True,True,True,2065,Bethune-Cookman Wildcats,18,2582,Southern Jaguars,28,espn
+401540254,2023,2,8,2023-10-21T20:00Z,False,True,True,2502,Portland State Vikings,24,304,Idaho State Bengals,38,espn
+401540316,2023,2,8,2023-10-21T20:00Z,False,True,True,2097,Campbell Fighting Camels,34,311,Maine Black Bears,28,espn
+401540612,2023,2,8,2023-10-21T20:00Z,False,True,True,2382,Mercer Bears,31,2747,Wofford Terriers,17,espn
+401540440,2023,2,8,2023-10-21T20:30Z,False,True,True,2837,Texas A&M-Commerce Lions,7,2447,Nicholls Colonels,27,espn
+401540373,2023,2,8,2023-10-21T21:00Z,False,True,True,2460,Northern Iowa Panthers,27,155,North Dakota Fighting Hawks,0,espn
+401540516,2023,2,8,2023-10-21T21:00Z,False,True,True,301,San Diego Toreros,20,2181,Drake Bulldogs,25,espn
+401541631,2023,2,8,2023-10-21T21:00Z,False,True,True,2617,Stephen F. Austin Lumberjacks,27,2000,Abilene Christian Wildcats,34,espn
+401531397,2023,2,8,2023-10-21T22:00Z,False,True,True,2226,Florida Atlantic Owls,10,2636,UTSA Roadrunners,36,espn
+401532600,2023,2,8,2023-10-21T22:00Z,False,True,True,167,New Mexico Lobos,42,62,Hawai'i Rainbow Warriors,21,espn
+401540196,2023,2,8,2023-10-21T22:00Z,False,False,True,2241,Gardner-Webb Runnin' Bulldogs,35,2198,Eastern Kentucky Colonels,32,espn
+401525531,2023,2,8,2023-10-21T22:30Z,False,True,True,153,North Carolina Tar Heels,27,258,Virginia Cavaliers,31,espn
+401520335,2023,2,8,2023-10-21T23:00Z,False,True,True,2,Auburn Tigers,21,145,Ole Miss Rebels,28,espn
+401525867,2023,2,8,2023-10-21T23:00Z,False,True,True,252,BYU Cougars,27,2641,Texas Tech Red Raiders,14,espn
+401525870,2023,2,8,2023-10-21T23:00Z,False,True,True,2306,Kansas State Wildcats,41,2628,TCU Horned Frogs,3,espn
+401531895,2023,2,8,2023-10-21T23:00Z,False,True,True,295,Old Dominion Monarchs,28,2026,Appalachian State Mountaineers,21,espn
+401531896,2023,2,8,2023-10-21T23:00Z,False,True,True,2032,Arkansas State Red Wolves,17,324,Coastal Carolina Chanticleers,27,espn
+401532599,2023,2,8,2023-10-21T23:00Z,False,True,True,2439,UNLV Rebels,25,36,Colorado State Rams,23,espn
+401532602,2023,2,8,2023-10-21T23:00Z,False,True,True,23,San José State Spartans,42,328,Utah State Aggies,21,espn
+401540205,2023,2,8,2023-10-21T23:00Z,False,True,True,2453,North Alabama Lions,31,3101,Utah Tech Trailblazers,30,espn
+401540216,2023,2,8,2023-10-21T23:00Z,False,False,True,2627,Tarleton State Texans,42,2413,Morehead State Eagles,0,espn
+401540240,2023,2,8,2023-10-21T23:00Z,False,True,True,331,Eastern Washington Eagles,31,2692,Weber State Wildcats,23,espn
+401520339,2023,2,8,2023-10-21T23:30Z,False,False,True,99,LSU Tigers,62,349,Army Black Knights,0,espn
+401520340,2023,2,8,2023-10-21T23:30Z,False,True,True,127,Michigan State Spartans,0,130,Michigan Wolverines,49,espn
+401525530,2023,2,8,2023-10-21T23:30Z,False,True,True,52,Florida State Seminoles,38,150,Duke Blue Devils,20,espn
+401524037,2023,2,8,2023-10-22T00:00Z,False,True,True,30,USC Trojans,32,254,Utah Utes,34,espn
+401525529,2023,2,8,2023-10-22T00:00Z,False,True,True,2390,Miami Hurricanes,28,228,Clemson Tigers,20,espn
+401531897,2023,2,8,2023-10-22T00:00Z,False,True,True,309,Louisiana Ragin' Cajuns,17,2247,Georgia State Panthers,20,espn
+401540152,2023,2,8,2023-10-22T00:00Z,False,True,True,2640,Texas Southern Tigers,21,50,Florida A&M Rattlers,31,espn
+401540178,2023,2,8,2023-10-22T00:00Z,False,True,True,253,Southern Utah Thunderbirds,45,2046,Austin Peay Governors,48,espn
+401540231,2023,2,8,2023-10-22T00:00Z,False,True,True,13,Cal Poly Mustangs,24,2458,Northern Colorado Bears,17,espn
+401540393,2023,2,8,2023-10-22T00:00Z,False,True,True,2377,McNeese Cowboys,24,2916,Incarnate Word Cardinals,35,espn
+401532601,2023,2,8,2023-10-22T01:00Z,False,True,True,21,San Diego State Aztecs,0,2440,Nevada Wolf Pack,6,espn
+401524036,2023,2,8,2023-10-22T02:30Z,False,True,True,24,Stanford Cardinal,7,26,UCLA Bruins,42,espn
+401540270,2023,2,8,2023-10-22T02:30Z,False,True,True,16,Sacramento State Hornets,30,147,Montana State Bobcats,42,espn
+401524038,2023,2,8,2023-10-22T02:45Z,False,True,True,264,Washington Huskies,15,9,Arizona State Sun Devils,7,espn
+401520345,2023,2,9,2023-10-24T23:00Z,False,True,True,2348,Louisiana Tech Bulldogs,24,166,New Mexico State Aggies,27,espn
+401520346,2023,2,9,2023-10-24T23:30Z,False,True,True,98,Western Kentucky Hilltoppers,29,2335,Liberty Flames,42,espn
+401520347,2023,2,9,2023-10-25T23:00Z,False,True,True,2229,Florida International Panthers,16,55,Jacksonville State Gamecocks,41,espn
+401520348,2023,2,9,2023-10-26T00:00Z,False,True,True,2534,Sam Houston Bearkats,34,2638,UTEP Miners,37,espn
+401540008,2023,2,9,2023-10-26T23:00Z,False,True,True,2115,Central Connecticut Blue Devils,23,2341,Long Island University Sharks,24,espn
+401525533,2023,2,9,2023-10-26T23:30Z,False,True,True,259,Virginia Tech Hokies,38,183,Syracuse Orange,10,espn
+401531929,2023,2,9,2023-10-26T23:30Z,False,True,True,290,Georgia Southern Eagles,44,2247,Georgia State Panthers,27,espn
+401539998,2023,2,9,2023-10-26T23:30Z,False,True,True,2428,North Carolina Central Eagles,62,2569,South Carolina State Bulldogs,28,espn
+401540295,2023,2,9,2023-10-27T23:00Z,False,True,True,219,Pennsylvania Quakers,26,225,Brown Bears,30,espn
+401531407,2023,2,9,2023-10-27T23:30Z,False,True,True,2429,Charlotte 49ers,16,2226,Florida Atlantic Owls,38,espn
+401520349,2023,2,9,2023-10-28T16:00Z,False,False,True,349,Army Black Knights,14,113,Massachusetts Minutemen,21,espn
+401520351,2023,2,9,2023-10-28T16:00Z,False,False,True,103,Boston College Eagles,21,41,UConn Huskies,14,espn
+401520356,2023,2,9,2023-10-28T16:00Z,False,True,True,77,Northwestern Wildcats,33,120,Maryland Terrapins,27,espn
+401520358,2023,2,9,2023-10-28T16:00Z,False,True,True,213,Penn State Nittany Lions,33,84,Indiana Hoosiers,24,espn
+401520359,2023,2,9,2023-10-28T16:00Z,False,True,True,245,Texas A&M Aggies,30,2579,South Carolina Gamecocks,17,espn
+401525536,2023,2,9,2023-10-28T16:00Z,False,True,True,154,Wake Forest Demon Deacons,16,52,Florida State Seminoles,41,espn
+401525874,2023,2,9,2023-10-28T16:00Z,False,True,True,2305,Kansas Jayhawks,38,201,Oklahoma Sooners,33,espn
+401525875,2023,2,9,2023-10-28T16:00Z,False,True,True,2306,Kansas State Wildcats,41,248,Houston Cougars,0,espn
+401525878,2023,2,9,2023-10-28T16:00Z,False,True,True,2116,UCF Knights,28,277,West Virginia Mountaineers,41,espn
+401531342,2023,2,9,2023-10-28T16:00Z,False,True,True,2567,SMU Mustangs,69,202,Tulsa Golden Hurricane,10,espn
+401534855,2023,2,9,2023-10-28T16:00Z,False,True,True,2169,Delaware State Hornets,10,47,Howard Bison,17,espn
+401540016,2023,2,9,2023-10-28T16:00Z,False,True,True,2529,Sacred Heart Pioneers,0,2184,Duquesne Dukes,27,espn
+401540042,2023,2,9,2023-10-28T16:00Z,False,True,True,2681,Wagner Seahawks,28,284,Stonehill Skyhawks,17,espn
+401540497,2023,2,9,2023-10-28T16:00Z,False,True,True,2523,Robert Morris Colonials,13,2635,Tennessee Tech Golden Eagles,38,espn
+401541634,2023,2,9,2023-10-28T16:00Z,False,True,True,43,Yale Bulldogs,35,171,Columbia Lions,7,espn
+401540063,2023,2,9,2023-10-28T16:30Z,False,True,True,46,Georgetown Hoyas,25,322,Lafayette Leopards,35,espn
+401532431,2023,2,9,2023-10-28T17:00Z,False,True,True,2199,Eastern Michigan Eagles,21,2711,Western Michigan Broncos,45,espn
+401540037,2023,2,9,2023-10-28T17:00Z,False,True,True,2598,St. Francis (PA) Red Flash,28,2771,Merrimack Warriors,21,espn
+401540053,2023,2,9,2023-10-28T17:00Z,False,True,True,2142,Colgate Raiders,34,2083,Bucknell Bison,49,espn
+401540070,2023,2,9,2023-10-28T17:00Z,False,True,True,2230,Fordham Rams,47,107,Holy Cross Crusaders,49,espn
+401540106,2023,2,9,2023-10-28T17:00Z,False,True,True,2287,Illinois State Redbirds,21,2460,Northern Iowa Panthers,24,espn
+401540327,2023,2,9,2023-10-28T17:00Z,False,True,True,119,Towson Tigers,13,48,Delaware Blue Hens,51,espn
+401540330,2023,2,9,2023-10-28T17:00Z,False,True,True,172,Cornell Big Red,3,163,Princeton Tigers,14,espn
+401540459,2023,2,9,2023-10-28T17:00Z,False,True,True,2086,Butler Bulldogs,17,2674,Valparaiso Beacons,7,espn
+401540492,2023,2,9,2023-10-28T17:00Z,False,True,True,311,Maine Black Bears,21,399,UAlbany Great Danes,37,espn
+401540504,2023,2,9,2023-10-28T17:00Z,False,True,True,2729,William & Mary Tribe,31,2405,Monmouth Hawks,28,espn
+401540517,2023,2,9,2023-10-28T17:00Z,False,True,True,2181,Drake Bulldogs,33,56,Stetson Hatters,7,espn
+401540532,2023,2,9,2023-10-28T17:00Z,False,True,True,227,Rhode Island Rams,34,160,New Hampshire Wildcats,28,espn
+401540486,2023,2,9,2023-10-28T17:30Z,False,True,True,2241,Gardner-Webb Runnin' Bulldogs,38,2630,UT Martin Skyhawks,34,espn
+401540588,2023,2,9,2023-10-28T17:30Z,False,True,True,2678,VMI Keydets,23,236,Chattanooga Mocs,24,espn
+401525534,2023,2,9,2023-10-28T18:00Z,False,True,True,152,NC State Wolfpack,24,228,Clemson Tigers,17,espn
+401539984,2023,2,9,2023-10-28T18:00Z,False,True,True,2450,Norfolk State Spartans,28,2415,Morgan State Bears,32,espn
+401540303,2023,2,9,2023-10-28T18:00Z,False,True,True,155,North Dakota Fighting Hawks,36,282,Indiana State Sycamores,33,espn
+401540351,2023,2,9,2023-10-28T18:00Z,False,True,True,2754,Youngstown State Penguins,44,2623,Missouri State Bears,28,espn
+401540419,2023,2,9,2023-10-28T18:00Z,False,True,True,2261,Hampton Pirates,26,2448,North Carolina A&T Aggies,24,espn
+401540443,2023,2,9,2023-10-28T18:00Z,False,True,True,233,South Dakota Coyotes,3,2571,South Dakota State Jackrabbits,37,espn
+401540526,2023,2,9,2023-10-28T18:00Z,False,True,True,2900,St. Thomas-Minnesota Tommies,49,2368,Marist Red Foxes,14,espn
+401540576,2023,2,9,2023-10-28T18:00Z,False,True,True,222,Villanova Wildcats,48,2619,Stony Brook Seawolves,13,espn
+401540594,2023,2,9,2023-10-28T18:00Z,False,True,True,231,Furman Paladins,16,2193,East Tennessee State Buccaneers,8,espn
+401540613,2023,2,9,2023-10-28T18:30Z,False,True,True,2717,Western Carolina Catamounts,38,2382,Mercer Bears,45,espn
+401531430,2023,2,9,2023-10-28T19:00Z,False,True,True,249,North Texas Mean Green,42,235,Memphis Tigers,45,espn
+401540129,2023,2,9,2023-10-28T19:00Z,False,True,True,2016,Alcorn State Braves,24,2400,Mississippi Valley State Delta Devils,3,espn
+401540137,2023,2,9,2023-10-28T19:00Z,False,True,True,2029,Arkansas-Pine Bluff Golden Lions,14,2296,Jackson State Tigers,40,espn
+401540145,2023,2,9,2023-10-28T19:00Z,False,True,True,2755,Grambling Tigers,28,2065,Bethune-Cookman Wildcats,14,espn
+401540209,2023,2,9,2023-10-28T19:00Z,False,True,True,253,Southern Utah Thunderbirds,52,2000,Abilene Christian Wildcats,14,espn
+401540262,2023,2,9,2023-10-28T19:00Z,False,True,True,149,Montana Grizzlies,40,2458,Northern Colorado Bears,0,espn
+401540359,2023,2,9,2023-10-28T19:00Z,False,True,True,2277,Houston Christian Huskies,17,2837,Texas A&M-Commerce Lions,13,espn
+401540496,2023,2,9,2023-10-28T19:00Z,False,True,True,2634,Tennessee State Tigers,43,2815,Lindenwood Lions,20,espn
+401540501,2023,2,9,2023-10-28T19:00Z,False,False,True,2447,Nicholls Colonels,31,2546,Southeast Missouri State Redhawks,35,espn
+401540609,2023,2,9,2023-10-28T19:00Z,False,False,True,338,Kennesaw State Owls,28,124179,Lincoln (CA) Oaklanders,12,espn
+401540620,2023,2,9,2023-10-28T19:00Z,False,True,True,2535,Samford Bulldogs,37,2643,The Citadel Bulldogs,7,espn
+401520350,2023,2,9,2023-10-28T19:30Z,False,True,True,2,Auburn Tigers,27,344,Mississippi State Bulldogs,13,espn
+401520352,2023,2,9,2023-10-28T19:30Z,True,True,True,57,Florida Gators,20,61,Georgia Bulldogs,43,espn
+401520354,2023,2,9,2023-10-28T19:30Z,False,True,True,135,Minnesota Golden Gophers,27,127,Michigan State Spartans,12,espn
+401520355,2023,2,9,2023-10-28T19:30Z,False,True,True,158,Nebraska Cornhuskers,31,2509,Purdue Boilermakers,14,espn
+401524044,2023,2,9,2023-10-28T19:30Z,False,True,True,254,Utah Utes,6,2483,Oregon Ducks,35,espn
+401525440,2023,2,9,2023-10-28T19:30Z,False,False,True,87,Notre Dame Fighting Irish,58,221,Pittsburgh Panthers,7,espn
+401525535,2023,2,9,2023-10-28T19:30Z,False,True,True,97,Louisville Cardinals,23,150,Duke Blue Devils,0,espn
+401525538,2023,2,9,2023-10-28T19:30Z,False,True,True,2390,Miami Hurricanes,29,258,Virginia Cavaliers,26,espn
+401525873,2023,2,9,2023-10-28T19:30Z,False,True,True,239,Baylor Bears,18,66,Iowa State Cyclones,30,espn
+401525877,2023,2,9,2023-10-28T19:30Z,False,True,True,251,Texas Longhorns,35,252,BYU Cougars,6,espn
+401531398,2023,2,9,2023-10-28T19:30Z,False,True,True,2636,UTSA Roadrunners,41,151,East Carolina Pirates,27,espn
+401531898,2023,2,9,2023-10-28T19:30Z,False,True,True,2026,Appalachian State Mountaineers,48,2572,Southern Miss Golden Eagles,38,espn
+401532432,2023,2,9,2023-10-28T19:30Z,False,True,True,195,Ohio Bobcats,16,193,Miami (OH) RedHawks,30,espn
+401540111,2023,2,9,2023-10-28T19:30Z,True,True,True,2010,Alabama A&M Bulldogs,16,2011,Alabama State Hornets,31,espn
+401540317,2023,2,9,2023-10-28T19:30Z,False,True,True,257,Richmond Spiders,44,2097,Campbell Fighting Camels,13,espn
+401540366,2023,2,9,2023-10-28T19:30Z,False,True,True,2449,North Dakota State Bison,38,93,Murray State Racers,6,espn
+401524041,2023,2,9,2023-10-28T20:00Z,False,True,True,25,California Golden Bears,49,30,USC Trojans,50,espn
+401531373,2023,2,9,2023-10-28T20:00Z,False,True,True,242,Rice Owls,28,2655,Tulane Green Wave,30,espn
+401540153,2023,2,9,2023-10-28T20:00Z,False,True,True,50,Florida A&M Rattlers,45,2504,Prairie View A&M Panthers,7,espn
+401540179,2023,2,9,2023-10-28T20:00Z,False,True,True,2046,Austin Peay Governors,49,2453,North Alabama Lions,39,espn
+401540241,2023,2,9,2023-10-28T20:00Z,False,True,True,2502,Portland State Vikings,47,331,Eastern Washington Eagles,35,espn
+401540247,2023,2,9,2023-10-28T20:00Z,False,True,True,70,Idaho Vandals,24,147,Montana State Bobcats,21,espn
+401540276,2023,2,9,2023-10-28T20:00Z,False,True,True,2464,Northern Arizona Lumberjacks,38,302,UC Davis Aggies,21,espn
+401540339,2023,2,9,2023-10-28T20:00Z,False,True,True,108,Harvard Crimson,17,159,Dartmouth Big Green,9,espn
+401540379,2023,2,9,2023-10-28T20:00Z,False,True,True,2320,Lamar Cardinals,7,2916,Incarnate Word Cardinals,17,espn
+401540426,2023,2,9,2023-10-28T20:00Z,False,True,True,2127,Charleston Southern Buccaneers,24,2803,Bryant Bulldogs,47,espn
+401540449,2023,2,9,2023-10-28T20:00Z,False,True,True,2710,Western Illinois Leathernecks,0,79,Southern Illinois Salukis,63,espn
+401531901,2023,2,9,2023-10-28T21:00Z,False,True,True,2433,UL Monroe Warhawks,24,2032,Arkansas State Red Wolves,34,espn
+401531902,2023,2,9,2023-10-28T21:00Z,False,True,True,6,South Alabama Jaguars,20,309,Louisiana Ragin' Cajuns,33,espn
+401540171,2023,2,9,2023-10-28T21:00Z,False,True,True,2582,Southern Jaguars,23,2640,Texas Southern Tigers,17,espn
+401540189,2023,2,9,2023-10-28T21:00Z,False,True,True,2110,Central Arkansas Bears,23,2627,Tarleton State Texans,25,espn
+401540550,2023,2,9,2023-10-28T21:00Z,False,True,True,301,San Diego Toreros,17,2413,Morehead State Eagles,11,espn
+401532607,2023,2,9,2023-10-28T21:30Z,False,True,True,68,Boise State Broncos,32,2751,Wyoming Cowboys,7,espn
+401531899,2023,2,9,2023-10-28T22:00Z,False,True,True,324,Coastal Carolina Chanticleers,34,276,Marshall Thundering Herd,6,espn
+401520353,2023,2,9,2023-10-28T23:00Z,False,True,True,96,Kentucky Wildcats,27,2633,Tennessee Volunteers,33,espn
+401524042,2023,2,9,2023-10-28T23:00Z,False,True,True,24,Stanford Cardinal,33,264,Washington Huskies,42,espn
+401531903,2023,2,9,2023-10-28T23:00Z,False,True,True,326,Texas State Bobcats,13,2653,Troy Trojans,31,espn
+401532603,2023,2,9,2023-10-28T23:00Z,False,True,True,36,Colorado State Rams,13,2005,Air Force Falcons,30,espn
+401540403,2023,2,9,2023-10-28T23:00Z,False,True,True,2166,Davidson Wildcats,45,2506,Presbyterian Blue Hose,28,espn
+401520357,2023,2,9,2023-10-28T23:30Z,False,True,True,145,Ole Miss Rebels,33,238,Vanderbilt Commodores,7,espn
+401520360,2023,2,9,2023-10-28T23:30Z,False,True,True,275,Wisconsin Badgers,10,194,Ohio State Buckeyes,24,espn
+401524043,2023,2,9,2023-10-28T23:30Z,False,True,True,26,UCLA Bruins,28,38,Colorado Buffaloes,16,espn
+401524040,2023,2,9,2023-10-29T00:00Z,False,True,True,9,Arizona State Sun Devils,38,265,Washington State Cougars,27,espn
+401525537,2023,2,9,2023-10-29T00:00Z,False,True,True,59,Georgia Tech Yellow Jackets,46,153,North Carolina Tar Heels,42,espn
+401525876,2023,2,9,2023-10-29T00:00Z,False,True,True,197,Oklahoma State Cowboys,45,2132,Cincinnati Bearcats,13,espn
+401531900,2023,2,9,2023-10-29T00:00Z,False,True,True,256,James Madison Dukes,30,295,Old Dominion Monarchs,27,espn
+401540197,2023,2,9,2023-10-29T00:00Z,False,True,True,3101,Utah Tech Trailblazers,30,2198,Eastern Kentucky Colonels,34,espn
+401540394,2023,2,9,2023-10-29T00:00Z,False,True,True,2377,McNeese Cowboys,1,2466,Northwestern State Demons,0,espn
+401540255,2023,2,9,2023-10-29T01:00Z,False,True,True,16,Sacramento State Hornets,51,304,Idaho State Bengals,16,espn
+401524039,2023,2,9,2023-10-29T02:30Z,False,True,True,12,Arizona Wildcats,27,204,Oregon State Beavers,24,espn
+401532604,2023,2,9,2023-10-29T02:30Z,False,True,True,2440,Nevada Wolf Pack,34,167,New Mexico Lobos,24,espn
+401532606,2023,2,9,2023-10-29T02:30Z,False,True,True,278,Fresno State Bulldogs,31,2439,UNLV Rebels,24,espn
+401532605,2023,2,9,2023-10-29T03:59Z,False,True,True,62,Hawai'i Rainbow Warriors,0,23,San José State Spartans,35,espn
+401532433,2023,2,10,2023-10-31T23:00Z,False,True,True,2117,Central Michigan Chippewas,37,2459,Northern Illinois Huskies,31,espn
+401532434,2023,2,10,2023-10-31T23:30Z,False,True,True,2649,Toledo Rockets,31,2084,Buffalo Bulls,13,espn
+401532435,2023,2,10,2023-11-01T23:00Z,False,True,True,189,Bowling Green Falcons,24,2050,Ball State Cardinals,21,espn
+401532436,2023,2,10,2023-11-01T23:30Z,False,True,True,2006,Akron Zips,31,2309,Kent State Golden Flashes,27,espn
+401525879,2023,2,10,2023-11-02T23:00Z,False,True,True,2641,Texas Tech Red Raiders,35,2628,TCU Horned Frogs,28,espn
+401525539,2023,2,10,2023-11-02T23:30Z,False,True,True,150,Duke Blue Devils,24,154,Wake Forest Demon Deacons,21,espn
+401531904,2023,2,10,2023-11-02T23:30Z,False,True,True,2653,Troy Trojans,28,6,South Alabama Jaguars,10,espn
+401540146,2023,2,10,2023-11-02T23:30Z,False,True,True,2065,Bethune-Cookman Wildcats,20,2400,Mississippi Valley State Delta Devils,7,espn
+401540340,2023,2,10,2023-11-03T23:00Z,False,True,True,159,Dartmouth Big Green,23,163,Princeton Tigers,21,espn
+401525540,2023,2,10,2023-11-03T23:30Z,False,True,True,183,Syracuse Orange,10,103,Boston College Eagles,17,espn
+401532609,2023,2,10,2023-11-04T00:00Z,False,True,True,2751,Wyoming Cowboys,24,36,Colorado State Rams,15,espn
+401520363,2023,2,10,2023-11-04T16:00Z,False,True,True,57,Florida Gators,36,8,Arkansas Razorbacks,39,espn
+401520365,2023,2,10,2023-11-04T16:00Z,False,True,True,84,Indiana Hoosiers,20,275,Wisconsin Badgers,14,espn
+401520369,2023,2,10,2023-11-04T16:00Z,False,True,True,127,Michigan State Spartans,20,158,Nebraska Cornhuskers,17,espn
+401520374,2023,2,10,2023-11-04T16:00Z,False,True,True,145,Ole Miss Rebels,38,245,Texas A&M Aggies,35,espn
+401520375,2023,2,10,2023-11-04T16:00Z,False,True,True,164,Rutgers Scarlet Knights,16,194,Ohio State Buckeyes,35,espn
+401520376,2023,2,10,2023-11-04T16:00Z,False,False,True,2579,South Carolina Gamecocks,38,55,Jacksonville State Gamecocks,28,espn
+401520377,2023,2,10,2023-11-04T16:00Z,False,False,True,2633,Tennessee Volunteers,59,41,UConn Huskies,3,espn
+401525441,2023,2,10,2023-11-04T16:00Z,False,False,True,228,Clemson Tigers,31,87,Notre Dame Fighting Irish,23,espn
+401525545,2023,2,10,2023-11-04T16:00Z,False,False,True,153,North Carolina Tar Heels,59,2097,Campbell Fighting Camels,7,espn
+401525884,2023,2,10,2023-11-04T16:00Z,False,True,True,251,Texas Longhorns,33,2306,Kansas State Wildcats,30,espn
+401540009,2023,2,10,2023-11-04T16:00Z,False,True,True,2529,Sacred Heart Pioneers,31,2115,Central Connecticut Blue Devils,24,espn
+401540017,2023,2,10,2023-11-04T16:00Z,False,True,True,2681,Wagner Seahawks,26,2184,Duquesne Dukes,34,espn
+401540024,2023,2,10,2023-11-04T16:00Z,False,True,True,2598,St. Francis (PA) Red Flash,28,2341,Long Island University Sharks,29,espn
+401540071,2023,2,10,2023-11-04T16:00Z,False,True,True,2329,Lehigh Mountain Hawks,24,107,Holy Cross Crusaders,28,espn
+401540296,2023,2,10,2023-11-04T16:00Z,False,True,True,225,Brown Bears,17,43,Yale Bulldogs,36,espn
+401540518,2023,2,10,2023-11-04T16:00Z,False,True,True,2368,Marist Red Foxes,3,2181,Drake Bulldogs,10,espn
+401540557,2023,2,10,2023-11-04T16:00Z,False,True,True,2506,Presbyterian Blue Hose,13,301,San Diego Toreros,23,espn
+401540075,2023,2,10,2023-11-04T16:30Z,False,True,True,322,Lafayette Leopards,34,2142,Colgate Raiders,37,espn
+401540343,2023,2,10,2023-11-04T16:30Z,False,True,True,171,Columbia Lions,24,108,Harvard Crimson,38,espn
+401525451,2023,2,10,2023-11-04T17:00Z,False,False,True,2534,Sam Houston Bearkats,24,338,Kennesaw State Owls,21,espn
+401539975,2023,2,10,2023-11-04T17:00Z,False,True,True,2415,Morgan State Bears,24,2169,Delaware State Hornets,17,espn
+401540054,2023,2,10,2023-11-04T17:00Z,False,True,True,2230,Fordham Rams,27,2083,Bucknell Bison,21,espn
+401540304,2023,2,10,2023-11-04T17:00Z,False,True,True,282,Indiana State Sycamores,7,2754,Youngstown State Penguins,19,espn
+401540328,2023,2,10,2023-11-04T17:00Z,False,True,True,48,Delaware Blue Hens,27,2210,Elon Phoenix,33,espn
+401540331,2023,2,10,2023-11-04T17:00Z,False,True,True,219,Pennsylvania Quakers,23,172,Cornell Big Red,8,espn
+401540404,2023,2,10,2023-11-04T17:00Z,False,True,True,56,Stetson Hatters,41,2166,Davidson Wildcats,61,espn
+401540420,2023,2,10,2023-11-04T17:00Z,False,True,True,311,Maine Black Bears,35,2261,Hampton Pirates,42,espn
+401540427,2023,2,10,2023-11-04T17:00Z,False,True,True,2803,Bryant Bulldogs,44,2241,Gardner-Webb Runnin' Bulldogs,45,espn
+401540505,2023,2,10,2023-11-04T17:00Z,False,True,True,2405,Monmouth Hawks,56,2619,Stony Brook Seawolves,17,espn
+401540533,2023,2,10,2023-11-04T17:00Z,False,True,True,160,New Hampshire Wildcats,33,222,Villanova Wildcats,45,espn
+401540546,2023,2,10,2023-11-04T17:00Z,False,True,True,2448,North Carolina A&T Aggies,32,119,Towson Tigers,42,espn
+401540595,2023,2,10,2023-11-04T17:00Z,False,True,True,2193,East Tennessee State Buccaneers,24,2678,VMI Keydets,31,espn
+401540617,2023,2,10,2023-11-04T17:00Z,False,True,True,399,UAlbany Great Danes,24,2729,William & Mary Tribe,8,espn
+401540589,2023,2,10,2023-11-04T17:30Z,False,True,True,236,Chattanooga Mocs,14,231,Furman Paladins,17,espn
+401524049,2023,2,10,2023-11-04T18:00Z,False,True,True,254,Utah Utes,55,9,Arizona State Sun Devils,3,espn
+401525542,2023,2,10,2023-11-04T18:00Z,False,True,True,258,Virginia Cavaliers,17,59,Georgia Tech Yellow Jackets,45,espn
+401531392,2023,2,10,2023-11-04T18:00Z,False,True,True,218,Temple Owls,32,2426,Navy Midshipmen,18,espn
+401540112,2023,2,10,2023-11-04T18:00Z,False,True,True,2010,Alabama A&M Bulldogs,28,50,Florida A&M Rattlers,42,espn
+401540367,2023,2,10,2023-11-04T18:00Z,False,True,True,93,Murray State Racers,31,155,North Dakota Fighting Hawks,45,espn
+401540444,2023,2,10,2023-11-04T18:00Z,False,True,True,79,Southern Illinois Salukis,7,233,South Dakota Coyotes,14,espn
+401540460,2023,2,10,2023-11-04T18:00Z,False,True,True,2674,Valparaiso Beacons,21,2168,Dayton Flyers,7,espn
+401540498,2023,2,10,2023-11-04T18:00Z,False,True,True,2546,Southeast Missouri State Redhawks,20,2523,Robert Morris Colonials,21,espn
+401540551,2023,2,10,2023-11-04T18:00Z,False,True,True,2413,Morehead State Eagles,7,2086,Butler Bulldogs,49,espn
+401540614,2023,2,10,2023-11-04T18:00Z,False,True,True,2643,The Citadel Bulldogs,16,2382,Mercer Bears,38,espn
+401540807,2023,2,10,2023-11-04T18:00Z,False,True,True,2460,Northern Iowa Panthers,50,2710,Western Illinois Leathernecks,6,espn
+401520361,2023,2,10,2023-11-04T18:30Z,True,False,True,2005,Air Force Falcons,3,349,Army Black Knights,23,espn
+401540536,2023,2,10,2023-11-04T18:30Z,False,True,True,2635,Tennessee Tech Golden Eagles,41,2630,UT Martin Skyhawks,44,espn
+401531383,2023,2,10,2023-11-04T19:00Z,False,True,True,5,UAB Blazers,45,2226,Florida Atlantic Owls,42,espn
+401531399,2023,2,10,2023-11-04T19:00Z,False,True,True,249,North Texas Mean Green,29,2636,UTSA Roadrunners,37,espn
+401531425,2023,2,10,2023-11-04T19:00Z,False,True,True,235,Memphis Tigers,59,58,South Florida Bulls,50,espn
+401531908,2023,2,10,2023-11-04T19:00Z,False,True,True,2032,Arkansas State Red Wolves,37,309,Louisiana Ragin' Cajuns,17,espn
+401540107,2023,2,10,2023-11-04T19:00Z,False,True,True,2623,Missouri State Bears,35,2287,Illinois State Redbirds,36,espn
+401540130,2023,2,10,2023-11-04T19:00Z,False,True,True,2016,Alcorn State Braves,44,2582,Southern Jaguars,21,espn
+401540138,2023,2,10,2023-11-04T19:00Z,False,True,True,2504,Prairie View A&M Panthers,38,2029,Arkansas-Pine Bluff Golden Lions,14,espn
+401540162,2023,2,10,2023-11-04T19:00Z,False,True,True,2296,Jackson State Tigers,21,2640,Texas Southern Tigers,19,espn
+401540210,2023,2,10,2023-11-04T19:00Z,False,False,True,253,Southern Utah Thunderbirds,35,124179,Lincoln (CA) Oaklanders,6,espn
+401540224,2023,2,10,2023-11-04T19:00Z,False,True,True,2000,Abilene Christian Wildcats,24,3101,Utah Tech Trailblazers,7,espn
+401540248,2023,2,10,2023-11-04T19:00Z,False,True,True,2458,Northern Colorado Bears,13,70,Idaho Vandals,27,espn
+401540360,2023,2,10,2023-11-04T19:00Z,False,True,True,2466,Northwestern State Demons,0,2277,Houston Christian Huskies,1,espn
+401540386,2023,2,10,2023-11-04T19:00Z,False,True,True,2571,South Dakota State Jackrabbits,33,2449,North Dakota State Bison,16,espn
+401540481,2023,2,10,2023-11-04T19:00Z,False,True,True,2815,Lindenwood Lions,10,2197,Eastern Illinois Panthers,16,espn
+401540626,2023,2,10,2023-11-04T19:00Z,False,True,True,2747,Wofford Terriers,25,2717,Western Carolina Catamounts,28,espn
+401553854,2023,2,10,2023-11-04T19:00Z,False,True,True,147,Montana State Bobcats,45,2464,Northern Arizona Lumberjacks,21,espn
+401520364,2023,2,10,2023-11-04T19:30Z,False,True,True,61,Georgia Bulldogs,30,142,Missouri Tigers,21,espn
+401520367,2023,2,10,2023-11-04T19:30Z,False,True,True,120,Maryland Terrapins,15,213,Penn State Nittany Lions,51,espn
+401520370,2023,2,10,2023-11-04T19:30Z,False,True,True,135,Minnesota Golden Gophers,26,356,Illinois Fighting Illini,27,espn
+401520373,2023,2,10,2023-11-04T19:30Z,True,True,True,77,Northwestern Wildcats,7,2294,Iowa Hawkeyes,10,espn
+401520400,2023,2,10,2023-11-04T19:30Z,False,False,True,113,Massachusetts Minutemen,31,2771,Merrimack Warriors,21,espn
+401525541,2023,2,10,2023-11-04T19:30Z,False,True,True,221,Pittsburgh Panthers,7,52,Florida State Seminoles,24,espn
+401525543,2023,2,10,2023-11-04T19:30Z,False,True,True,97,Louisville Cardinals,34,259,Virginia Tech Hokies,3,espn
+401525880,2023,2,10,2023-11-04T19:30Z,False,True,True,239,Baylor Bears,24,248,Houston Cougars,25,espn
+401525881,2023,2,10,2023-11-04T19:30Z,False,True,True,2132,Cincinnati Bearcats,26,2116,UCF Knights,28,espn
+401525883,2023,2,10,2023-11-04T19:30Z,False,True,True,197,Oklahoma State Cowboys,27,201,Oklahoma Sooners,24,espn
+401531374,2023,2,10,2023-11-04T19:30Z,False,True,True,151,East Carolina Pirates,10,2655,Tulane Green Wave,13,espn
+401531906,2023,2,10,2023-11-04T19:30Z,False,True,True,2247,Georgia State Panthers,14,256,James Madison Dukes,42,espn
+401531907,2023,2,10,2023-11-04T19:30Z,False,True,True,295,Old Dominion Monarchs,24,324,Coastal Carolina Chanticleers,28,espn
+401534856,2023,2,10,2023-11-04T19:30Z,False,True,True,2569,South Carolina State Bulldogs,27,47,Howard Bison,24,espn
+401539991,2023,2,10,2023-11-04T19:30Z,False,True,True,2428,North Carolina Central Eagles,38,2450,Norfolk State Spartans,24,espn
+401520379,2023,2,10,2023-11-04T20:00Z,False,True,True,238,Vanderbilt Commodores,15,2,Auburn Tigers,31,espn
+401531343,2023,2,10,2023-11-04T20:00Z,False,True,True,202,Tulsa Golden Hurricane,26,2429,Charlotte 49ers,33,espn
+401531909,2023,2,10,2023-11-04T20:00Z,False,True,True,2572,Southern Miss Golden Eagles,24,2433,UL Monroe Warhawks,7,espn
+401532610,2023,2,10,2023-11-04T20:00Z,False,True,True,2440,Nevada Wolf Pack,14,62,Hawai'i Rainbow Warriors,27,espn
+401540232,2023,2,10,2023-11-04T20:00Z,False,True,True,331,Eastern Washington Eagles,48,13,Cal Poly Mustangs,13,espn
+401540380,2023,2,10,2023-11-04T20:00Z,False,True,True,2320,Lamar Cardinals,41,2837,Texas A&M-Commerce Lions,21,espn
+401540395,2023,2,10,2023-11-04T20:00Z,False,True,True,2545,SE Louisiana Lions,38,2377,McNeese Cowboys,24,espn
+401540476,2023,2,10,2023-11-04T20:00Z,False,True,True,2127,Charleston Southern Buccaneers,35,2634,Tennessee State Tigers,21,espn
+401544202,2023,2,10,2023-11-04T20:00Z,False,True,True,2916,Incarnate Word Cardinals,32,2447,Nicholls Colonels,45,espn
+401531910,2023,2,10,2023-11-04T21:00Z,False,True,True,326,Texas State Bobcats,45,290,Georgia Southern Eagles,24,espn
+401540121,2023,2,10,2023-11-04T21:00Z,True,True,True,2011,Alabama State Hornets,17,2755,Grambling Tigers,6,espn
+401540180,2023,2,10,2023-11-04T21:00Z,False,True,True,2198,Eastern Kentucky Colonels,30,2046,Austin Peay Governors,33,espn
+401540190,2023,2,10,2023-11-04T21:00Z,False,True,True,2453,North Alabama Lions,14,2110,Central Arkansas Bears,27,espn
+401524047,2023,2,10,2023-11-04T21:30Z,False,True,True,2483,Oregon Ducks,63,25,California Golden Bears,19,espn
+401520366,2023,2,10,2023-11-04T22:00Z,False,True,True,2335,Liberty Flames,56,2348,Louisiana Tech Bulldogs,30,espn
+401520372,2023,2,10,2023-11-04T22:00Z,False,True,True,166,New Mexico State Aggies,13,2393,Middle Tennessee Blue Raiders,7,espn
+401531905,2023,2,10,2023-11-04T22:00Z,False,True,True,2026,Appalachian State Mountaineers,31,276,Marshall Thundering Herd,9,espn
+401532611,2023,2,10,2023-11-04T22:00Z,False,True,True,167,New Mexico Lobos,14,2439,UNLV Rebels,56,espn
+401540256,2023,2,10,2023-11-04T22:00Z,False,True,True,304,Idaho State Bengals,21,2692,Weber State Wildcats,33,espn
+401525882,2023,2,10,2023-11-04T23:00Z,False,True,True,66,Iowa State Cyclones,21,2305,Kansas Jayhawks,28,espn
+401525885,2023,2,10,2023-11-04T23:00Z,False,True,True,277,West Virginia Mountaineers,37,252,BYU Cougars,7,espn
+401532612,2023,2,10,2023-11-04T23:00Z,False,True,True,21,San Diego State Aztecs,24,328,Utah State Aggies,32,espn
+401540217,2023,2,10,2023-11-04T23:00Z,False,True,True,2627,Tarleton State Texans,59,2617,Stephen F. Austin Lumberjacks,17,espn
+401540284,2023,2,10,2023-11-04T23:00Z,False,True,True,302,UC Davis Aggies,37,2502,Portland State Vikings,23,espn
+401520368,2023,2,10,2023-11-04T23:30Z,False,True,True,130,Michigan Wolverines,41,2509,Purdue Boilermakers,13,espn
+401520371,2023,2,10,2023-11-04T23:30Z,False,True,True,344,Mississippi State Bulldogs,3,96,Kentucky Wildcats,24,espn
+401524048,2023,2,10,2023-11-04T23:30Z,False,True,True,30,USC Trojans,42,264,Washington Huskies,52,espn
+401531440,2023,2,10,2023-11-04T23:30Z,False,True,True,242,Rice Owls,31,2567,SMU Mustangs,36,espn
+401520362,2023,2,10,2023-11-04T23:45Z,False,True,True,333,Alabama Crimson Tide,42,99,LSU Tigers,28,espn
+401525544,2023,2,10,2023-11-05T00:00Z,False,True,True,152,NC State Wolfpack,20,2390,Miami Hurricanes,6,espn
+401540263,2023,2,10,2023-11-05T00:00Z,False,True,True,149,Montana Grizzlies,34,16,Sacramento State Hornets,7,espn
+401520378,2023,2,10,2023-11-05T01:00Z,False,True,True,2638,UTEP Miners,13,98,Western Kentucky Hilltoppers,21,espn
+401524050,2023,2,10,2023-11-05T01:00Z,False,True,True,265,Washington State Cougars,7,24,Stanford Cardinal,10,espn
+401524046,2023,2,10,2023-11-05T02:00Z,False,True,True,38,Colorado Buffaloes,19,204,Oregon State Beavers,26,espn
+401532608,2023,2,10,2023-11-05T02:00Z,False,True,True,278,Fresno State Bulldogs,37,68,Boise State Broncos,30,espn
+401524045,2023,2,10,2023-11-05T02:30Z,False,True,True,12,Arizona Wildcats,27,26,UCLA Bruins,10,espn
+401532437,2023,2,11,2023-11-08T00:00Z,False,True,True,2459,Northern Illinois Huskies,17,2050,Ball State Cardinals,20,espn
+401532438,2023,2,11,2023-11-08T00:00Z,False,True,True,2711,Western Michigan Broncos,38,2117,Central Michigan Chippewas,28,espn
+401532439,2023,2,11,2023-11-08T00:30Z,False,True,True,2084,Buffalo Bulls,10,195,Ohio Bobcats,20,espn
+401532441,2023,2,11,2023-11-09T00:00Z,False,True,True,193,Miami (OH) RedHawks,19,2006,Akron Zips,0,espn
+401532442,2023,2,11,2023-11-09T00:00Z,False,True,True,2309,Kent State Golden Flashes,19,189,Bowling Green Falcons,49,espn
+401532440,2023,2,11,2023-11-09T00:30Z,False,True,True,2649,Toledo Rockets,49,2199,Eastern Michigan Eagles,23,espn
+401525546,2023,2,11,2023-11-10T00:30Z,False,True,True,97,Louisville Cardinals,31,258,Virginia Cavaliers,24,espn
+401531911,2023,2,11,2023-11-10T00:30Z,False,True,True,309,Louisiana Ragin' Cajuns,31,2572,Southern Miss Golden Eagles,34,espn
+401531437,2023,2,11,2023-11-11T02:00Z,False,True,True,2567,SMU Mustangs,45,249,North Texas Mean Green,21,espn
+401540139,2023,2,11,2023-11-11T02:00Z,False,True,True,2029,Arkansas-Pine Bluff Golden Lions,14,2755,Grambling Tigers,43,espn
+401532618,2023,2,11,2023-11-11T03:45Z,False,True,True,2439,UNLV Rebels,34,2751,Wyoming Cowboys,14,espn
+401520381,2023,2,11,2023-11-11T17:00Z,False,False,True,349,Army Black Knights,17,107,Holy Cross Crusaders,14,espn
+401520383,2023,2,11,2023-11-11T17:00Z,False,True,True,356,Illinois Fighting Illini,48,84,Indiana Hoosiers,45,espn
+401520386,2023,2,11,2023-11-11T17:00Z,False,True,True,96,Kentucky Wildcats,21,333,Alabama Crimson Tide,49,espn
+401520392,2023,2,11,2023-11-11T17:00Z,False,True,True,158,Nebraska Cornhuskers,10,120,Maryland Terrapins,13,espn
+401520394,2023,2,11,2023-11-11T17:00Z,False,True,True,213,Penn State Nittany Lions,15,130,Michigan Wolverines,24,espn
+401520396,2023,2,11,2023-11-11T17:00Z,False,True,True,2579,South Carolina Gamecocks,47,238,Vanderbilt Commodores,6,espn
+401525547,2023,2,11,2023-11-11T17:00Z,False,True,True,103,Boston College Eagles,22,259,Virginia Tech Hokies,48,espn
+401525548,2023,2,11,2023-11-11T17:00Z,False,True,True,228,Clemson Tigers,42,59,Georgia Tech Yellow Jackets,21,espn
+401525888,2023,2,11,2023-11-11T17:00Z,False,True,True,2305,Kansas Jayhawks,13,2641,Texas Tech Red Raiders,16,espn
+401531344,2023,2,11,2023-11-11T17:00Z,False,True,True,2655,Tulane Green Wave,24,202,Tulsa Golden Hurricane,22,espn
+401531393,2023,2,11,2023-11-11T17:00Z,False,True,True,58,South Florida Bulls,27,218,Temple Owls,23,espn
+401539976,2023,2,11,2023-11-11T17:00Z,False,True,True,2169,Delaware State Hornets,21,2450,Norfolk State Spartans,44,espn
+401539985,2023,2,11,2023-11-11T17:00Z,False,True,True,2569,South Carolina State Bulldogs,17,2415,Morgan State Bears,20,espn
+401540010,2023,2,11,2023-11-11T17:00Z,False,True,True,2771,Merrimack Warriors,35,2115,Central Connecticut Blue Devils,24,espn
+401540018,2023,2,11,2023-11-11T17:00Z,False,True,True,2184,Duquesne Dukes,28,284,Stonehill Skyhawks,33,espn
+401540025,2023,2,11,2023-11-11T17:00Z,False,True,True,2341,Long Island University Sharks,49,2681,Wagner Seahawks,14,espn
+401540108,2023,2,11,2023-11-11T17:00Z,False,True,True,2287,Illinois State Redbirds,44,93,Murray State Racers,7,espn
+401540453,2023,2,11,2023-11-11T17:00Z,False,True,True,2754,Youngstown State Penguins,0,2571,South Dakota State Jackrabbits,34,espn
+401540477,2023,2,11,2023-11-11T17:00Z,False,True,True,2523,Robert Morris Colonials,14,2127,Charleston Southern Buccaneers,12,espn
+401540506,2023,2,11,2023-11-11T17:00Z,False,True,True,2405,Monmouth Hawks,24,160,New Hampshire Wildcats,31,espn
+401544198,2023,2,11,2023-11-11T17:00Z,False,True,True,163,Princeton Tigers,28,43,Yale Bulldogs,36,espn
+401540076,2023,2,11,2023-11-11T17:30Z,False,True,True,322,Lafayette Leopards,24,2230,Fordham Rams,16,espn
+401540297,2023,2,11,2023-11-11T17:30Z,False,True,True,171,Columbia Lions,14,225,Brown Bears,21,espn
+401520388,2023,2,11,2023-11-11T18:00Z,False,False,True,2335,Liberty Flames,38,295,Old Dominion Monarchs,10,espn
+401540055,2023,2,11,2023-11-11T18:00Z,False,True,True,2083,Bucknell Bison,47,46,Georgetown Hoyas,50,espn
+401540084,2023,2,11,2023-11-11T18:00Z,False,True,True,2142,Colgate Raiders,37,2329,Lehigh Mountain Hawks,21,espn
+401540113,2023,2,11,2023-11-11T18:00Z,False,True,True,2065,Bethune-Cookman Wildcats,31,2010,Alabama A&M Bulldogs,14,espn
+401540305,2023,2,11,2023-11-11T18:00Z,False,True,True,282,Indiana State Sycamores,27,2710,Western Illinois Leathernecks,6,espn
+401540318,2023,2,11,2023-11-11T18:00Z,False,True,True,2097,Campbell Fighting Camels,7,48,Delaware Blue Hens,45,espn
+401540344,2023,2,11,2023-11-11T18:00Z,False,True,True,108,Harvard Crimson,25,219,Pennsylvania Quakers,23,espn
+401540374,2023,2,11,2023-11-11T18:00Z,False,True,True,233,South Dakota Coyotes,14,155,North Dakota Fighting Hawks,10,espn
+401540405,2023,2,11,2023-11-11T18:00Z,False,True,True,2413,Morehead State Eagles,47,2166,Davidson Wildcats,17,espn
+401540421,2023,2,11,2023-11-11T18:00Z,False,True,True,2261,Hampton Pirates,10,2729,William & Mary Tribe,31,espn
+401540482,2023,2,11,2023-11-11T18:00Z,False,True,True,2197,Eastern Illinois Panthers,30,2634,Tennessee State Tigers,17,espn
+401540512,2023,2,11,2023-11-11T18:00Z,False,True,True,2168,Dayton Flyers,35,2368,Marist Red Foxes,6,espn
+401540547,2023,2,11,2023-11-11T18:00Z,False,True,True,227,Rhode Island Rams,31,2448,North Carolina A&T Aggies,24,espn
+401540568,2023,2,11,2023-11-11T18:00Z,False,True,True,2674,Valparaiso Beacons,23,56,Stetson Hatters,20,espn
+401540577,2023,2,11,2023-11-11T18:00Z,False,True,True,2619,Stony Brook Seawolves,20,399,UAlbany Great Danes,38,espn
+401540580,2023,2,11,2023-11-11T18:00Z,False,True,True,222,Villanova Wildcats,33,119,Towson Tigers,10,espn
+401540596,2023,2,11,2023-11-11T18:00Z,False,True,True,2717,Western Carolina Catamounts,58,2193,East Tennessee State Buccaneers,7,espn
+401540332,2023,2,11,2023-11-11T18:30Z,False,True,True,159,Dartmouth Big Green,30,172,Cornell Big Red,14,espn
+401540603,2023,2,11,2023-11-11T18:30Z,False,True,True,231,Furman Paladins,37,2678,VMI Keydets,3,espn
+401520385,2023,2,11,2023-11-11T19:00Z,False,False,True,256,James Madison Dukes,44,41,UConn Huskies,6,espn
+401524052,2023,2,11,2023-11-11T19:00Z,False,True,True,38,Colorado Buffaloes,31,12,Arizona Wildcats,34,espn
+401525551,2023,2,11,2023-11-11T19:00Z,False,True,True,154,Wake Forest Demon Deacons,6,152,NC State Wolfpack,26,espn
+401531408,2023,2,11,2023-11-11T19:00Z,False,True,True,2429,Charlotte 49ers,38,235,Memphis Tigers,44,espn
+401531913,2023,2,11,2023-11-11T19:00Z,False,True,True,2247,Georgia State Panthers,14,2026,Appalachian State Mountaineers,42,espn
+401531915,2023,2,11,2023-11-11T19:00Z,False,True,True,2433,UL Monroe Warhawks,14,2653,Troy Trojans,45,espn
+401540181,2023,2,11,2023-11-11T19:00Z,False,True,True,2046,Austin Peay Governors,30,3101,Utah Tech Trailblazers,17,espn
+401540415,2023,2,11,2023-11-11T19:00Z,False,True,True,257,Richmond Spiders,38,2210,Elon Phoenix,24,espn
+401540428,2023,2,11,2023-11-11T19:00Z,False,True,True,2815,Lindenwood Lions,3,2803,Bryant Bulldogs,38,espn
+401540519,2023,2,11,2023-11-11T19:00Z,False,True,True,2181,Drake Bulldogs,16,2506,Presbyterian Blue Hose,14,espn
+401540621,2023,2,11,2023-11-11T19:00Z,False,True,True,2643,The Citadel Bulldogs,3,2747,Wofford Terriers,11,espn
+401540487,2023,2,11,2023-11-11T19:30Z,False,True,True,2635,Tennessee Tech Golden Eagles,0,2241,Gardner-Webb Runnin' Bulldogs,35,espn
+401520387,2023,2,11,2023-11-11T20:00Z,False,True,True,2348,Louisiana Tech Bulldogs,27,2534,Sam Houston Bearkats,42,espn
+401525889,2023,2,11,2023-11-11T20:00Z,False,True,True,2306,Kansas State Wildcats,59,239,Baylor Bears,25,espn
+401532615,2023,2,11,2023-11-11T20:00Z,False,True,True,328,Utah State Aggies,41,2440,Nevada Wolf Pack,24,espn
+401540122,2023,2,11,2023-11-11T20:00Z,False,True,True,2400,Mississippi Valley State Delta Devils,3,2011,Alabama State Hornets,20,espn
+401540169,2023,2,11,2023-11-11T20:00Z,False,True,True,2582,Southern Jaguars,21,2504,Prairie View A&M Panthers,27,espn
+401540218,2023,2,11,2023-11-11T20:00Z,False,True,True,2000,Abilene Christian Wildcats,30,2627,Tarleton State Texans,31,espn
+401540242,2023,2,11,2023-11-11T20:00Z,False,True,True,147,Montana State Bobcats,57,331,Eastern Washington Eagles,14,espn
+401540249,2023,2,11,2023-11-11T20:00Z,False,True,True,2692,Weber State Wildcats,31,70,Idaho Vandals,29,espn
+401540277,2023,2,11,2023-11-11T20:00Z,False,True,True,2464,Northern Arizona Lumberjacks,28,2458,Northern Colorado Bears,7,espn
+401540352,2023,2,11,2023-11-11T20:00Z,False,True,True,2623,Missouri State Bears,35,2460,Northern Iowa Panthers,16,espn
+401540433,2023,2,11,2023-11-11T20:00Z,False,True,True,2916,Incarnate Word Cardinals,1,2466,Northwestern State Demons,0,espn
+401540502,2023,2,11,2023-11-11T20:00Z,False,True,True,2630,UT Martin Skyhawks,41,2546,Southeast Missouri State Redhawks,14,espn
+401540610,2023,2,11,2023-11-11T20:00Z,False,False,True,338,Kennesaw State Owls,63,2355,Virginia Lynchburg Dragons,3,espn
+401540615,2023,2,11,2023-11-11T20:00Z,False,True,True,2382,Mercer Bears,28,2535,Samford Bulldogs,21,espn
+401520384,2023,2,11,2023-11-11T20:30Z,False,True,True,2294,Iowa Hawkeyes,22,164,Rutgers Scarlet Knights,0,espn
+401520390,2023,2,11,2023-11-11T20:30Z,False,True,True,2393,Middle Tennessee Blue Raiders,40,2229,Florida International Panthers,6,espn
+401520391,2023,2,11,2023-11-11T20:30Z,False,True,True,142,Missouri Tigers,36,2633,Tennessee Volunteers,7,espn
+401520395,2023,2,11,2023-11-11T20:30Z,False,True,True,2509,Purdue Boilermakers,49,135,Minnesota Golden Gophers,30,espn
+401520398,2023,2,11,2023-11-11T20:30Z,False,True,True,275,Wisconsin Badgers,10,77,Northwestern Wildcats,24,espn
+401520399,2023,2,11,2023-11-11T20:30Z,False,True,True,98,Western Kentucky Hilltoppers,29,166,New Mexico State Aggies,38,espn
+401524056,2023,2,11,2023-11-11T20:30Z,False,True,True,264,Washington Huskies,35,254,Utah Utes,28,espn
+401525550,2023,2,11,2023-11-11T20:30Z,False,True,True,52,Florida State Seminoles,27,2390,Miami Hurricanes,20,espn
+401525552,2023,2,11,2023-11-11T20:30Z,True,True,True,183,Syracuse Orange,28,221,Pittsburgh Panthers,13,espn
+401525892,2023,2,11,2023-11-11T20:30Z,False,True,True,2116,UCF Knights,45,197,Oklahoma State Cowboys,3,espn
+401531384,2023,2,11,2023-11-11T20:30Z,False,True,True,2426,Navy Midshipmen,31,5,UAB Blazers,6,espn
+401531912,2023,2,11,2023-11-11T20:30Z,False,True,True,324,Coastal Carolina Chanticleers,31,326,Texas State Bobcats,23,espn
+401534857,2023,2,11,2023-11-11T20:30Z,False,True,True,47,Howard Bison,50,2428,North Carolina Central Eagles,20,espn
+401540387,2023,2,11,2023-11-11T20:30Z,False,True,True,2449,North Dakota State Bison,34,79,Southern Illinois Salukis,10,espn
+401520380,2023,2,11,2023-11-11T21:00Z,False,True,True,8,Arkansas Razorbacks,10,2,Auburn Tigers,48,espn
+401524051,2023,2,11,2023-11-11T21:00Z,False,True,True,25,California Golden Bears,42,265,Washington State Cougars,39,espn
+401531416,2023,2,11,2023-11-11T21:00Z,False,True,True,2226,Florida Atlantic Owls,7,151,East Carolina Pirates,22,espn
+401540381,2023,2,11,2023-11-11T21:00Z,False,True,True,2447,Nicholls Colonels,37,2320,Lamar Cardinals,24,espn
+401540560,2023,2,11,2023-11-11T21:00Z,False,True,True,301,San Diego Toreros,14,2900,St. Thomas-Minnesota Tommies,20,espn
+401540436,2023,2,11,2023-11-11T21:30Z,False,True,True,2837,Texas A&M-Commerce Lions,14,2545,SE Louisiana Lions,52,espn
+401531916,2023,2,11,2023-11-11T22:00Z,False,True,True,6,South Alabama Jaguars,21,2032,Arkansas State Red Wolves,14,espn
+401540191,2023,2,11,2023-11-11T22:00Z,False,True,True,2110,Central Arkansas Bears,27,2198,Eastern Kentucky Colonels,24,espn
+401540211,2023,2,11,2023-11-11T22:00Z,False,True,True,2617,Stephen F. Austin Lumberjacks,17,253,Southern Utah Thunderbirds,45,espn
+401540233,2023,2,11,2023-11-11T22:00Z,False,True,True,16,Sacramento State Hornets,41,13,Cal Poly Mustangs,30,espn
+401524054,2023,2,11,2023-11-11T22:30Z,False,True,True,204,Oregon State Beavers,62,24,Stanford Cardinal,17,espn
+401540154,2023,2,11,2023-11-11T23:00Z,False,False,True,50,Florida A&M Rattlers,28,124179,Lincoln (CA) Oaklanders,0,espn
+401540257,2023,2,11,2023-11-11T23:00Z,False,True,True,304,Idaho State Bengals,14,302,UC Davis Aggies,21,espn
+401520382,2023,2,11,2023-11-12T00:00Z,False,True,True,61,Georgia Bulldogs,52,145,Ole Miss Rebels,17,espn
+401525887,2023,2,11,2023-11-12T00:00Z,False,True,True,248,Houston Cougars,14,2132,Cincinnati Bearcats,24,espn
+401525890,2023,2,11,2023-11-12T00:00Z,False,True,True,201,Oklahoma Sooners,59,277,West Virginia Mountaineers,20,espn
+401531914,2023,2,11,2023-11-12T00:00Z,False,True,True,276,Marshall Thundering Herd,38,290,Georgia Southern Eagles,33,espn
+401532617,2023,2,11,2023-11-12T00:00Z,False,True,True,36,Colorado State Rams,22,21,San Diego State Aztecs,19,espn
+401520389,2023,2,11,2023-11-12T00:30Z,False,True,True,99,LSU Tigers,52,57,Florida Gators,35,espn
+401520393,2023,2,11,2023-11-12T00:30Z,False,True,True,194,Ohio State Buckeyes,38,127,Michigan State Spartans,3,espn
+401520397,2023,2,11,2023-11-12T00:30Z,False,True,True,245,Texas A&M Aggies,51,344,Mississippi State Bulldogs,10,espn
+401525891,2023,2,11,2023-11-12T00:30Z,False,True,True,2628,TCU Horned Frogs,26,251,Texas Longhorns,29,espn
+401531400,2023,2,11,2023-11-12T00:30Z,False,True,True,2636,UTSA Roadrunners,34,242,Rice Owls,14,espn
+401525549,2023,2,11,2023-11-12T01:00Z,False,True,True,153,North Carolina Tar Heels,47,150,Duke Blue Devils,45,espn
+401540361,2023,2,11,2023-11-12T01:00Z,False,True,True,2377,McNeese Cowboys,24,2277,Houston Christian Huskies,35,espn
+401524055,2023,2,11,2023-11-12T02:00Z,False,True,True,26,UCLA Bruins,7,9,Arizona State Sun Devils,17,espn
+401540264,2023,2,11,2023-11-12T02:00Z,False,True,True,2502,Portland State Vikings,10,149,Montana Grizzlies,34,espn
+401532616,2023,2,11,2023-11-12T03:00Z,False,True,True,68,Boise State Broncos,42,167,New Mexico Lobos,14,espn
+401525886,2023,2,11,2023-11-12T03:15Z,False,True,True,252,BYU Cougars,13,66,Iowa State Cyclones,45,espn
+401524053,2023,2,11,2023-11-12T03:30Z,False,True,True,2483,Oregon Ducks,36,30,USC Trojans,27,espn
+401532614,2023,2,11,2023-11-12T03:30Z,False,True,True,23,San José State Spartans,42,278,Fresno State Bulldogs,18,espn
+401532613,2023,2,11,2023-11-12T04:00Z,False,True,True,62,Hawai'i Rainbow Warriors,27,2005,Air Force Falcons,13,espn
+401540131,2023,2,11,2023-11-12T20:00Z,False,True,True,2640,Texas Southern Tigers,44,2016,Alcorn State Braves,10,espn
+401532443,2023,2,12,2023-11-15T00:00Z,False,True,True,189,Bowling Green Falcons,31,2649,Toledo Rockets,32,espn
+401532444,2023,2,12,2023-11-15T00:00Z,False,True,True,2459,Northern Illinois Huskies,24,2711,Western Michigan Broncos,0,espn
+401532445,2023,2,12,2023-11-15T00:00Z,False,True,True,2199,Eastern Michigan Eagles,30,2006,Akron Zips,27,espn
+401532446,2023,2,12,2023-11-16T00:00Z,False,True,True,195,Ohio Bobcats,34,2117,Central Michigan Chippewas,20,espn
+401532447,2023,2,12,2023-11-16T00:00Z,False,True,True,193,Miami (OH) RedHawks,23,2084,Buffalo Bulls,10,espn
+401525553,2023,2,12,2023-11-17T00:00Z,False,True,True,221,Pittsburgh Panthers,24,103,Boston College Eagles,16,espn
+401540114,2023,2,12,2023-11-17T00:00Z,False,True,True,2010,Alabama A&M Bulldogs,30,2400,Mississippi Valley State Delta Devils,21,espn
+401540437,2023,2,12,2023-11-17T00:00Z,False,True,True,2545,SE Louisiana Lions,16,2447,Nicholls Colonels,21,espn
+401531401,2023,2,12,2023-11-18T02:00Z,False,True,True,2636,UTSA Roadrunners,49,58,South Florida Bulls,21,espn
+401524057,2023,2,12,2023-11-18T03:30Z,False,True,True,265,Washington State Cougars,56,38,Colorado Buffaloes,14,espn
+401520401,2023,2,12,2023-11-18T17:00Z,False,False,True,333,Alabama Crimson Tide,66,236,Chattanooga Mocs,10,espn
+401520403,2023,2,12,2023-11-18T17:00Z,False,False,True,349,Army Black Knights,28,324,Coastal Carolina Chanticleers,21,espn
+401520405,2023,2,12,2023-11-18T17:00Z,False,True,True,84,Indiana Hoosiers,21,127,Michigan State Spartans,24,espn
+401520410,2023,2,12,2023-11-18T17:00Z,False,True,True,120,Maryland Terrapins,24,130,Michigan Wolverines,31,espn
+401520412,2023,2,12,2023-11-18T17:00Z,False,False,True,344,Mississippi State Bulldogs,41,2572,Southern Miss Golden Eagles,20,espn
+401520414,2023,2,12,2023-11-18T17:00Z,False,True,True,77,Northwestern Wildcats,23,2509,Purdue Boilermakers,15,espn
+401520416,2023,2,12,2023-11-18T17:00Z,False,False,True,145,Ole Miss Rebels,35,2433,UL Monroe Warhawks,3,espn
+401520417,2023,2,12,2023-11-18T17:00Z,False,True,True,213,Penn State Nittany Lions,27,164,Rutgers Scarlet Knights,6,espn
+401520420,2023,2,12,2023-11-18T17:00Z,False,False,True,245,Texas A&M Aggies,38,2000,Abilene Christian Wildcats,10,espn
+401520421,2023,2,12,2023-11-18T17:00Z,False,False,True,41,UConn Huskies,31,2529,Sacred Heart Pioneers,3,espn
+401525558,2023,2,12,2023-11-18T17:00Z,False,True,True,2390,Miami Hurricanes,31,97,Louisville Cardinals,38,espn
+401525893,2023,2,12,2023-11-18T17:00Z,False,True,True,252,BYU Cougars,24,201,Oklahoma Sooners,31,espn
+401531375,2023,2,12,2023-11-18T17:00Z,False,True,True,2226,Florida Atlantic Owls,8,2655,Tulane Green Wave,24,espn
+401531417,2023,2,12,2023-11-18T17:00Z,False,True,True,2426,Navy Midshipmen,10,151,East Carolina Pirates,0,espn
+401531431,2023,2,12,2023-11-18T17:00Z,False,True,True,235,Memphis Tigers,34,2567,SMU Mustangs,38,espn
+401540011,2023,2,12,2023-11-18T17:00Z,False,True,True,2115,Central Connecticut Blue Devils,14,2598,St. Francis (PA) Red Flash,49,espn
+401540019,2023,2,12,2023-11-18T17:00Z,False,True,True,2771,Merrimack Warriors,14,2184,Duquesne Dukes,26,espn
+401540046,2023,2,12,2023-11-18T17:00Z,False,False,True,2681,Wagner Seahawks,48,126086,Post University Eagles,21,espn
+401540056,2023,2,12,2023-11-18T17:00Z,False,False,True,2368,Marist Red Foxes,21,2083,Bucknell Bison,38,espn
+401540064,2023,2,12,2023-11-18T17:00Z,False,True,True,107,Holy Cross Crusaders,31,46,Georgetown Hoyas,10,espn
+401540077,2023,2,12,2023-11-18T17:00Z,False,True,True,2329,Lehigh Mountain Hawks,21,322,Lafayette Leopards,49,espn
+401540298,2023,2,12,2023-11-18T17:00Z,False,True,True,225,Brown Bears,13,159,Dartmouth Big Green,38,espn
+401540345,2023,2,12,2023-11-18T17:00Z,False,True,True,43,Yale Bulldogs,23,108,Harvard Crimson,18,espn
+401540483,2023,2,12,2023-11-18T17:00Z,False,True,True,2523,Robert Morris Colonials,14,2197,Eastern Illinois Panthers,28,espn
+401540520,2023,2,12,2023-11-18T17:00Z,False,True,True,2086,Butler Bulldogs,9,2181,Drake Bulldogs,13,espn
+401540561,2023,2,12,2023-11-18T17:00Z,False,True,True,56,Stetson Hatters,20,301,San Diego Toreros,47,espn
+401540604,2023,2,12,2023-11-18T17:00Z,False,True,True,2747,Wofford Terriers,19,231,Furman Paladins,13,espn
+401540624,2023,2,12,2023-11-18T17:00Z,False,True,True,2678,VMI Keydets,27,2717,Western Carolina Catamounts,24,espn
+401520408,2023,2,12,2023-11-18T18:00Z,False,False,True,2335,Liberty Flames,49,113,Massachusetts Minutemen,25,espn
+401534858,2023,2,12,2023-11-18T18:00Z,False,True,True,47,Howard Bison,14,2415,Morgan State Bears,7,espn
+401540026,2023,2,12,2023-11-18T18:00Z,False,True,True,284,Stonehill Skyhawks,40,2341,Long Island University Sharks,23,espn
+401540319,2023,2,12,2023-11-18T18:00Z,False,True,True,2448,North Carolina A&T Aggies,14,2097,Campbell Fighting Camels,28,espn
+401540329,2023,2,12,2023-11-18T18:00Z,False,True,True,48,Delaware Blue Hens,7,222,Villanova Wildcats,35,espn
+401540333,2023,2,12,2023-11-18T18:00Z,False,True,True,172,Cornell Big Red,14,171,Columbia Lions,29,espn
+401540416,2023,2,12,2023-11-18T18:00Z,False,True,True,2210,Elon Phoenix,51,2261,Hampton Pirates,14,espn
+401540429,2023,2,12,2023-11-18T18:00Z,False,True,True,2803,Bryant Bulldogs,45,2546,Southeast Missouri State Redhawks,21,espn
+401540478,2023,2,12,2023-11-18T18:00Z,False,True,True,2241,Gardner-Webb Runnin' Bulldogs,34,2127,Charleston Southern Buccaneers,10,espn
+401540493,2023,2,12,2023-11-18T18:00Z,False,True,True,160,New Hampshire Wildcats,44,311,Maine Black Bears,25,espn
+401540507,2023,2,12,2023-11-18T18:00Z,False,True,True,399,UAlbany Great Danes,41,2405,Monmouth Hawks,0,espn
+401540543,2023,2,12,2023-11-18T18:00Z,False,False,True,2535,Samford Bulldogs,27,2630,UT Martin Skyhawks,17,espn
+401540552,2023,2,12,2023-11-18T18:00Z,False,True,True,2506,Presbyterian Blue Hose,31,2413,Morehead State Eagles,27,espn
+401540572,2023,2,12,2023-11-18T18:00Z,False,True,True,119,Towson Tigers,31,227,Rhode Island Rams,30,espn
+401540574,2023,2,12,2023-11-18T18:00Z,False,True,True,2729,William & Mary Tribe,26,257,Richmond Spiders,27,espn
+401540597,2023,2,12,2023-11-18T18:00Z,False,True,True,2193,East Tennessee State Buccaneers,35,2643,The Citadel Bulldogs,23,espn
+401541635,2023,2,12,2023-11-18T18:00Z,False,True,True,2142,Colgate Raiders,21,2230,Fordham Rams,14,espn
+401552541,2023,2,12,2023-11-18T18:00Z,False,True,True,219,Pennsylvania Quakers,24,163,Princeton Tigers,31,espn
+401520407,2023,2,12,2023-11-18T19:00Z,False,True,True,55,Jacksonville State Gamecocks,56,2348,Louisiana Tech Bulldogs,17,espn
+401520411,2023,2,12,2023-11-18T19:00Z,False,True,True,2393,Middle Tennessee Blue Raiders,34,2638,UTEP Miners,30,espn
+401531409,2023,2,12,2023-11-18T19:00Z,False,True,True,2429,Charlotte 49ers,7,242,Rice Owls,28,espn
+401531918,2023,2,12,2023-11-18T19:00Z,False,True,True,256,James Madison Dukes,23,2026,Appalachian State Mountaineers,26,espn
+401532448,2023,2,12,2023-11-18T19:00Z,False,True,True,2050,Ball State Cardinals,34,2309,Kent State Golden Flashes,3,espn
+401532620,2023,2,12,2023-11-18T19:00Z,False,True,True,2751,Wyoming Cowboys,42,62,Hawai'i Rainbow Warriors,9,espn
+401539977,2023,2,12,2023-11-18T19:00Z,False,True,True,2428,North Carolina Central Eagles,55,2169,Delaware State Hornets,14,espn
+401539992,2023,2,12,2023-11-18T19:00Z,False,True,True,2450,Norfolk State Spartans,17,2569,South Carolina State Bulldogs,44,espn
+401540109,2023,2,12,2023-11-18T19:00Z,False,True,True,155,North Dakota Fighting Hawks,22,2287,Illinois State Redbirds,21,espn
+401540182,2023,2,12,2023-11-18T19:00Z,False,True,True,2046,Austin Peay Governors,14,2110,Central Arkansas Bears,12,espn
+401540198,2023,2,12,2023-11-18T19:00Z,False,True,True,2198,Eastern Kentucky Colonels,36,2617,Stephen F. Austin Lumberjacks,24,espn
+401540265,2023,2,12,2023-11-18T19:00Z,False,True,True,149,Montana Grizzlies,37,147,Montana State Bobcats,7,espn
+401540282,2023,2,12,2023-11-18T19:00Z,False,True,True,2458,Northern Colorado Bears,23,2502,Portland State Vikings,27,espn
+401540306,2023,2,12,2023-11-18T19:00Z,False,True,True,79,Southern Illinois Salukis,38,282,Indiana State Sycamores,9,espn
+401540368,2023,2,12,2023-11-18T19:00Z,False,True,True,93,Murray State Racers,17,2754,Youngstown State Penguins,34,espn
+401540445,2023,2,12,2023-11-18T19:00Z,False,True,True,2710,Western Illinois Leathernecks,6,233,South Dakota Coyotes,48,espn
+401540462,2023,2,12,2023-11-18T19:00Z,False,True,True,2900,St. Thomas-Minnesota Tommies,16,2674,Valparaiso Beacons,10,espn
+401524058,2023,2,12,2023-11-18T19:30Z,False,True,True,12,Arizona Wildcats,42,254,Utah Utes,18,espn
+401525899,2023,2,12,2023-11-18T19:30Z,False,True,True,277,West Virginia Mountaineers,42,2132,Cincinnati Bearcats,21,espn
+401525555,2023,2,12,2023-11-18T20:00Z,False,True,True,258,Virginia Cavaliers,30,150,Duke Blue Devils,27,espn
+401531345,2023,2,12,2023-11-18T20:00Z,False,True,True,202,Tulsa Golden Hurricane,28,249,North Texas Mean Green,35,espn
+401531385,2023,2,12,2023-11-18T20:00Z,False,True,True,5,UAB Blazers,34,218,Temple Owls,24,espn
+401531919,2023,2,12,2023-11-18T20:00Z,False,True,True,2032,Arkansas State Red Wolves,77,326,Texas State Bobcats,31,espn
+401532621,2023,2,12,2023-11-18T20:00Z,False,True,True,36,Colorado State Rams,30,2440,Nevada Wolf Pack,20,espn
+401540123,2023,2,12,2023-11-18T20:00Z,False,True,True,2504,Prairie View A&M Panthers,21,2011,Alabama State Hornets,14,espn
+401540132,2023,2,12,2023-11-18T20:00Z,False,True,True,2296,Jackson State Tigers,24,2016,Alcorn State Braves,28,espn
+401540140,2023,2,12,2023-11-18T20:00Z,False,True,True,2640,Texas Southern Tigers,34,2029,Arkansas-Pine Bluff Golden Lions,35,espn
+401540287,2023,2,12,2023-11-18T20:00Z,False,True,True,302,UC Davis Aggies,31,16,Sacramento State Hornets,21,espn
+401540353,2023,2,12,2023-11-18T20:00Z,False,True,True,2571,South Dakota State Jackrabbits,35,2623,Missouri State Bears,17,espn
+401540362,2023,2,12,2023-11-18T20:00Z,False,True,True,2277,Houston Christian Huskies,24,2916,Incarnate Word Cardinals,45,espn
+401540434,2023,2,12,2023-11-18T20:00Z,False,True,True,2466,Northwestern State Demons,0,2837,Texas A&M-Commerce Lions,1,espn
+401540537,2023,2,12,2023-11-18T20:00Z,False,True,True,2634,Tennessee State Tigers,0,2635,Tennessee Tech Golden Eagles,35,espn
+401520406,2023,2,12,2023-11-18T20:30Z,False,True,True,2294,Iowa Hawkeyes,15,356,Illinois Fighting Illini,13,espn
+401520419,2023,2,12,2023-11-18T20:30Z,False,True,True,2633,Tennessee Volunteers,10,61,Georgia Bulldogs,38,espn
+401520423,2023,2,12,2023-11-18T20:30Z,False,True,True,98,Western Kentucky Hilltoppers,28,2534,Sam Houston Bearkats,23,espn
+401524062,2023,2,12,2023-11-18T20:30Z,False,True,True,30,USC Trojans,20,26,UCLA Bruins,38,espn
+401525442,2023,2,12,2023-11-18T20:30Z,False,False,True,87,Notre Dame Fighting Irish,45,154,Wake Forest Demon Deacons,7,espn
+401525554,2023,2,12,2023-11-18T20:30Z,False,True,True,228,Clemson Tigers,31,153,North Carolina Tar Heels,20,espn
+401525559,2023,2,12,2023-11-18T20:30Z,False,True,True,259,Virginia Tech Hokies,28,152,NC State Wolfpack,35,espn
+401525897,2023,2,12,2023-11-18T20:30Z,False,True,True,2628,TCU Horned Frogs,42,239,Baylor Bears,17,espn
+401531921,2023,2,12,2023-11-18T20:30Z,False,True,True,2653,Troy Trojans,31,309,Louisiana Ragin' Cajuns,24,espn
+401532624,2023,2,12,2023-11-18T20:30Z,False,True,True,2005,Air Force Falcons,27,2439,UNLV Rebels,31,espn
+401540147,2023,2,12,2023-11-18T20:30Z,True,True,True,2065,Bethune-Cookman Wildcats,7,50,Florida A&M Rattlers,24,espn
+401520404,2023,2,12,2023-11-18T21:00Z,False,False,True,2,Auburn Tigers,10,166,New Mexico State Aggies,31,espn
+401520415,2023,2,12,2023-11-18T21:00Z,False,True,True,194,Ohio State Buckeyes,37,135,Minnesota Golden Gophers,3,espn
+401524059,2023,2,12,2023-11-18T21:00Z,False,True,True,9,Arizona State Sun Devils,13,2483,Oregon Ducks,49,espn
+401525894,2023,2,12,2023-11-18T21:00Z,False,True,True,248,Houston Cougars,30,197,Oklahoma State Cowboys,43,espn
+401540243,2023,2,12,2023-11-18T21:00Z,False,True,True,331,Eastern Washington Eagles,42,2464,Northern Arizona Lumberjacks,49,espn
+401540382,2023,2,12,2023-11-18T21:00Z,False,True,True,2320,Lamar Cardinals,52,2377,McNeese Cowboys,27,espn
+401525898,2023,2,12,2023-11-18T22:00Z,False,True,True,2641,Texas Tech Red Raiders,24,2116,UCF Knights,23,espn
+401531920,2023,2,12,2023-11-18T22:00Z,False,True,True,6,South Alabama Jaguars,28,276,Marshall Thundering Herd,0,espn
+401540388,2023,2,12,2023-11-18T22:00Z,False,True,True,2460,Northern Iowa Panthers,27,2449,North Dakota State Bison,48,espn
+401531917,2023,2,12,2023-11-18T23:00Z,False,True,True,290,Georgia Southern Eagles,17,295,Old Dominion Monarchs,20,espn
+401524061,2023,2,12,2023-11-18T23:30Z,False,True,True,24,Stanford Cardinal,15,25,California Golden Bears,27,espn
+401525556,2023,2,12,2023-11-18T23:30Z,False,False,True,52,Florida State Seminoles,58,2453,North Alabama Lions,13,espn
+401525896,2023,2,12,2023-11-19T00:00Z,False,True,True,2305,Kansas Jayhawks,27,2306,Kansas State Wildcats,31,espn
+401532619,2023,2,12,2023-11-19T00:00Z,False,True,True,328,Utah State Aggies,10,68,Boise State Broncos,45,espn
+401540212,2023,2,12,2023-11-19T00:00Z,False,True,True,3101,Utah Tech Trailblazers,16,253,Southern Utah Thunderbirds,24,espn
+401540250,2023,2,12,2023-11-19T00:00Z,False,True,True,70,Idaho Vandals,63,304,Idaho State Bengals,21,espn
+401540406,2023,2,12,2023-11-19T00:00Z,False,True,True,2166,Davidson Wildcats,14,2168,Dayton Flyers,45,espn
+401520402,2023,2,12,2023-11-19T00:30Z,False,False,True,8,Arkansas Razorbacks,44,2229,Florida International Panthers,20,espn
+401520413,2023,2,12,2023-11-19T00:30Z,False,True,True,142,Missouri Tigers,33,57,Florida Gators,31,espn
+401520418,2023,2,12,2023-11-19T00:30Z,False,True,True,2579,South Carolina Gamecocks,17,96,Kentucky Wildcats,14,espn
+401520422,2023,2,12,2023-11-19T00:30Z,False,True,True,275,Wisconsin Badgers,24,158,Nebraska Cornhuskers,17,espn
+401524060,2023,2,12,2023-11-19T00:30Z,False,True,True,204,Oregon State Beavers,20,264,Washington Huskies,22,espn
+401520409,2023,2,12,2023-11-19T01:00Z,False,False,True,99,LSU Tigers,56,2247,Georgia State Panthers,14,espn
+401525557,2023,2,12,2023-11-19T01:00Z,False,True,True,59,Georgia Tech Yellow Jackets,31,183,Syracuse Orange,22,espn
+401525895,2023,2,12,2023-11-19T01:00Z,False,True,True,66,Iowa State Cyclones,16,251,Texas Longhorns,26,espn
+401540234,2023,2,12,2023-11-19T01:00Z,False,True,True,13,Cal Poly Mustangs,21,2692,Weber State Wildcats,48,espn
+401532622,2023,2,12,2023-11-19T03:30Z,False,True,True,278,Fresno State Bulldogs,17,167,New Mexico Lobos,25,espn
+401532623,2023,2,12,2023-11-19T03:30Z,False,True,True,23,San José State Spartans,24,21,San Diego State Aztecs,13,espn
+401532450,2023,2,13,2023-11-22T00:00Z,False,True,True,2711,Western Michigan Broncos,10,189,Bowling Green Falcons,34,espn
+401532449,2023,2,13,2023-11-22T00:30Z,False,True,True,2084,Buffalo Bulls,11,2199,Eastern Michigan Eagles,24,espn
+401540124,2023,2,13,2023-11-23T20:00Z,False,False,True,2011,Alabama State Hornets,41,2657,Tuskegee Golden Tigers,3,espn
+401520424,2023,2,13,2023-11-24T00:30Z,False,True,True,344,Mississippi State Bulldogs,7,145,Ole Miss Rebels,17,espn
+401520425,2023,2,13,2023-11-24T17:00Z,False,True,True,158,Nebraska Cornhuskers,10,2294,Iowa Hawkeyes,13,espn
+401525560,2023,2,13,2023-11-24T17:00Z,False,True,True,103,Boston College Eagles,20,2390,Miami Hurricanes,45,espn
+401525900,2023,2,13,2023-11-24T17:00Z,False,True,True,201,Oklahoma Sooners,69,2628,TCU Horned Frogs,45,espn
+401531394,2023,2,13,2023-11-24T17:00Z,False,True,True,218,Temple Owls,21,235,Memphis Tigers,45,espn
+401532451,2023,2,13,2023-11-24T17:00Z,False,True,True,2117,Central Michigan Chippewas,17,2649,Toledo Rockets,32,espn
+401532452,2023,2,13,2023-11-24T17:00Z,False,True,True,2006,Akron Zips,14,195,Ohio Bobcats,25,espn
+401531376,2023,2,13,2023-11-24T20:30Z,False,True,True,2655,Tulane Green Wave,29,2636,UTSA Roadrunners,16,espn
+401532629,2023,2,13,2023-11-24T20:30Z,False,True,True,167,New Mexico Lobos,41,328,Utah State Aggies,44,espn
+401520426,2023,2,13,2023-11-24T21:00Z,False,True,True,8,Arkansas Razorbacks,14,142,Missouri Tigers,48,espn
+401532625,2023,2,13,2023-11-24T21:00Z,False,True,True,68,Boise State Broncos,27,2005,Air Force Falcons,19,espn
+401520435,2023,2,13,2023-11-25T00:30Z,False,True,True,127,Michigan State Spartans,0,213,Penn State Nittany Lions,42,espn
+401525901,2023,2,13,2023-11-25T00:30Z,False,True,True,251,Texas Longhorns,57,2641,Texas Tech Red Raiders,7,espn
+401524063,2023,2,13,2023-11-25T01:30Z,False,True,True,2483,Oregon Ducks,31,204,Oregon State Beavers,7,espn
+401520432,2023,2,13,2023-11-25T17:00Z,False,False,True,97,Louisville Cardinals,31,96,Kentucky Wildcats,38,espn
+401520433,2023,2,13,2023-11-25T17:00Z,False,True,True,99,LSU Tigers,42,245,Texas A&M Aggies,30,espn
+401520434,2023,2,13,2023-11-25T17:00Z,False,True,True,130,Michigan Wolverines,30,194,Ohio State Buckeyes,24,espn
+401520438,2023,2,13,2023-11-25T17:00Z,False,True,True,2509,Purdue Boilermakers,35,84,Indiana Hoosiers,31,espn
+401520440,2023,2,13,2023-11-25T17:00Z,False,True,True,2534,Sam Houston Bearkats,23,2393,Middle Tennessee Blue Raiders,20,espn
+401520443,2023,2,13,2023-11-25T17:00Z,False,False,True,113,Massachusetts Minutemen,18,41,UConn Huskies,31,espn
+401525561,2023,2,13,2023-11-25T17:00Z,False,True,True,150,Duke Blue Devils,30,221,Pittsburgh Panthers,19,espn
+401525906,2023,2,13,2023-11-25T17:00Z,False,True,True,2116,UCF Knights,27,248,Houston Cougars,13,espn
+401531435,2023,2,13,2023-11-25T17:00Z,False,True,True,2567,SMU Mustangs,59,2426,Navy Midshipmen,14,espn
+401531927,2023,2,13,2023-11-25T17:00Z,False,True,True,2572,Southern Miss Golden Eagles,17,2653,Troy Trojans,35,espn
+401532453,2023,2,13,2023-11-25T17:00Z,False,True,True,2309,Kent State Golden Flashes,27,2459,Northern Illinois Huskies,37,espn
+401532454,2023,2,13,2023-11-25T17:00Z,False,True,True,2050,Ball State Cardinals,15,193,Miami (OH) RedHawks,17,espn
+401531421,2023,2,13,2023-11-25T18:00Z,False,True,True,242,Rice Owls,24,2226,Florida Atlantic Owls,21,espn
+401614603,2023,2,13,2023-11-25T18:00Z,False,False,True,155,North Dakota Fighting Hawks,35,16,Sacramento State Hornets,42,espn
+401525563,2023,2,13,2023-11-25T19:00Z,False,True,True,183,Syracuse Orange,35,154,Wake Forest Demon Deacons,31,espn
+401531346,2023,2,13,2023-11-25T19:00Z,False,True,True,151,East Carolina Pirates,27,202,Tulsa Golden Hurricane,29,espn
+401531386,2023,2,13,2023-11-25T19:00Z,False,True,True,249,North Texas Mean Green,45,5,UAB Blazers,42,espn
+401531925,2023,2,13,2023-11-25T19:00Z,False,True,True,295,Old Dominion Monarchs,25,2247,Georgia State Panthers,24,espn
+401540159,2023,2,13,2023-11-25T19:00Z,True,True,True,2755,Grambling Tigers,22,2582,Southern Jaguars,27,espn
+401614601,2023,2,13,2023-11-25T19:00Z,False,False,True,257,Richmond Spiders,49,2428,North Carolina Central Eagles,27,espn
+401614616,2023,2,13,2023-11-25T19:00Z,False,False,True,48,Delaware Blue Hens,36,322,Lafayette Leopards,34,espn
+401520428,2023,2,13,2023-11-25T20:00Z,False,True,True,2229,Florida International Panthers,28,98,Western Kentucky Hilltoppers,41,espn
+401524067,2023,2,13,2023-11-25T20:00Z,False,True,True,254,Utah Utes,23,38,Colorado Buffaloes,17,espn
+401531926,2023,2,13,2023-11-25T20:00Z,False,True,True,309,Louisiana Ragin' Cajuns,52,2433,UL Monroe Warhawks,21,espn
+401532628,2023,2,13,2023-11-25T20:00Z,False,True,True,2439,UNLV Rebels,31,23,San José State Spartans,37,espn
+401614599,2023,2,13,2023-11-25T20:00Z,False,False,True,2382,Mercer Bears,17,2241,Gardner-Webb Runnin' Bulldogs,7,espn
+401614602,2023,2,13,2023-11-25T20:00Z,False,False,True,79,Southern Illinois Salukis,35,2447,Nicholls Colonels,0,espn
+401614615,2023,2,13,2023-11-25T20:00Z,False,False,True,2046,Austin Peay Governors,21,236,Chattanooga Mocs,24,espn
+401520427,2023,2,13,2023-11-25T20:30Z,False,True,True,2,Auburn Tigers,24,333,Alabama Crimson Tide,27,espn
+401520431,2023,2,13,2023-11-25T20:30Z,False,True,True,356,Illinois Fighting Illini,43,77,Northwestern Wildcats,45,espn
+401520436,2023,2,13,2023-11-25T20:30Z,False,True,True,135,Minnesota Golden Gophers,14,275,Wisconsin Badgers,28,espn
+401520439,2023,2,13,2023-11-25T20:30Z,False,True,True,164,Rutgers Scarlet Knights,24,120,Maryland Terrapins,42,espn
+401520442,2023,2,13,2023-11-25T20:30Z,False,True,True,2633,Tennessee Volunteers,48,238,Vanderbilt Commodores,24,espn
+401520444,2023,2,13,2023-11-25T20:30Z,False,True,True,2638,UTEP Miners,28,2335,Liberty Flames,42,espn
+401524064,2023,2,13,2023-11-25T20:30Z,False,True,True,9,Arizona State Sun Devils,23,12,Arizona Wildcats,59,espn
+401525564,2023,2,13,2023-11-25T20:30Z,False,True,True,258,Virginia Cavaliers,17,259,Virginia Tech Hokies,55,espn
+401525905,2023,2,13,2023-11-25T20:30Z,False,True,True,197,Oklahoma State Cowboys,40,252,BYU Cougars,34,espn
+401531922,2023,2,13,2023-11-25T20:30Z,False,True,True,2026,Appalachian State Mountaineers,55,290,Georgia Southern Eagles,27,espn
+401531923,2023,2,13,2023-11-25T20:30Z,False,True,True,324,Coastal Carolina Chanticleers,14,256,James Madison Dukes,56,espn
+401531924,2023,2,13,2023-11-25T20:30Z,False,True,True,276,Marshall Thundering Herd,35,2032,Arkansas State Red Wolves,21,espn
+401614604,2023,2,13,2023-11-25T20:30Z,False,False,True,2449,North Dakota State Bison,66,2181,Drake Bulldogs,3,espn
+401520437,2023,2,13,2023-11-25T21:00Z,False,True,True,166,New Mexico State Aggies,20,55,Jacksonville State Gamecocks,17,espn
+401524068,2023,2,13,2023-11-25T21:00Z,False,True,True,264,Washington Huskies,24,265,Washington State Cougars,21,espn
+401614600,2023,2,13,2023-11-25T22:00Z,False,False,True,2754,Youngstown State Penguins,40,2184,Duquesne Dukes,7,espn
+401520429,2023,2,13,2023-11-26T00:00Z,False,False,True,57,Florida Gators,15,52,Florida State Seminoles,24,espn
+401524065,2023,2,13,2023-11-26T00:00Z,False,False,True,24,Stanford Cardinal,23,87,Notre Dame Fighting Irish,56,espn
+401525902,2023,2,13,2023-11-26T00:00Z,False,True,True,239,Baylor Bears,31,277,West Virginia Mountaineers,34,espn
+401531928,2023,2,13,2023-11-26T00:00Z,False,True,True,326,Texas State Bobcats,52,6,South Alabama Jaguars,44,espn
+401520430,2023,2,13,2023-11-26T00:30Z,False,False,True,59,Georgia Tech Yellow Jackets,23,61,Georgia Bulldogs,31,espn
+401520441,2023,2,13,2023-11-26T00:30Z,False,False,True,2579,South Carolina Gamecocks,7,228,Clemson Tigers,16,espn
+401525903,2023,2,13,2023-11-26T00:30Z,False,True,True,2132,Cincinnati Bearcats,16,2305,Kansas Jayhawks,49,espn
+401531410,2023,2,13,2023-11-26T00:30Z,False,True,True,58,South Florida Bulls,48,2429,Charlotte 49ers,14,espn
+401525562,2023,2,13,2023-11-26T01:00Z,False,True,True,152,NC State Wolfpack,39,153,North Carolina Tar Heels,20,espn
+401525904,2023,2,13,2023-11-26T01:00Z,False,True,True,2306,Kansas State Wildcats,35,66,Iowa State Cyclones,42,espn
+401532630,2023,2,13,2023-11-26T02:00Z,False,True,True,2440,Nevada Wolf Pack,6,2751,Wyoming Cowboys,42,espn
+401524066,2023,2,13,2023-11-26T03:30Z,False,True,True,26,UCLA Bruins,7,25,California Golden Bears,33,espn
+401532627,2023,2,13,2023-11-26T03:30Z,False,True,True,21,San Diego State Aztecs,33,278,Fresno State Bulldogs,18,espn
+401532626,2023,2,13,2023-11-26T04:00Z,False,True,True,62,Hawai'i Rainbow Warriors,27,36,Colorado State Rams,24,espn
+401539476,2023,2,14,2023-12-02T00:00Z,False,False,True,2335,Liberty Flames,49,166,New Mexico State Aggies,35,espn
+401539475,2023,2,14,2023-12-02T01:00Z,True,False,True,264,Washington Huskies,34,2483,Oregon Ducks,31,espn
+401539479,2023,2,14,2023-12-02T17:00Z,True,False,True,251,Texas Longhorns,49,197,Oklahoma State Cowboys,21,espn
+401539481,2023,2,14,2023-12-02T17:00Z,True,False,True,2649,Toledo Rockets,14,193,Miami (OH) RedHawks,23,espn
+401615860,2023,2,14,2023-12-02T17:00Z,False,False,True,399,UAlbany Great Danes,41,257,Richmond Spiders,13,espn
+401615939,2023,2,14,2023-12-02T17:00Z,False,False,True,222,Villanova Wildcats,45,2754,Youngstown State Penguins,28,espn
+401615901,2023,2,14,2023-12-02T18:00Z,False,False,True,231,Furman Paladins,26,236,Chattanooga Mocs,7,espn
+401615819,2023,2,14,2023-12-02T19:00Z,False,False,True,233,South Dakota Coyotes,34,16,Sacramento State Hornets,24,espn
+401615899,2023,2,14,2023-12-02T19:00Z,False,False,True,2571,South Dakota State Jackrabbits,41,2382,Mercer Bears,0,espn
+401539482,2023,2,14,2023-12-02T20:00Z,False,False,True,2439,UNLV Rebels,20,68,Boise State Broncos,44,espn
+401615900,2023,2,14,2023-12-02T20:00Z,False,False,True,147,Montana State Bobcats,34,2449,North Dakota State Bison,35,espn
+401539477,2023,2,14,2023-12-02T21:00Z,False,False,True,2655,Tulane Green Wave,14,2567,SMU Mustangs,26,espn
+401539483,2023,2,14,2023-12-02T21:00Z,True,False,True,333,Alabama Crimson Tide,27,61,Georgia Bulldogs,24,espn
+401539484,2023,2,14,2023-12-02T21:00Z,False,False,True,2653,Troy Trojans,49,2026,Appalachian State Mountaineers,23,espn
+401539485,2023,2,14,2023-12-02T21:00Z,False,False,True,50,Florida A&M Rattlers,35,2504,Prairie View A&M Panthers,14,espn
+401539478,2023,2,14,2023-12-03T01:00Z,True,False,True,52,Florida State Seminoles,16,97,Louisville Cardinals,6,espn
+401539480,2023,2,14,2023-12-03T01:00Z,True,False,True,2294,Iowa Hawkeyes,0,130,Michigan Wolverines,26,espn
+401615859,2023,2,14,2023-12-03T02:00Z,False,False,True,149,Montana Grizzlies,49,48,Delaware Blue Hens,19,espn
+401615879,2023,2,14,2023-12-03T03:00Z,False,False,True,70,Idaho Vandals,20,79,Southern Illinois Salukis,17,espn
+401617310,2023,2,15,2023-12-09T02:00Z,False,False,True,149,Montana Grizzlies,35,231,Furman Paladins,28,espn
+401617307,2023,2,15,2023-12-09T17:00Z,False,False,True,2571,South Dakota State Jackrabbits,23,222,Villanova Wildcats,12,espn
+401617308,2023,2,15,2023-12-09T19:30Z,False,False,True,233,South Dakota Coyotes,17,2449,North Dakota State Bison,45,espn
+401520445,2023,2,15,2023-12-09T20:00Z,True,False,True,2426,Navy Midshipmen,11,349,Army Black Knights,17,espn
+401617309,2023,2,15,2023-12-10T03:00Z,False,False,True,70,Idaho Vandals,22,399,UAlbany Great Danes,30,espn
+401618179,2023,3,1,2023-12-16T00:00Z,False,False,True,2571,South Dakota State Jackrabbits,59,399,UAlbany Great Danes,0,espn
+401551733,2023,3,1,2023-12-16T16:00Z,True,False,True,195,Ohio Bobcats,41,290,Georgia Southern Eagles,21,espn
+401551470,2023,3,1,2023-12-16T17:00Z,True,False,True,50,Florida A&M Rattlers,30,47,Howard Bison,26,espn
+401551751,2023,3,1,2023-12-16T19:15Z,True,False,True,309,Louisiana Ragin' Cajuns,31,55,Jacksonville State Gamecocks,34,espn
+401551731,2023,3,1,2023-12-16T20:30Z,True,False,True,2026,Appalachian State Mountaineers,13,193,Miami (OH) RedHawks,9,espn
+401618099,2023,3,1,2023-12-16T21:30Z,False,False,True,149,Montana Grizzlies,31,2449,North Dakota State Bison,29,espn
+401551732,2023,3,1,2023-12-16T22:45Z,True,False,True,278,Fresno State Bulldogs,37,166,New Mexico State Aggies,10,espn
+401551752,2023,3,1,2023-12-17T00:30Z,True,False,True,68,Boise State Broncos,22,26,UCLA Bruins,35,espn
+401551753,2023,3,1,2023-12-17T02:15Z,True,False,True,2641,Texas Tech Red Raiders,34,25,California Golden Bears,14,espn
+401551469,2023,3,1,2023-12-18T19:30Z,True,False,True,295,Old Dominion Monarchs,35,98,Western Kentucky Hilltoppers,38,espn
+401551735,2023,3,1,2023-12-20T02:00Z,True,False,True,276,Marshall Thundering Herd,17,2636,UTSA Roadrunners,35,espn
+401551737,2023,3,1,2023-12-22T01:00Z,True,False,True,183,Syracuse Orange,0,58,South Florida Bulls,45,espn
+401551754,2023,3,1,2023-12-22T23:30Z,True,False,True,2116,UCF Knights,17,59,Georgia Tech Yellow Jackets,30,espn
+401551739,2023,3,1,2023-12-23T17:00Z,True,False,True,150,Duke Blue Devils,17,2653,Troy Trojans,10,espn
+401551741,2023,3,1,2023-12-23T17:00Z,True,False,True,2459,Northern Illinois Huskies,21,2032,Arkansas State Red Wolves,19,espn
+401551742,2023,3,1,2023-12-23T20:30Z,True,False,True,2005,Air Force Falcons,31,256,James Madison Dukes,21,espn
+401551743,2023,3,1,2023-12-23T20:30Z,True,False,True,328,Utah State Aggies,22,2247,Georgia State Panthers,45,espn
+401551755,2023,3,1,2023-12-24T00:00Z,False,False,True,6,South Alabama Jaguars,59,2199,Eastern Michigan Eagles,10,espn
+401551744,2023,3,1,2023-12-24T00:30Z,True,False,True,77,Northwestern Wildcats,14,254,Utah Utes,7,espn
+401551746,2023,3,1,2023-12-24T03:30Z,True,False,True,23,San José State Spartans,14,324,Coastal Carolina Chanticleers,24,espn
+401551756,2023,3,1,2023-12-26T19:00Z,True,False,True,135,Minnesota Golden Gophers,30,189,Bowling Green Falcons,24,espn
+401551748,2023,3,1,2023-12-26T22:30Z,True,False,True,242,Rice Owls,21,326,Texas State Bobcats,45,espn
+401551757,2023,3,1,2023-12-27T02:00Z,True,False,True,2439,UNLV Rebels,36,2305,Kansas Jayhawks,49,espn
+401551758,2023,3,1,2023-12-27T19:00Z,True,False,True,2655,Tulane Green Wave,20,259,Virginia Tech Hokies,41,espn
+401551761,2023,3,1,2023-12-27T22:30Z,True,False,True,277,West Virginia Mountaineers,30,153,North Carolina Tar Heels,10,espn
+401581109,2023,3,1,2023-12-28T01:00Z,True,False,True,30,USC Trojans,42,97,Louisville Cardinals,28,espn
+401551749,2023,3,1,2023-12-28T02:00Z,True,False,True,197,Oklahoma State Cowboys,31,245,Texas A&M Aggies,23,espn
+401551750,2023,3,1,2023-12-28T16:00Z,True,False,True,103,Boston College Eagles,23,2567,SMU Mustangs,14,espn
+401551762,2023,3,1,2023-12-28T19:15Z,True,False,True,2390,Miami Hurricanes,24,164,Rutgers Scarlet Knights,31,espn
+401551764,2023,3,1,2023-12-28T22:45Z,True,False,True,2306,Kansas State Wildcats,28,152,NC State Wolfpack,19,espn
+401551765,2023,3,1,2023-12-29T02:15Z,True,False,True,201,Oklahoma Sooners,24,12,Arizona Wildcats,38,espn
+401551766,2023,3,1,2023-12-29T17:00Z,True,False,True,96,Kentucky Wildcats,35,228,Clemson Tigers,38,espn
+401551798,2023,3,1,2023-12-29T19:00Z,True,False,True,87,Notre Dame Fighting Irish,40,204,Oregon State Beavers,8,espn
+401551767,2023,3,1,2023-12-29T20:30Z,True,False,True,235,Memphis Tigers,36,66,Iowa State Cyclones,26,espn
+401551768,2023,3,1,2023-12-30T01:00Z,True,False,True,194,Ohio State Buckeyes,3,142,Missouri Tigers,14,espn
+401551769,2023,3,1,2023-12-30T17:00Z,True,False,True,213,Penn State Nittany Lions,25,145,Ole Miss Rebels,38,espn
+401551770,2023,3,1,2023-12-30T19:00Z,True,False,True,120,Maryland Terrapins,31,2,Auburn Tigers,13,espn
+401551773,2023,3,1,2023-12-30T21:00Z,True,False,True,52,Florida State Seminoles,3,61,Georgia Bulldogs,63,espn
+401554566,2023,3,1,2023-12-30T21:30Z,True,False,True,2751,Wyoming Cowboys,16,2649,Toledo Rockets,15,espn
+401551778,2023,3,1,2024-01-01T17:00Z,True,False,True,99,LSU Tigers,35,275,Wisconsin Badgers,31,espn
+401551780,2023,3,1,2024-01-01T18:00Z,True,False,True,2633,Tennessee Volunteers,35,2294,Iowa Hawkeyes,0,espn
+401551782,2023,3,1,2024-01-01T18:00Z,True,False,True,2483,Oregon Ducks,45,2335,Liberty Flames,6,espn
+401551786,2023,3,1,2024-01-01T22:00Z,True,False,True,130,Michigan Wolverines,27,333,Alabama Crimson Tide,20,espn
+401551788,2023,3,1,2024-01-02T02:00Z,True,False,True,264,Washington Huskies,37,251,Texas Longhorns,31,espn
+401555031,2023,3,1,2024-01-07T19:00Z,True,False,True,2571,South Dakota State Jackrabbits,23,149,Montana Grizzlies,3,espn
+401551789,2023,3,1,2024-01-09T00:30Z,True,False,True,130,Michigan Wolverines,34,264,Washington Huskies,13,espn

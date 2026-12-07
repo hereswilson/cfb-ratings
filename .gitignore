@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+
+# Raw API responses are a local cache; the normalized CSVs under data/games and data/teams are kept.
+data/raw/

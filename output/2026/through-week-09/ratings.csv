@@ -1,0 +1,267 @@
+division,rank,rank_change,team,abbreviation,record,rating,change,offense,offense_rank,defense,defense_rank,games_rated,team_id
+FBS,1,0,Ohio State Buckeyes,OSU,6-2,25.3,-2.0,12.9,6,14.5,2,8,194
+FBS,2,0,Notre Dame Fighting Irish,ND,7-1,24.7,-0.9,14.9,3,11.1,6,8,87
+FBS,3,0,Georgia Bulldogs,UGA,7-1,23.6,0.2,13.9,5,11.4,5,8,61
+FBS,4,0,Alabama Crimson Tide,ALA,6-2,23.3,-0.1,13.9,4,10.6,9,8,333
+FBS,5,0,LSU Tigers,LSU,6-2,23.0,0.2,12.4,7,11.1,7,8,99
+FBS,6,2,Texas Longhorns,TEX,6-2,22.7,0.7,9.0,17,14.9,1,8,251
+FBS,7,2,Ole Miss Rebels,MISS,6-2,22.4,1.7,15.3,2,7.6,23,8,145
+FBS,8,2,Utah Utes,UTAH,8-0,21.6,1.1,12.2,8,10.2,11,8,254
+FBS,9,-3,Miami Hurricanes,MIA,8-0,21.4,-1.1,15.5,1,8.0,20,8,2390
+FBS,10,-3,Indiana Hoosiers,IU,8-1,20.3,-1.9,8.5,18,13.4,3,9,84
+FBS,11,0,Oregon Ducks,ORE,5-3,16.8,-0.1,10.5,11,9.8,14,8,2483
+FBS,12,0,Texas Tech Red Raiders,TTU,7-1,16.7,0.3,10.0,13,7.1,27,8,2641
+FBS,13,0,Tennessee Volunteers,TENN,6-2,16.1,0.1,9.2,15,7.5,25,8,2633
+FBS,14,0,Arizona Wildcats,ARIZ,6-2,15.3,-0.4,6.8,24,8.2,19,8,12
+FBS,15,4,Missouri Tigers,MIZ,6-2,15.2,1.9,5.1,35,10.2,12,8,142
+FBS,16,6,Iowa Hawkeyes,IOWA,6-2,15.2,2.1,4.3,44,11.9,4,8,2294
+FBS,17,-2,Florida Gators,FLA,5-3,14.8,-0.5,9.8,14,5.7,33,8,57
+FBS,18,-1,Texas A&M Aggies,TA&M,4-4,14.7,0.3,5.7,29,9.6,15,8,245
+FBS,19,8,USC Trojans,USC,7-2,14.0,2.0,10.2,12,4.4,37,9,30
+FBS,20,-4,BYU Cougars,BYU,7-1,14.0,-1.2,6.2,27,9.1,16,8,252
+FBS,21,7,South Carolina Gamecocks,SC,5-3,13.5,1.4,9.2,16,5.2,35,8,2579
+FBS,22,12,Wake Forest Demon Deacons,WAKE,7-1,13.1,2.6,6.8,23,7.1,28,8,154
+FBS,23,-2,Northwestern Wildcats,NU,6-2,13.0,-0.2,5.5,32,7.8,21,8,77
+FBS,24,0,Louisville Cardinals,LOU,5-3,12.8,0.4,10.6,10,2.3,52,8,97
+FBS,25,-2,UCLA Bruins,UCLA,8-0,12.8,-0.1,4.8,42,8.8,17,8,26
+FBS,26,-1,Kentucky Wildcats,UK,7-1,12.2,-0.1,6.4,26,6.0,31,8,96
+FBS,27,-1,Penn State Nittany Lions,PSU,4-4,12.2,0.0,4.8,39,7.3,26,8,213
+FBS,28,-10,Oklahoma Sooners,OU,4-4,12.0,-1.8,2.1,60,11.0,8,8,201
+FBS,29,-9,Nebraska Cornhuskers,NEB,5-3,11.9,-1.3,5.2,34,7.7,22,8,158
+FBS,30,-1,Houston Cougars,HOU,6-2,11.8,0.1,7.1,21,6.6,29,8,248
+FBS,31,5,Baylor Bears,BAY,5-3,11.7,2.5,6.0,28,5.8,32,8,239
+FBS,32,-2,Boise State Broncos,BOIS,7-1,10.9,-0.5,7.6,19,2.9,46,8,68
+FBS,33,0,Michigan Wolverines,MICH,5-3,10.2,-0.5,0.8,66,9.8,13,8,130
+FBS,34,-2,Auburn Tigers,AUB,4-4,9.9,-1.0,2.8,56,7.5,24,8,2
+FBS,35,3,Washington Huskies,WASH,5-3,9.4,1.8,3.5,50,6.1,30,8,264
+FBS,36,-5,SMU Mustangs,SMU,6-2,9.3,-1.7,5.6,31,3.5,42,8,2567
+FBS,37,-2,Wisconsin Badgers,WIS,5-3,8.1,-1.7,-1.8,79,10.3,10,8,275
+FBS,38,-1,Mississippi State Bulldogs,MSST,4-4,7.4,-0.6,6.6,25,1.8,55,8,344
+FBS,39,10,Duke Blue Devils,DUKE,6-2,6.9,2.2,3.3,53,4.1,38,8,150
+FBS,40,-1,Kansas State Wildcats,KSU,4-4,6.6,-0.8,5.0,36,3.1,44,8,2306
+FBS,41,0,Illinois Fighting Illini,ILL,5-3,6.6,-0.5,3.4,51,3.5,43,8,356
+FBS,42,3,Pittsburgh Panthers,PITT,6-3,6.2,0.6,4.1,45,3.5,41,9,221
+FBS,43,-1,Iowa State Cyclones,ISU,4-4,5.8,-0.2,3.6,48,2.4,48,8,66
+FBS,44,2,TCU Horned Frogs,TCU,4-4,5.5,0.0,-2.4,84,8.6,18,8,2628
+FBS,45,-5,Florida State Seminoles,FSU,3-5,5.0,-2.2,4.9,38,0.9,65,8,52
+FBS,46,2,Oklahoma State Cowboys,OKST,5-3,4.8,0.1,7.1,22,-1.2,76,8,197
+FBS,47,-4,Oregon State Beavers,ORST,5-3,4.4,-1.6,4.8,40,-0.5,69,8,204
+FBS,48,9,Clemson Tigers,CLEM,5-3,4.4,1.5,-1.0,74,5.5,34,8,228
+FBS,49,-5,James Madison Dukes,JMU,7-2,4.2,-1.5,5.3,33,1.0,63,9,256
+FBS,50,1,Kansas Jayhawks,KU,3-5,4.2,0.3,3.9,46,1.1,62,8,2305
+FBS,51,10,Minnesota Golden Gophers,MINN,5-3,4.1,1.7,-0.0,71,5.0,36,8,135
+FBS,52,-5,North Texas Mean Green,UNT,6-2,4.1,-1.0,11.5,9,-7.6,121,8,249
+FBS,53,3,Texas State Bobcats,TXST,4-4,4.1,0.9,7.6,20,-4.2,100,8,326
+FBS,54,5,North Carolina Tar Heels,UNC,4-4,3.9,1.4,0.2,69,3.9,39,8,153
+FBS,55,5,Memphis Tigers,MEM,7-2,3.7,1.2,4.9,37,-1.4,77,9,235
+FBS,56,-2,UTSA Roadrunners,UTSA,7-1,3.3,-0.1,4.6,43,-2.1,82,8,2636
+FBS,57,-7,Cincinnati Bearcats,CIN,5-3,3.1,-1.2,4.8,41,-0.9,71,8,2132
+FBS,58,0,Vanderbilt Commodores,VAN,3-5,2.9,0.1,2.2,59,1.1,61,8,238
+FBS,59,-6,New Mexico Lobos,UNM,7-1,2.3,-1.1,1.0,64,2.6,47,8,167
+FBS,60,3,Toledo Rockets,TOL,6-2,1.7,0.1,3.4,52,-2.0,80,8,2649
+FBS,61,7,Arizona State Sun Devils,ASU,4-4,1.5,0.6,2.9,55,-0.0,68,8,9
+FBS,62,8,NC State Wolfpack,NCSU,4-4,1.4,0.7,3.9,47,-0.5,70,8,152
+FBS,63,-1,Arkansas Razorbacks,ARK,3-5,1.4,-1.0,0.6,67,0.9,64,8,8
+FBS,64,0,South Florida Bulls,USF,6-2,1.3,0.0,-1.9,80,2.4,50,8,58
+FBS,65,2,Purdue Boilermakers,PUR,3-5,1.3,0.3,3.6,49,-2.3,83,8,2509
+FBS,66,8,Liberty Flames,LIB,7-1,1.2,2.3,-1.2,75,1.5,58,8,2335
+FBS,67,-2,Virginia Tech Hokies,VT,6-2,1.1,-0.1,2.9,54,0.1,67,8,259
+FBS,68,-16,UCF Knights,UCF,4-4,1.0,-2.7,1.4,62,1.6,57,8,2116
+FBS,69,-14,Virginia Cavaliers,UVA,4-5,0.8,-2.4,-2.1,82,3.7,40,9,258
+FBS,70,-4,Michigan State Spartans,MSU,2-6,0.7,-0.4,-1.4,77,2.4,49,8,127
+FBS,71,4,Fresno State Bulldogs,FRES,5-3,0.5,1.9,-2.0,81,1.9,54,8,278
+FBS,72,-3,West Virginia Mountaineers,WVU,5-3,0.4,-0.4,5.7,30,-5.4,110,8,277
+FBS,73,-1,North Dakota State Bison,NDSU,7-2,0.3,-0.1,-3.5,90,3.0,45,9,2449
+FBS,74,-1,Western Michigan Broncos,WMU,6-3,-0.8,-0.8,-4.1,96,2.2,53,9,2711
+FBS,75,-4,Army Black Knights,ARMY,5-3,-1.2,-1.7,0.1,70,-1.0,72,8,349
+FBS,76,2,Colorado Buffaloes,COLO,3-5,-1.3,1.1,-2.6,85,1.3,60,8,38
+FBS,77,-1,Syracuse Orange,SYR,4-4,-1.4,0.8,1.1,63,-1.6,79,8,183
+FBS,78,2,Louisiana Tech Bulldogs,LT,6-2,-1.7,1.1,-1.2,76,0.9,66,8,2348
+FBS,79,-2,Washington State Cougars,WSU,1-8,-2.5,-0.1,-4.5,100,1.4,59,9,265
+FBS,80,3,Louisiana Ragin' Cajuns,UL,5-3,-2.6,0.7,-2.2,83,-1.2,75,8,309
+FBS,81,4,Utah State Aggies,USU,3-5,-3.2,1.0,-6.3,111,2.4,51,8,328
+FBS,82,-1,Tulane Green Wave,TULN,4-4,-3.6,-0.7,-5.4,106,1.6,56,8,2655
+FBS,83,-4,Georgia Tech Yellow Jackets,GT,2-6,-3.6,-0.9,-0.3,72,-3.1,88,8,59
+FBS,84,-2,UConn Huskies,CONN,4-4,-4.0,-0.8,0.5,68,-4.9,104,8,41
+FBS,85,1,Ohio Bobcats,OHIO,6-2,-4.6,-0.1,-3.1,88,-2.5,86,8,195
+FBS,86,2,Rutgers Scarlet Knights,RUTG,2-6,-4.7,-0.2,2.3,58,-6.6,114,8,164
+FBS,87,3,San Diego State Aztecs,SDSU,4-5,-5.0,0.3,-2.9,86,-3.3,92,9,21
+FBS,88,1,Maryland Terrapins,MD,2-6,-5.1,-0.0,-0.6,73,-3.3,90,8,120
+FBS,89,2,East Carolina Pirates,ECU,4-4,-5.2,0.2,-4.4,99,-1.2,74,8,151
+FBS,90,-3,UNLV Rebels,UNLV,5-3,-5.6,-1.0,-3.8,94,-2.4,84,8,2439
+FBS,91,3,Navy Midshipmen,NAVY,2-6,-6.1,0.9,-3.5,91,-3.1,89,8,2426
+FBS,92,4,Georgia Southern Eagles,GASO,4-4,-6.2,1.2,-4.4,98,-2.0,81,8,290
+FBS,93,5,Air Force Falcons,AFA,6-2,-6.4,1.1,-3.2,89,-4.2,99,8,2005
+FBS,94,-10,Boston College Eagles,BC,4-4,-6.8,-2.8,-5.0,104,-1.5,78,8,103
+FBS,95,-2,Tulsa Golden Hurricane,TLSA,4-4,-6.8,-0.3,-3.8,93,-3.7,94,8,202
+FBS,96,-4,South Alabama Jaguars,USA,4-4,-7.5,-1.2,0.9,65,-9.1,125,8,6
+FBS,97,4,Jacksonville State Gamecocks,JXST,6-2,-7.6,1.7,-4.9,103,-3.8,96,8,55
+FBS,98,-3,California Golden Bears,CAL,3-6,-7.6,-0.5,-3.7,92,-4.1,98,9,25
+FBS,99,1,Arkansas State Red Wolves,ARST,4-4,-8.4,-0.1,-4.1,95,-5.2,107,8,2032
+FBS,100,-1,App State Mountaineers,APP,5-3,-8.7,-0.8,-4.8,102,-3.7,95,8,2026
+FBS,101,-4,Georgia State Panthers,GAST,4-4,-9.1,-1.7,-1.4,78,-8.0,123,8,2247
+FBS,102,10,Troy Trojans,TROY,4-4,-9.4,2.1,-6.9,114,-3.3,91,8,2653
+FBS,103,-1,Temple Owls,TEM,2-6,-9.7,-0.3,-5.6,107,-4.7,102,8,218
+FBS,104,2,Nevada Wolf Pack,NEV,3-5,-10.1,0.0,-8.5,116,-2.5,85,8,2440
+FBS,105,0,Miami (OH) RedHawks,M-OH,5-3,-10.1,0.0,-6.2,110,-4.7,103,8,193
+FBS,106,-3,UAB Blazers,UAB,4-4,-10.1,-0.3,-5.9,108,-5.1,106,8,5
+FBS,107,3,Florida Atlantic Owls,FAU,5-3,-10.2,0.8,2.3,57,-12.6,134,8,2226
+FBS,108,5,Marshall Thundering Herd,MRSH,5-3,-10.3,1.4,-4.7,101,-6.3,112,8,276
+FBS,109,5,Delaware Blue Hens,DEL,4-4,-10.5,1.5,-3.1,87,-8.4,124,8,48
+FBS,110,6,Coastal Carolina Chanticleers,CCU,3-5,-10.5,1.9,-6.0,109,-5.3,109,8,324
+FBS,111,0,Southern Miss Golden Eagles,USM,3-5,-10.6,0.8,-4.2,97,-7.4,120,8,2572
+FBS,112,-8,Colorado State Rams,CSU,3-5,-10.7,-0.8,2.0,61,-13.4,137,8,36
+FBS,113,-4,Stanford Cardinal,STAN,4-5,-10.9,0.0,-5.2,105,-6.5,113,9,24
+FBS,114,-6,Hawai'i Rainbow Warriors,HAW,2-6,-11.0,-0.1,-7.5,115,-4.0,97,8,62
+FBS,115,-8,Western Kentucky Hilltoppers,WKU,3-5,-12.4,-1.8,-6.9,113,-6.7,115,8,98
+FBS,116,2,Wyoming Cowboys,WYO,5-3,-13.2,0.2,-13.1,135,-1.1,73,8,2751
+FBS,117,6,Kennesaw State Owls,KENN,2-6,-13.5,1.4,-9.1,119,-5.3,108,8,338
+FBS,118,2,San José State Spartans,SJSU,4-5,-13.5,0.9,-9.8,123,-4.5,101,9,23
+FBS,119,0,Central Michigan Chippewas,CMU,3-5,-13.7,-0.1,-10.0,125,-5.0,105,8,2117
+FBS,120,-3,Old Dominion Monarchs,ODU,2-7,-13.8,-1.3,-10.9,127,-3.1,87,9,295
+FBS,121,-6,Florida International Panthers,FIU,3-5,-14.0,-2.0,-11.5,130,-3.6,93,8,2229
+FBS,122,-1,Rice Owls,RICE,1-7,-14.4,0.1,-9.0,118,-6.8,116,8,242
+FBS,123,3,Missouri State Bears,MOST,3-5,-14.9,1.4,-6.6,112,-9.8,127,8,2623
+FBS,124,0,Eastern Michigan Eagles,EMU,4-5,-15.2,0.2,-8.8,117,-7.3,119,9,2199
+FBS,125,0,Buffalo Bulls,BUFF,5-3,-16.1,-0.4,-9.5,121,-7.9,122,8,2084
+FBS,126,-4,New Mexico State Aggies,NMSU,3-5,-17.1,-2.4,-11.1,128,-6.8,117,8,166
+FBS,127,1,Bowling Green Falcons,BGSU,2-7,-17.1,0.4,-12.4,133,-6.2,111,9,189
+FBS,128,-1,Middle Tennessee Blue Raiders,MTSU,4-4,-18.2,-0.9,-9.6,122,-10.5,129,8,2393
+FBS,129,2,Ball State Cardinals,BALL,3-5,-19.1,-0.0,-9.2,120,-11.6,132,8,2050
+FBS,130,0,Sam Houston Bearkats,SHSU,1-7,-19.8,-1.2,-13.1,136,-7.1,118,8,2534
+FBS,131,1,Massachusetts Minutemen,MASS,4-4,-20.0,0.2,-11.9,131,-9.1,126,8,113
+FBS,132,-3,Kent State Golden Flashes,KENT,3-6,-20.1,-2.2,-13.1,137,-9.8,128,9,2309
+FBS,133,0,Akron Zips,AKR,1-7,-20.3,-0.1,-10.5,126,-11.2,131,8,2006
+FBS,134,1,Northern Illinois Huskies,NIU,0-8,-21.2,1.1,-11.1,129,-10.7,130,8,2459
+FBS,135,1,Charlotte 49ers,CLT,1-7,-21.7,0.9,-10.0,124,-12.6,135,8,2429
+FBS,136,-2,UL Monroe Warhawks,ULM,1-7,-22.6,-0.4,-12.2,132,-11.8,133,8,2433
+FBS,137,0,UTEP Miners,UTEP,1-7,-23.8,0.1,-12.4,134,-13.4,136,8,2638
+FBS,138,0,Sacramento State Hornets,SAC,2-7,-27.1,2.1,-14.6,138,-13.9,138,9,16
+FCS,1,0,Montana State Bobcats,MTST,8-1,-2.1,2.2,0.0,2,-2.9,2,9,147
+FCS,2,1,South Dakota State Jackrabbits,SDST,7-2,-5.3,0.6,-4.2,8,-1.5,1,9,2571
+FCS,3,-1,Youngstown State Penguins,YSU,7-2,-5.9,-0.0,0.9,1,-7.5,11,9,2754
+FCS,4,0,Stephen F. Austin Lumberjacks,SFA,9-0,-6.4,0.6,-3.8,7,-4.4,4,8,2617
+FCS,5,0,South Dakota Coyotes,SDAK,7-3,-8.0,-0.1,-3.1,5,-6.6,8,10,233
+FCS,6,0,North Dakota Fighting Hawks,UND,6-4,-9.2,0.2,-3.4,6,-7.6,12,10,155
+FCS,7,1,Illinois State Redbirds,ILST,7-2,-11.6,-0.4,-8.8,19,-4.4,3,8,2287
+FCS,8,1,Montana Grizzlies,MONT,6-3,-11.6,-0.2,-1.8,4,-12.1,35,9,149
+FCS,9,-2,Tarleton State Texans,TAR,9-0,-11.9,-2.1,-0.9,3,-12.8,38,9,2627
+FCS,10,0,Harvard Crimson,HARV,6-1,-14.1,-1.6,-10.1,29,-6.2,6,7,108
+FCS,11,2,Tennessee Tech Golden Eagles,TNTC,8-1,-14.7,0.6,-7.2,14,-9.3,18,9,2635
+FCS,12,2,Northern Arizona Lumberjacks,NAU,7-2,-14.7,0.6,-6.3,10,-10.8,27,9,2464
+FCS,13,-2,Austin Peay Governors,APSU,7-2,-14.7,-0.4,-7.3,15,-8.4,14,9,2046
+FCS,14,5,Lamar Cardinals,LAM,7-2,-16.0,2.3,-9.7,26,-9.4,21,9,2320
+FCS,15,2,Abilene Christian Wildcats,ACU,5-4,-16.0,2.2,-9.4,25,-7.1,10,9,2000
+FCS,16,-1,Idaho State Bengals,IDST,6-3,-16.0,-0.5,-9.9,27,-8.9,17,9,304
+FCS,17,1,Incarnate Word Cardinals,UIW,5-4,-16.9,1.4,-7.0,12,-12.8,39,8,2916
+FCS,18,-6,Lehigh Mountain Hawks,LEH,7-2,-17.2,-2.2,-10.1,30,-9.5,22,9,2329
+FCS,19,1,Northern Iowa Panthers,UNI,4-4,-17.4,1.1,-11.1,35,-8.8,16,8,2460
+FCS,20,4,Idaho Vandals,IDHO,4-5,-17.9,2.0,-7.3,16,-13.3,46,9,70
+FCS,21,-5,Mercer Bears,MER,7-2,-18.3,-0.3,-10.1,28,-8.4,15,9,2382
+FCS,22,0,Southern Illinois Salukis,SIU,4-5,-19.3,-0.0,-10.9,32,-9.8,23,9,79
+FCS,23,-2,East Tennessee State Buccaneers,ETSU,6-3,-19.7,-0.6,-10.4,31,-11.6,32,8,2193
+FCS,24,4,Weber State Wildcats,WEB,6-4,-20.1,1.6,-5.8,9,-17.1,75,10,2692
+FCS,25,0,Southern Utah Thunderbirds,SUU,3-6,-20.7,-0.4,-8.8,20,-14.4,51,9,253
+FCS,26,12,Gardner-Webb Runnin' Bulldogs,GWEB,3-6,-21.0,2.8,-14.3,46,-8.3,13,9,2241
+FCS,27,-4,Chattanooga Mocs,UTC,6-3,-21.2,-1.8,-17.5,71,-5.8,5,9,236
+FCS,28,6,Colgate Raiders,COLG,5-4,-21.5,1.6,-17.7,72,-6.2,7,9,2142
+FCS,29,0,Monmouth Hawks,MONM,7-2,-21.9,0.2,-6.9,11,-17.2,76,9,2405
+FCS,30,-4,Campbell Fighting Camels,CAM,7-2,-21.9,-0.5,-9.0,22,-15.4,62,9,2097
+FCS,31,2,Yale Bulldogs,YALE,4-3,-21.9,0.7,-11.1,36,-12.9,40,7,43
+FCS,32,-1,UAlbany Great Danes,ALB,6-3,-22.1,0.5,-13.9,45,-10.4,26,9,399
+FCS,33,-3,Western Carolina Catamounts,WCU,4-5,-22.7,-0.4,-7.0,13,-18.1,87,9,2717
+FCS,34,16,South Carolina State Bulldogs,SCST,7-2,-22.9,2.9,-11.4,38,-14.6,55,7,2569
+FCS,35,1,Cornell Big Red,COR,3-4,-23.5,0.1,-9.4,24,-16.3,69,7,172
+FCS,36,-9,UC Davis Aggies,UCD,5-4,-23.6,-2.0,-11.8,39,-14.7,57,9,302
+FCS,37,6,Dartmouth Big Green,DART,4-3,-23.6,1.4,-16.4,62,-9.4,20,7,159
+FCS,38,-6,SE Louisiana Lions,SELA,4-5,-23.7,-1.1,-13.3,42,-12.9,41,9,2545
+FCS,39,1,North Alabama Lions,UNA,5-4,-23.7,0.7,-15.7,54,-10.0,24,9,2453
+FCS,40,-3,Princeton Tigers,PRIN,5-2,-24.0,-0.3,-19.8,91,-6.7,9,7,163
+FCS,41,1,Brown Bears,BRWN,4-3,-24.2,0.6,-17.0,68,-9.3,19,7,225
+FCS,42,5,Villanova Wildcats,VILL,5-4,-24.4,1.3,-12.5,41,-14.3,50,9,222
+FCS,43,-4,Wofford Terriers,WOF,5-4,-24.5,-0.2,-15.4,53,-11.3,30,9,2747
+FCS,44,1,Eastern Washington Eagles,EWU,2-7,-25.0,0.4,-9.0,21,-18.1,85,9,331
+FCS,45,-10,Southeast Missouri State Redhawks,SEMO,5-4,-25.1,-1.9,-15.4,52,-11.2,28,9,2546
+FCS,46,8,Central Connecticut Blue Devils,CCSU,5-3,-25.2,2.4,-8.6,18,-19.7,98,7,2115
+FCS,47,2,West Florida Argonauts,UWF,4-3,-25.8,0.0,-14.6,47,-12.2,36,6,110242
+FCS,48,-7,Rhode Island Rams,URI,5-4,-25.8,-1.2,-14.8,48,-13.0,43,9,227
+FCS,49,2,Western Illinois Leathernecks,WIU,5-4,-26.1,0.0,-8.5,17,-18.7,89,8,2710
+FCS,50,-6,Alabama A&M Bulldogs,AAMU,7-2,-26.5,-1.5,-11.1,33,-19.9,100,7,2010
+FCS,51,-5,Stony Brook Seawolves,STBK,5-4,-26.6,-0.9,-9.3,23,-19.4,94,9,2619
+FCS,52,0,Indiana State Sycamores,INST,2-7,-27.4,-0.7,-11.3,37,-18.1,86,9,282
+FCS,53,0,Northern Colorado Bears,UNCO,3-6,-27.4,-0.1,-18.3,79,-11.4,31,8,2458
+FCS,54,2,Furman Paladins,FUR,2-7,-27.7,0.3,-19.7,89,-10.2,25,8,231
+FCS,55,0,Charleston Southern Buccaneers,CHSO,4-5,-27.7,0.0,-18.1,77,-11.2,29,8,2127
+FCS,56,-8,UT Rio Grande Valley Vaqueros,RGV,4-5,-28.0,-2.2,-16.2,57,-14.5,53,8,292
+FCS,57,2,Alabama State Hornets,ALST,4-4,-28.2,0.1,-18.7,82,-13.8,48,7,2011
+FCS,58,7,Holy Cross Crusaders,HC,4-5,-28.3,1.1,-16.2,58,-14.6,54,9,107
+FCS,59,7,Lindenwood Lions,LIN,4-4,-28.4,1.7,-16.9,65,-13.3,45,8,2815
+FCS,60,24,Arkansas-Pine Bluff Golden Lions,UAPB,5-3,-28.9,4.6,-11.9,40,-21.4,103,6,2029
+FCS,61,-4,Cal Poly Mustangs,CP,4-6,-29.1,-1.0,-13.6,44,-18.6,88,9,13
+FCS,62,0,St. Thomas Tommies,STMN,7-2,-29.4,-0.8,-13.5,43,-19.4,96,7,2900
+FCS,63,-5,Central Arkansas Bears,CARK,2-7,-29.4,-1.2,-16.4,63,-14.5,52,8,2110
+FCS,64,-1,Jackson State Tigers,JKST,6-2,-29.6,-0.8,-17.1,69,-17.2,77,6,2296
+FCS,65,3,Butler Bulldogs,BTLR,7-2,-29.9,0.6,-16.9,66,-15.6,65,7,2086
+FCS,66,17,Eastern Illinois Panthers,EIU,3-6,-29.9,3.3,-17.0,67,-15.0,59,9,2197
+FCS,67,-7,Pennsylvania Quakers,PENN,3-4,-29.9,-1.5,-19.4,87,-13.0,42,7,219
+FCS,68,-7,Richmond Spiders,RICH,6-3,-30.0,-1.5,-19.3,85,-15.3,61,9,257
+FCS,69,1,Samford Bulldogs,SAM,3-6,-30.1,0.4,-20.2,95,-11.8,34,9,2535
+FCS,70,12,Duquesne Dukes,DUQ,4-4,-30.4,2.4,-16.3,60,-17.5,82,7,2184
+FCS,71,1,Towson Tigers,TOW,1-8,-30.4,0.6,-16.1,56,-16.2,68,9,119
+FCS,72,13,North Carolina Central Eagles,NCCU,4-5,-30.5,3.1,-16.4,61,-16.7,71,8,2428
+FCS,73,5,Eastern Kentucky Colonels,EKU,3-6,-30.6,1.5,-19.3,86,-13.2,44,9,2198
+FCS,74,-1,Prairie View A&M Panthers,PV,4-5,-30.6,0.7,-18.4,80,-15.6,64,9,2504
+FCS,75,-4,McNeese Cowboys,MCN,4-5,-30.8,-0.0,-20.3,97,-13.8,49,8,2377
+FCS,76,-9,Elon Phoenix,ELON,4-5,-30.8,-0.7,-21.4,99,-11.8,33,8,2210
+FCS,77,0,The Citadel Bulldogs,CIT,2-7,-31.1,0.9,-16.8,64,-15.8,66,9,2643
+FCS,78,-4,Houston Christian Huskies,HCU,4-5,-31.5,-0.1,-19.8,90,-14.9,58,8,2277
+FCS,79,-10,Portland State Vikings,PRST,2-7,-31.7,-1.2,-15.3,51,-21.9,107,9,2502
+FCS,80,-5,Bryant Bulldogs,BRY,5-4,-31.7,-0.2,-20.1,94,-14.6,56,9,2803
+FCS,81,-17,UT Martin Skyhawks,UTM,3-6,-32.0,-2.9,-16.3,59,-17.2,78,9,2630
+FCS,82,5,Utah Tech Trailblazers,UTU,1-8,-33.3,0.6,-17.9,73,-19.4,95,9,3101
+FCS,83,-3,Dayton Flyers,DAY,7-1,-33.5,-1.2,-19.4,88,-17.4,81,6,2168
+FCS,84,8,Sacred Heart Pioneers,SHU,4-4,-33.8,1.1,-20.0,92,-16.1,67,8,2529
+FCS,85,1,Stonehill Skyhawks,STO,4-5,-33.9,-0.1,-22.8,109,-13.4,47,9,284
+FCS,86,3,Long Island University Sharks,LIU,3-6,-34.0,0.3,-24.0,117,-12.3,37,9,2341
+FCS,87,1,New Hampshire Wildcats,UNH,2-7,-34.0,-0.0,-18.2,78,-19.3,93,9,160
+FCS,88,3,East Texas A&M Lions,ETAM,3-6,-34.1,0.8,-20.2,96,-16.9,72,9,2837
+FCS,89,-8,Lafayette Leopards,LAF,3-5,-34.3,-1.8,-15.8,55,-21.3,102,8,322
+FCS,90,19,Alcorn State Braves,ALCN,5-4,-35.4,3.1,-11.1,34,-28.4,123,7,2016
+FCS,91,9,Delaware State Hornets,DSU,5-4,-35.6,0.6,-18.0,74,-19.7,99,7,2169
+FCS,92,-2,Columbia Lions,COLU,4-3,-35.7,-1.2,-18.8,83,-19.2,92,7,171
+FCS,93,1,Merrimack Warriors,MRMK,4-5,-35.8,-0.8,-22.8,110,-15.3,60,9,2771
+FCS,94,-18,Howard Bison,HOW,4-5,-35.9,-3.9,-22.5,105,-17.3,79,8,47
+FCS,95,1,Georgetown Hoyas,GTWN,3-4,-35.9,-0.2,-21.7,100,-17.0,73,7,46
+FCS,96,-3,Norfolk State Spartans,NORF,4-5,-35.9,-0.9,-17.4,70,-21.6,104,7,2450
+FCS,97,-18,Morgan State Bears,MORG,5-4,-36.0,-3.9,-18.6,81,-21.7,105,8,2415
+FCS,98,5,Maine Black Bears,ME,1-8,-36.1,0.8,-23.0,112,-15.5,63,9,311
+FCS,99,-1,William & Mary Tribe,W&M,3-6,-37.2,-1.2,-18.0,75,-22.0,109,9,2729
+FCS,100,2,Grambling Tigers,GRAM,4-4,-37.3,-0.7,-15.2,50,-27.3,121,6,2755
+FCS,101,15,Southern Jaguars,SOU,4-5,-37.6,4.1,-22.0,102,-22.0,108,7,2582
+FCS,102,-7,Robert Morris Colonials,RMU,4-5,-37.9,-2.7,-22.7,108,-17.9,84,8,2523
+FCS,103,-6,Tennessee State Tigers,TNST,2-7,-38.2,-2.5,-25.5,120,-16.6,70,9,2634
+FCS,104,2,Fordham Rams,FOR,2-7,-38.3,-0.3,-22.9,111,-17.7,83,9,2230
+FCS,105,0,Marist Red Foxes,MRST,4-5,-38.4,-0.5,-24.2,118,-17.3,80,8,2368
+FCS,106,1,San Diego Toreros,USD,4-5,-38.6,-0.6,-14.9,49,-26.5,119,9,301
+FCS,107,7,Murray State Racers,MUR,1-8,-38.7,1.2,-19.2,84,-22.3,110,9,93
+FCS,108,-7,West Georgia Wolves,WES,1-8,-38.8,-2.2,-22.3,103,-19.5,97,8,2698
+FCS,109,-1,Nicholls Colonels,NICH,3-6,-38.9,-0.6,-23.9,116,-21.8,106,9,2447
+FCS,110,1,North Carolina A&T Aggies,NCAT,4-5,-39.0,0.3,-22.7,107,-19.2,91,9,2448
+FCS,111,4,Bucknell Bison,BUCK,1-8,-39.0,2.3,-25.6,121,-17.0,74,9,2083
+FCS,112,-13,Bethune-Cookman Wildcats,BCU,5-4,-39.5,-3.4,-21.2,98,-23.9,112,8,2065
+FCS,113,-3,Mercyhurst Lakers,MERC,1-8,-39.5,-0.3,-18.1,76,-24.6,114,8,2385
+FCS,114,-2,Drake Bulldogs,DRKE,3-6,-40.0,-0.4,-20.0,93,-23.1,111,8,2181
+FCS,115,-11,Florida A&M Rattlers,FAMU,2-7,-40.1,-2.8,-21.7,101,-24.3,113,8,50
+FCS,116,-3,New Haven Chargers,NH,2-7,-41.7,-1.9,-23.2,113,-20.6,101,9,2441
+FCS,117,0,Valparaiso Beacons,VAL,4-4,-42.8,-0.0,-27.2,124,-18.9,90,7,2674
+FCS,118,1,Texas Southern Tigers,TXSO,3-5,-44.0,1.7,-22.4,104,-26.2,118,8,2640
+FCS,119,-1,Presbyterian Blue Hose,PRES,4-5,-44.9,-0.6,-23.3,114,-25.9,116,8,2506
+FCS,120,0,Wagner Seahawks,WAG,1-8,-45.3,0.8,-25.9,122,-24.9,115,8,2681
+FCS,121,0,Northwestern State Demons,NWST,0-9,-47.7,-0.7,-22.7,106,-32.0,125,8,2466
+FCS,122,0,Chicago State Cougars,CHST,2-7,-47.7,-0.4,-23.5,115,-26.0,117,6,2130
+FCS,123,1,VMI Keydets,VMI,0-9,-50.7,1.9,-28.8,127,-26.6,120,9,2678
+FCS,124,-1,Hampton Pirates,HAMP,1-8,-50.9,-1.2,-26.7,123,-28.0,122,8,2261
+FCS,125,0,Mississippi Valley State Delta Devils,MVSU,3-6,-54.9,-2.1,-28.5,126,-31.6,124,7,2400
+FCS,126,0,Stetson Hatters,STET,1-8,-56.8,0.4,-24.8,119,-37.4,128,8,56
+FCS,127,0,Morehead State Eagles,MORE,2-7,-57.2,0.4,-28.1,125,-34.6,126,7,2413
+FCS,128,0,Davidson Wildcats,DAV,3-6,-60.0,0.7,-29.5,128,-34.6,127,7,2166

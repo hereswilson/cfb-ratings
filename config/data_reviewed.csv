@@ -1,0 +1,6 @@
+season,check,game_id,note
+2021,score-differs-from-ncaa,401309645,"NCAA has Georgia Southern 16; BYU and Georgia Southern both report 34-17 (byucougars.com, gseagles.com). Ours is right"
+2022,score-differs-from-ncaa,401413344,"NCAA has Montana State 41; Weber State reports 43-38 (weberstatesports.com). Ours is right"
+2018,two-games-in-4-days,401021659,"Coastal Carolina at Campbell moved to Wednesday Sep 12 ahead of Hurricane Florence. Real"
+2026,neutral-differs-from-ncaa,401856797,"Miami (OH) at Cincinnati was moved to TQL Stadium in Cincinnati; NCAA calls it neutral, ESPN home. Kept as Cincinnati home"
+2023,game-count,2466,"Northwestern State canceled the rest of its 2023 season; 6 games after dropping the forfeits. Real"
