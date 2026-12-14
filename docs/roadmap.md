@@ -3,6 +3,10 @@
 Status on Oct 25, 2026: FBS and FCS ratings work end to end through week 8. 2022–2026 have full
 FCS schedules from ESPN.
 
+**December 2026 update.** Week 9 tables and a [Week 10 viewing replay](../README.md#week-10-viewing-guide)
+are checked in. The replay exports ranking inputs and game scores for a viewing
+guide. The weekly command still emits only its existing CSV and Markdown files.
+
 ## Decisions for you
 
 - **Account name and look.** Name, colours and typeface for the graphics.
@@ -20,7 +24,19 @@ FCS schedules from ESPN.
 - [ ] **Weekly routine.** `scripts/weekly.ps1` on Sunday mornings, by hand or with Windows Task
       Scheduler.
 
-## 2. Next formats (all inputs exist)
+## 2. Weekly formats
+
+- [x] **One viewing replay.** Verify rank strength and expected closeness with ANVL
+      and independent Python arithmetic. The [export](../output/2026/through-week-09/viewing.json)
+      includes midweek games so readers can choose their own windows.
+- [ ] **Repeatable guide.** Freeze each schedule and rating cutoff before kickoff,
+      preserve postponements and missing opponents, and record coverage per
+      subdivision. Test a second week with a bye, a neutral site and a changed
+      kickoff. Withhold a score if a ranking population is incomplete.
+- [ ] **Team outlooks.** Compare power, offensive and defensive ranks with actual
+      results. Estimate remaining wins, a distribution of final records and
+      conference standings only after checking the schedule and calibrating
+      out-of-sample game probabilities by subdivision.
 
 - [ ] **Risers and fallers.** `ratings.csv` already has `change` and `rank_change`; needs a graphic.
 - [ ] **Résumé ranking** (your version of "most deserving"): for each team, the chance an average
@@ -31,12 +47,16 @@ FCS schedules from ESPN.
 - [ ] **Game predictions and upset alert.** ESPN's feed includes upcoming games; predicted margin
       and win chance come straight from the ratings.
 
-## 3. By late November
+## 3. Postseason
 
 - [ ] **FCS playoff projections.** Need the 2026 bracket rules: field size, automatic bids by
       conference, seeding and selection date. Verify before building.
 - [ ] **FBS playoff projections and simulation.** Need the 2026 CFP format and automatic-bid
       rules. Verify before building.
+- [ ] **Weekly stakes.** Distinguish certain advancement, mathematical survival
+      and selection estimates. Evaluate wins still needed, upset paths, bubble
+      changes, projected seeds and byes, then compare with official fields and
+      round-by-round outcomes. Preserve the original forecast for grading.
 
 ## 4. Credibility
 
@@ -49,6 +69,10 @@ FCS schedules from ESPN.
       historical closing lines (Prediction Tracker, 2000–2022) for a historical comparison.
 
 ## 5. Offseason
+
+- [ ] **Preseason guide.** Compare best games by week and team schedules, including
+      home-only averages. Label the preseason release and test how rankings
+      change as new information arrives.
 
 - [x] Better FBS preseason ratings: returning production, recruiting and talent (round 2a,
       adopted Nov 4; weeks 1–3 miss 13.59 → 13.35). Run `fetch-cfbd --season 2027` each August.

@@ -1,0 +1,17 @@
+module main;
+
+// Viewing guide. Inputs are two ranks from the same competition,
+// its team count and the absolute estimated margin in tenths of a point.
+// Output is tenths of a viewing score on the 0 to 10 scale.
+enum Error { FieldSize, Rank, }
+
+fn main(a: u64, b: u64, n: u64, gap: u64) -> Result<u64, Error> !{panic} {
+    if n < 2_u64 || n > 100000_u64 { return Result::Err(Error::FieldSize); };
+    if a == 0_u64 || b == 0_u64 || a > n || b > n { return Result::Err(Error::Rank); };
+    let span = 2_u64 * (n - 1_u64);
+    let strength = n - a + (n - b);
+    let close = if gap < 210_u64 { 210_u64 - gap } else { 0_u64 };
+    let divisor = span * 210_u64;
+    let weighted = 50_u64 * (strength * 210_u64 + close * span);
+    Result::Ok((weighted + divisor / 2_u64) / divisor)
+}

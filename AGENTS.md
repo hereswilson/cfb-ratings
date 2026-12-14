@@ -13,3 +13,7 @@ against tracked outputs, [experiment results](docs/experiments.md) and the CLI.
 - Run `uv run --locked pytest` and `uv run --locked ruff check .` after setup.
   Use temporary paths for output tests. The weekly script fetches data and
   rewrites reports, so avoid it for offline verification.
+- For viewing score changes, follow the [offline replay](README.md#week-10-viewing-guide).
+  Run `uv run --locked python scripts/build_viewing.py` with the ANVL CLI. Check
+  the independent fractions, error cases and saved output before using `--write`.
+  Keep the pinned kickoff times and IDs separate from game results.

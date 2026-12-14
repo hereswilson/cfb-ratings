@@ -14,3 +14,17 @@ Credibility comes from the [source checks](docs/data-sources.md) and week-by-wee
 tests against earlier versions. Report coverage and misses by matchup type.
 Longer FCS history and better preseason estimates matter if they improve those
 comparisons. See the [publishing plan](PLAN.md) for the first step.
+
+## From power ratings to a viewing guide
+
+A reader choosing between simultaneous games may care about both team
+strength and how close the matchup looks. The [2026 replay](README.md#week-10-viewing-guide)
+keeps those inputs inspectable. A future weekly edition can pair that choice
+with a team outlook, résumé, conference race and postseason implications.
+Keep model estimates, confirmed qualification paths and editorial picks distinct.
+
+Use this project for the Division I inputs. For a broader guide, a high school
+class, junior college association, NAIA, NCAA Division II or III and each pro
+league need their own schedule checks, ratings evidence, postseason rules and
+season boundaries. A verified matchup can still appear without a score. Leave
+cross-level rankings out until there is evidence for a common comparison.

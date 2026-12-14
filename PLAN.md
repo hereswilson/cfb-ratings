@@ -6,6 +6,12 @@ and [week 9](output/2026/through-week-09/ratings.csv) are now tracked. The
 [experiment log](docs/experiments.md) records the preseason changes and a
 round 3 design. A CLI option alone says nothing about adoption.
 
+The [viewing guide](README.md#week-10-viewing-guide) now supplies a reproducible
+rating and matchup export for one archived week. This is separate from the
+weekly CLI. Consumers can select Top 30 teams or choose games by kickoff
+window without re-running the model. Check the [roadmap](docs/roadmap.md)
+before duplicating a renderer or expanding to another week.
+
 ## Next change
 
 Build a local HTML preview of one Top 25 using the rows already passed to

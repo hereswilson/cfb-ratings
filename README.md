@@ -12,6 +12,48 @@ preseason cache, so rerunning `rate` can replace the saved files with different 
 Read the [vision](VISION.md), [method](docs/method.md), [next change](PLAN.md)
 and [roadmap](docs/roadmap.md). [Contributor instructions](AGENTS.md) cover checks.
 
+## Week 10 viewing guide
+
+[The saved export](output/2026/through-week-09/viewing.json) pairs the 266 Week 9 teams
+with all 124 regular-season Week 10 matchups in the 2026 archive. This is a replay.
+The archive does not establish when a rating or kickoff change first became public.
+The [builder](scripts/build_viewing.py) ignores Week 10 results and completion flags.
+It preserves schedule order, UTC kickoffs, string IDs and the text of the selected
+rating columns. Use each team's own subdivision for ranking and weekly movement.
+
+- `edge` is the signed home advantage in tenths of a point. Subtract the away power
+  rating from the home rating using the saved one-decimal values. Add a fixed 2.5
+  points at home and zero at neutral sites.
+- `score` is an editorial viewing score in tenths, from 0 through 100. The
+  [ANVL rule](scripts/guide.anvl) awards up to five points for the average of the
+  two teams' rank strengths (first = 1, last = 0, linearly spaced). An even matchup
+  earns five more, falling linearly to zero at a 21-point gap. Round the sum half
+  up to one decimal. These weights are a design choice. A 9.5 score says nothing
+  about a 95% chance of winning or the size of the audience.
+- A Georgia visit to Ole Miss gives the hosts 22.4 − 23.6 + 2.5 = 1.3 points,
+  so `edge` is 13. Ranks 3 and 7 in a field of 138 produce `score` 95. Mercer at
+  Chattanooga scores 90 within FCS. Merrimack at Wake Forest keeps its margin
+  but has `level` equal to `Cross` and `score` equal to `null` because the two ranks
+  come from different fields.
+
+The saved file and regular tests need no ANVL installation. To verify the exact
+bytes offline, use a Git checkout containing `ed26f34f3e4e8ebff1cca6d524f059891b33f7e6`,
+Python 3.12+ and an ANVL CLI supporting `run --unwrap --compare-lowered`. Set
+`ANVL` to the executable path or use `~/dev/repos/AILang/target/release/anvl`
+(`anvl.exe` on Windows). Run the check from the repo root.
+
+```powershell
+uv run --locked python scripts/build_viewing.py
+```
+
+Both ANVL interpreters must agree on six hand examples, four rejected inputs,
+62 FBS and 61 FCS fixtures. Python checks the values using exact fractions.
+The script reads the [ratings CSV](output/2026/through-week-09/ratings.csv) and
+[schedule](data/games/2026.csv) from the pinned commit, independent of local refreshes.
+After an intentional change, append `--write` to regenerate only `viewing.json`,
+inspect its diff, and rerun the verification command. This replay does not publish
+anything or change the weekly ratings pipeline.
+
 ## Setup
 
 Needs [uv](https://docs.astral.sh/uv/). From this folder:
