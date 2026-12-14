@@ -1,16 +1,23 @@
 # cfb-ratings
 
-Power ratings for every FBS and FCS team on one scale: **points better or worse than an
-average FBS team on a neutral field**. Built for weekly posts. The model started from the
-pick'em project's baseline (`pickem/baseline.py`); [docs/method.md](docs/method.md) explains it
-and [docs/roadmap.md](docs/roadmap.md) lists what is still needed.
+Power ratings for FBS and FCS teams on one scale, measured in points above or below
+an average FBS team on a neutral field. The two divisions have separate rankings.
+
+Open the saved 2026 week 9 [FBS table](output/2026/through-week-09/top25-fbs.md),
+[FCS table](output/2026/through-week-09/top25-fcs.md) or [full CSV](output/2026/through-week-09/ratings.csv)
+without installing anything. Compare with [week 8](output/2026/through-week-08/ratings.csv)
+to see how teams moved. These are dated snapshots. A clean checkout lacks the optional
+preseason cache, so rerunning `rate` can replace the saved files with different values.
+
+Read the [vision](VISION.md), [method](docs/method.md), [next change](PLAN.md)
+and [roadmap](docs/roadmap.md). [Contributor instructions](AGENTS.md) cover checks.
 
 ## Setup
 
 Needs [uv](https://docs.astral.sh/uv/). From this folder:
 
 ```powershell
-uv sync          # first run creates uv.lock and installs numpy
+uv sync --locked  # install the locked Python 3.12+ environment
 ```
 
 ### CollegeFootballData key (optional)
@@ -56,8 +63,8 @@ The FCS table is skipped for any season whose data lacks full FCS schedules (sea
 | `fetch --season 2026 --offline` | Rebuild a season from the cached ESPN responses, no network. |
 | `fetch --season 2010-2021 --source sportsdataverse` | FBS-only history from sportsdataverse on GitHub. Already in `data/`. |
 | `rate --season 2026 [--through-week 8] [--top 25]` | Rate every Division I team. |
-| `backtest [--first 2013 --last 2025] [--search]` | Predict each past week from earlier games only; `--search` tries other settings. |
-| `ablate [--round 1\|2a\|2b]` | Rerun a model experiment: round 1 score-only ideas, 2a preseason inputs, 2b transfer portal ([docs/experiments.md](docs/experiments.md); candidate ideas in [docs/model-ideas.md](docs/model-ideas.md)). |
+| `backtest [--first 2014 --last 2025] [--search]` | Predict each past week from earlier games only; `--search` tries other settings. |
+| `ablate [--round 1\|2a\|2b\|3]` | Rerun a model experiment: round 1 score-only ideas, 2a preseason inputs, 2b transfer portal, 3 game stats (may download missing box scores) ([docs/experiments.md](docs/experiments.md); candidate ideas in [docs/model-ideas.md](docs/model-ideas.md)). |
 | `fetch-cfbd [--season 2014-2026] [--only talent,returning]` | Download CollegeFootballData: returning production, roster talent, recruiting, transfers, betting lines, SP+, and per-game success rate, EPA and havoc (needs a free key, below). About 115 requests for 2014–2026; files already saved are skipped. Saved under `data/raw/cfbd/`. |
 | `check [--season 2010-2026] [--offline] [--all]` | Check the game data for errors, including against the NCAA's official schedules ([docs/data-sources.md](docs/data-sources.md)). Writes `output/checks/issues.csv`. |
 

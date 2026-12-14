@@ -1,0 +1,25 @@
+# From the weekly table to a shareable graphic
+
+The [roadmap](docs/roadmap.md) owns the publishing backlog. Its opening
+checkpoint mentions week 8. Both [week 8](output/2026/through-week-08/ratings.csv)
+and [week 9](output/2026/through-week-09/ratings.csv) are now tracked. The
+[experiment log](docs/experiments.md) records the preseason changes and a
+round 3 design. A CLI option alone says nothing about adoption.
+
+## Next change
+
+Build a local HTML preview of one Top 25 using the rows already passed to
+`markdown` in [report.py](cfbratings/report.py). Use the existing division and
+coverage decision in [cli.py](cfbratings/cli.py). Include the season, cutoff,
+division, neutral-field reference, record, rank movement and point change.
+Use text and team abbreviations while branding and logo decisions remain open.
+
+1. Add examples in [test_report.py](tests/test_report.py) with interleaved
+   divisions, a long name, an ampersand, zero change and missing movement.
+   Check escaped names, ordering, signed changes and the row limit by hand.
+2. Run `uv run --locked pytest tests/test_report.py`, then the
+   [full checks](AGENTS.md). Review a temporary preview against the saved
+   [week 9 FCS table](output/2026/through-week-09/top25-fcs.md) at phone width.
+   Confirm that a division with insufficient schedules produces no preview.
+3. Keep existing CSV and Markdown bytes unchanged. Once readability is proven,
+   consider PNG export. Publishing and scheduling are separate decisions.
