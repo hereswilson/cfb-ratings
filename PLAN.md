@@ -12,6 +12,15 @@ weekly CLI. Consumers can select Top 30 teams or choose games by kickoff
 window without re-running the model. Check the [roadmap](docs/roadmap.md)
 before duplicating a renderer or expanding to another week.
 
+### ANVL feedback
+
+The [upstream CLI examples](https://github.com/hereswilson/ANVL/tree/cddaf065ec26d5b67b2254a4d9956ffc0150da86/examples/basics/main_args#application-feedback-on-numeric-input)
+record the decimal-input limitation and the request for repeated rows with
+interpreter comparison. Keep integer tenths for exact margins. The current
+builder invokes the CLI separately for each scored fixture. Before changing
+that, compare both execution paths in both row orders, preserve row errors
+and the unscored crossover, and check the saved bytes and total run time.
+
 ## Next change
 
 Build a local HTML preview of one Top 25 using the rows already passed to
